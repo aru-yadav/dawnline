@@ -13,8 +13,8 @@ Project folder: `~/Documents/Daily Brief` (everything below is relative to it). 
 4. **Research**: WebFetch each story's articles. Use the **publisher's URL**, never a `news.google.com/rss/articles/...` link. A Google News link has to be opened first and its real URL used instead. For every claim you will make, copy a **short verbatim quote (10–25 words)** from the page exactly as written, together with the article's own headline. If you could read a page with WebFetch but it is paywalled or blocks bots, set `"agent_checked": true` on that evidence.
 5. **Write**: write `data/$DAY.json` (schema below). Write only from what the fetched pages say.
 6. **Verify**: run `python3 tools/verify.py data/$DAY.json`. Code assigns the badges and drops unsupported stories. If an important story is dropped, or a quote is `not_found`, fix the quote by copying it exactly from the page, or find a better source, then run verify again. At most 2 passes. Never change a quote to text that is not on the page.
-7. **Publish**: run `python3 tools/build.py`, then `open site/index.html`.
-8. **Commit**: `git add -A && git commit -m "Edition $DAY"` (local only: never push).
+7. **Build**: run `python3 tools/build.py`, then `open docs/index.html`.
+8. **Publish**: `git add -A && git commit -m "Edition $DAY" && git push origin main`. This updates the public site at https://aru-yadav.github.io/dawnline/. Push only if verify.py ran and the build succeeded. Never force-push, and never push to any other remote or branch.
 9. Your final message: a 5-line summary of the top stories, plus the verification summary line.
 
 ## Sections (`id`: title)
@@ -80,4 +80,4 @@ Tiers:
 Every story needs at least 2 claims. A story that could be VERIFIED should cite 2 independent outlets: two papers running the same wire copy count as one.
 
 ## Boundaries
-Only read the web and write inside `~/Documents/Daily Brief`. Do not send email or messages, post anything, push to git, buy anything or trade anything.
+Only read the web and write inside `~/Documents/Daily Brief`. Do not send email or messages, post anywhere else, buy anything or trade anything. The only thing you publish is the `git push origin main` in step 8.

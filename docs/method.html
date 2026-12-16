@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>How we verify — The Dawnline</title>
+<meta name="description" content="Yesterday, verified. Every morning at six."><link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+</head><body>
+<header class="top"><a class="brand" href="index.html">The Dawnline</a>
+<nav><a href="index.html">Today</a><a href="archive.html">Archive</a><a href="search.html">Search</a><a href="method.html">How we verify</a>
+<button id="theme" aria-label="Toggle dark mode">◐</button></nav></header>
+<main class="prose"><h1>How we verify</h1>
+<p>The Dawnline is written every morning by an AI research agent and checked by code before anything is published.</p>
+<h2>1 · Collect</h2><p>About forty curated feeds — wire and newsroom RSS, regulators and central banks (PIB, RBI, the Fed), arXiv and journals — are pulled for the previous day (India Standard Time). Duplicates are removed by URL, title and summary, and reports of the same event from different outlets are grouped so we can see how many independent newsrooms covered it.</p>
+<h2>2 · Research and write</h2><p>The agent reads the actual articles, records every fact it uses together with a short verbatim quote from the source, and writes only from that record. Each story is broken into separate claims.</p>
+<h2>3 · Check in code</h2><p>A verifier re-downloads every cited page and looks for each quote. A claim counts only if its quote is found. The badge comes from this check, not from the writer:</p>
+<ul><li><span class="badge v">Verified</span> a primary source (government, regulator, filing, paper) or two or more independent established newsrooms.</li>
+<li><span class="badge s">Single source</span> one established newsroom so far.</li>
+<li><span class="badge d">Disputed / developing</span> reports conflict, or the facts are still moving.</li>
+<li>Anything else is dropped and does not appear.</li></ul>
+<p>Pages behind a paywall cannot be re-downloaded. They count only if the agent read them during research, and they show as <i class="ck unreachable">unreachable</i> so you can see it.</p>
+<h2>Source tiers</h2><p><b>Primary</b>: governments, regulators, courts, company filings, peer-reviewed papers. <b>Established newsrooms</b>: Reuters, AP, Bloomberg, FT, BBC, The Hindu, Indian Express, Mint, Business Standard, Nature and the like. <b>Other</b>: never enough on its own.</p>
+<h2>Limits</h2><p>Automated checks confirm that a quote exists in a source, not that the source is right. Two outlets repeating the same wire story are not truly independent. Read the linked sources before you act on anything, and treat the markets and dates sections as information, not advice.</p>
+<h2>Built on ideas from open source</h2><p>Feed-first collection and a “so what” per story (ai-news-agent / margulis94); three-step deduplication (xsmvp/ai-daily-news); grouping one story across outlets (daybrief, FactNews); source scoring by credibility, recency and corroboration (news_intelligence); claim-by-claim checking (VeriRAG); and fuzzy-matching quotes against the source page (Fact-Check-Agent).</p></main>
+<footer><p><b>The Dawnline</b> — Yesterday, verified. Every morning at six.</p><p>Every story links to its sources. Badges are assigned by an automated citation check, not by the writer. <a href="method.html">Method</a>.</p>
+<p class="fine">Not investment advice. Summaries are machine-assisted; read the sources for full context.</p></footer>
+<script src="assets/app.js"></script></body></html>

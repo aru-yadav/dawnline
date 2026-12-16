@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Render the static site from data/*.json (verified editions).
 
-  site/index.html          latest edition
-  site/e/YYYY-MM-DD.html   every edition
-  site/archive.html        all editions
-  site/method.html         how sourcing and verification work
-  site/search.html + search.json
+  docs/index.html          latest edition
+  docs/e/YYYY-MM-DD.html   every edition
+  docs/archive.html        all editions
+  docs/method.html         how sourcing and verification work
+  docs/search.html + search.json
 Stories the verifier marked UNVERIFIED are never rendered.
 """
 import json, html, shutil
@@ -13,7 +13,7 @@ from pathlib import Path
 from datetime import date
 
 BASE = Path(__file__).resolve().parent.parent
-DATA, SITE = BASE / "data", BASE / "site"
+DATA, SITE = BASE / "data", BASE / "docs"   # docs/ is what GitHub Pages serves
 NAME, TAGLINE = "The Dawnline", "Yesterday, verified. Every morning at six."
 BADGE = {"VERIFIED": ("Verified", "v"), "SINGLE_SOURCE": ("Single source", "s"), "DISPUTED": ("Disputed / developing", "d")}
 TIER = {1: "Primary", 2: "Established newsroom", 3: "Other"}
@@ -131,6 +131,10 @@ def main():
             for st in s["stories"]:
                 if st["verification"]["badge"] != "UNVERIFIED":
                     index.append(dict(d=ed["day"], s=s["title"], h=st["headline"], t=st["summary"], id=st["id"], b=BADGE[st["verification"]["badge"]][1]))
+    if not eds:
+        (SITE / "index.html").write_text(page(NAME, f'<div class="mast"><p class="dl">Coming soon</p><h1>{NAME}</h1><p class="tag">{TAGLINE}</p></div>'
+            '<main class="prose"><p>The first edition publishes at 06:00 IST. Each morning an AI editor reads yesterday’s news across India, geopolitics, markets, AI, tech, quantum, science, ethics and deep-tech &amp; defence, and code checks every citation before anything goes out.</p>'
+            '<p><a href="method.html">How we verify →</a></p></main>'))
     if eds:
         (SITE / "index.html").write_text(page(f"{NAME} — {nice(eds[0]['day'])}", edition_html(eds[0], ""), "", eds[0].get("editor_note", TAGLINE)))
     rows = "".join(f'<li><a href="e/{d["day"]}.html"><time>{e(nice(d["day"]))}</time><span>{e(next((st["headline"] for s in d["sections"] for st in s["stories"] if st["verification"]["badge"]!="UNVERIFIED"), ""))}</span></a>'
@@ -138,6 +142,7 @@ def main():
     (SITE / "archive.html").write_text(page(f"Archive — {NAME}", f'<main class="prose"><h1>Archive</h1><ol class="archive">{rows}</ol></main>'))
     (SITE / "method.html").write_text(page(f"How we verify — {NAME}", METHOD.format(name=NAME)))
     (SITE / "search.html").write_text(page(f"Search — {NAME}", SEARCH))
+    (SITE / ".nojekyll").write_text("")
     (SITE / "search.json").write_text(json.dumps(index, ensure_ascii=False))
     print(f"built {len(eds)} edition(s), {len(index)} stories -> {SITE}")
 
