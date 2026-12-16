@@ -1,0 +1,174 @@
+{
+ "india": [
+  [
+   "The Hindu",
+   "https://www.thehindu.com/news/national/feeder/default.rss"
+  ],
+  [
+   "Indian Express",
+   "https://indianexpress.com/section/india/feed/"
+  ],
+  [
+   "Press Information Bureau",
+   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=India+government+OR+parliament+OR+supreme+court+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "world": [
+  [
+   "BBC",
+   "https://feeds.bbci.co.uk/news/world/rss.xml"
+  ],
+  [
+   "Al Jazeera",
+   "https://www.aljazeera.com/xml/rss/all.xml"
+  ],
+  [
+   "The Guardian",
+   "https://www.theguardian.com/world/rss"
+  ],
+  [
+   "The Hindu",
+   "https://www.thehindu.com/news/international/feeder/default.rss"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=geopolitics+OR+diplomacy+OR+summit+OR+sanctions+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "economy": [
+  [
+   "Reserve Bank of India",
+   "https://www.rbi.org.in/pressreleases_rss.xml"
+  ],
+  [
+   "Federal Reserve",
+   "https://www.federalreserve.gov/feeds/press_all.xml"
+  ],
+  [
+   "Mint",
+   "https://www.livemint.com/rss/economy"
+  ],
+  [
+   "Business Standard",
+   "https://www.business-standard.com/rss/economy-102.rss"
+  ],
+  [
+   "BBC",
+   "https://feeds.bbci.co.uk/news/business/rss.xml"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=Sensex+OR+Nifty+OR+%22Wall+Street%22+OR+%22central+bank%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "business": [
+  [
+   "Economic Times",
+   "https://economictimes.indiatimes.com/rssfeedsdefault.cms"
+  ],
+  [
+   "Mint",
+   "https://www.livemint.com/rss/companies"
+  ],
+  [
+   "CNBC",
+   "https://www.cnbc.com/id/10001147/device/rss/rss.html"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=acquisition+OR+IPO+OR+earnings+OR+SEBI+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "ai": [
+  [
+   "MIT Technology Review",
+   "https://www.technologyreview.com/feed/"
+  ],
+  [
+   "arXiv",
+   "https://rss.arxiv.org/rss/cs.AI"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+Anthropic+OR+%22Google+DeepMind%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "tech": [
+  [
+   "Ars Technica",
+   "https://feeds.arstechnica.com/arstechnica/index"
+  ],
+  [
+   "The Verge",
+   "https://www.theverge.com/rss/index.xml"
+  ],
+  [
+   "TechCrunch",
+   "https://techcrunch.com/feed/"
+  ],
+  [
+   "IEEE Spectrum",
+   "https://spectrum.ieee.org/feeds/feed.rss"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=semiconductor+OR+chip+OR+cybersecurity+OR+ISRO+OR+SpaceX+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "quantum": [
+  [
+   "The Quantum Insider",
+   "https://thequantuminsider.com/feed/"
+  ],
+  [
+   "arXiv",
+   "https://rss.arxiv.org/rss/quant-ph"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=quantum+computing+OR+%22National+Quantum+Mission%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "science": [
+  [
+   "Nature",
+   "https://www.nature.com/nature.rss"
+  ],
+  [
+   "Quanta",
+   "https://www.quantamagazine.org/feed/"
+  ],
+  [
+   "New Scientist",
+   "https://www.newscientist.com/feed/home/"
+  ]
+ ],
+ "ethics": [
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=%22AI+ethics%22+OR+privacy+ruling+OR+%22human+rights%22+OR+bioethics+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ],
+ "field": [
+  [
+   "Defense News",
+   "https://www.defensenews.com/arc/outboundfeeds/rss/"
+  ],
+  [
+   "Inc42",
+   "https://inc42.com/feed/"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=DRDO+OR+iDEX+OR+%22Ministry+of+Defence%22+OR+%22defence+startup%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ],
+  [
+   "Google News",
+   "https://news.google.com/rss/search?q=deeptech+startup+India+funding+OR+raises+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+ ]
+}

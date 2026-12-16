@@ -1,0 +1,16 @@
+{"day":"2026-12-15","published":"06:00 IST, 16 Dec 2026","editor_note":"TEST FIXTURE — checks the verifier and site builder.",
+"markets":[{"name":"Nifty 50","close":"n/a","change_pct":"","as_of":"","source_url":"https://www.nseindia.com"}],
+"sections":[
+ {"id":"front","title":"Front Page","stories":[
+  {"id":"india-us-trade","headline":"India and US announce interim trade deal","summary":"Test summary.","why_it_matters":"Test.","founder_angle":"Test founder angle.","sources":[],
+   "claims":[{"text":"India and the US announced the substantial conclusion of an interim trade deal.","evidence":[
+     {"url":"https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece","outlet":"The Hindu","tier":2,"quote":"India and the United States announced in a joint statement that both countries have","source_headline":"India, U.S. announce substantial conclusion of interim trade deal"},
+     {"url":"https://www.business-standard.com/economy/news/india-us-announce-substantial-conclusion-interim-trade-deal-17-per-cent-tariff-126121500206_1","outlet":"Business Standard","tier":2,"quote":"announce substantial conclusion of interim trade deal","source_headline":"India, US announce substantial conclusion of interim trade deal","agent_checked":true}]}]},
+  {"id":"fake","headline":"FABRICATED story that must be dropped","summary":"x","why_it_matters":"x","sources":[],
+   "claims":[{"text":"Made up.","evidence":[{"url":"https://indianexpress.com/article/india/india-canada-australia-to-deepen-cooperation-in-ai-chip-design-11007442/","outlet":"Indian Express","tier":2,"quote":"the moon was declared a union territory of india on tuesday","source_headline":"India, Canada, Australia to deepen cooperation in AI, chip design"}]}]}
+ ]},
+ {"id":"tech","title":"Technology","stories":[
+  {"id":"ai-chip","headline":"India, Canada, Australia to deepen AI and chip-design cooperation","summary":"Test.","why_it_matters":"Test.","sources":[],
+   "claims":[{"text":"The three countries agreed to deepen cooperation in AI and chip design.","evidence":[{"url":"https://indianexpress.com/article/india/india-canada-australia-to-deepen-cooperation-in-ai-chip-design-11007442/","outlet":"Indian Express","tier":2,"quote":"this assumes significance at a time when the US and China are in a race to develop AI","source_headline":"India, Canada, Australia to deepen cooperation in AI, chip design"}]}]}
+ ]}],
+"watch":[{"date":"17 Dec","event":"Test event","why":"Test"}],"roundup":[{"text":"Test item.","url":"https://example.com","outlet":"Example"}]}
