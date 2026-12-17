@@ -1,0 +1,3344 @@
+{
+ "day": "2026-12-16",
+ "published": "06:00 IST, 17 Dec 2026",
+ "editor_note": "The India–EU free trade agreement was signed in Brussels on the day Trump's G20 ended without full consensus, and four US states sued the frontier AI labs. 38 of 38 feeds were up (598 story clusters), plus targeted searches; Indian court stories (the Supreme Court collegium pick, SEBI's grey-market advisory) had no Tier 1–2 source we could fetch, so they run in the roundup. This is the first edition, so there are no continuity links.",
+ "markets": [
+  {
+   "name": "Sensex",
+   "close": "83,537.32",
+   "change_pct": "-1.09%",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.kotakneo.com/news/market-news/closing-bell-16-december-2026-bears-take-control-of-d-street-as-bse-sensex-and-nifty-50-tumble-due-to-several-headwinds/"
+  },
+  {
+   "name": "Nifty 50",
+   "close": "25,666.70",
+   "change_pct": "-0.90%",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-16-december-2026.html"
+  },
+  {
+   "name": "Bank Nifty",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "S&P 500",
+   "close": "6,974.08",
+   "change_pct": "+1.17%",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+  },
+  {
+   "name": "Nasdaq",
+   "close": "23,448.50",
+   "change_pct": "+1.5%",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+  },
+  {
+   "name": "Dow",
+   "close": "47,916.42",
+   "change_pct": "+0.4%",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+  },
+  {
+   "name": "FTSE 100",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "Nikkei 225",
+   "close": "58,033.11",
+   "change_pct": "-0.28%",
+   "as_of": "16 Dec close",
+   "source_url": "https://armenpress.am/en/article/1268506"
+  },
+  {
+   "name": "Hang Seng",
+   "close": "21,956.81",
+   "change_pct": "-0.77%",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.bbntimes.com/companies/hong-kong-stock-exchange-today-hang-seng-falls-0-77-to-21-956-81-closing-below-22-000-on-fed-rate-fears"
+  },
+  {
+   "name": "USD/INR",
+   "close": "92.11",
+   "change_pct": "rupee -12 paise (provisional)",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.freepressjournal.in/business/rupee-slips-to-9211-against-us-dollar-costlier-crude-oil-sensex-crash-put-currency-under-pressure"
+  },
+  {
+   "name": "EUR/USD",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "Brent",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "Gold",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "US 10Y",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "India 10Y",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  },
+  {
+   "name": "Bitcoin",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "16 Dec",
+   "source_url": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "front",
+   "title": "Front Page",
+   "stories": [
+    {
+     "id": "india-eu-fta-signed",
+     "headline": "India and EU sign their free trade agreement in Brussels",
+     "summary": "India and the European Union signed their long-negotiated free trade agreement in Brussels on Wednesday, after Prime Minister Narendra Modi met Ursula von der Leyen and Antonio Costa. Deal documents reported by The Hindu show labour-intensive sectors such as textiles, leather, marine products and chemicals getting immediate duty-free access. Business Standard reports the pact is likely to take effect in three to four months; von der Leyen called for it to enter into force as soon as possible.",
+     "why_it_matters": "It locks in preferential access to a market of nearly two billion people at a time when both sides are hedging against China and an unpredictable US tariff regime.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "India and the EU signed the trade agreement on Wednesday.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-and-eu-ink-mother-of-all-deals-unlock-25-trillion-market-126121601546_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "India and the European Union (EU) on Wednesday signed one of their largest bilateral trade agreements, opening up the bloc’s vast market to Indian exporters",
+         "source_headline": "India and EU ink 'mother of all deals', unlock $25 trillion market",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.livemint.com/economy/india-eu-free-trade-agreement-fta-11797434422580.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January",
+         "source_headline": "India, EU sign free trade agreement to reduce dependence on China, US",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Labour-intensive sectors get immediate duty-free access, according to deal documents.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/business/Economy/several-labour-surplus-indian-sectors-to-see-immediate-duty-free-access-under-eu-fta/article71823355.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "stands to benefit a number of labour-intensive sectors in India such as agriculture, marine exports, textiles, leather and footwear, and chemicals",
+         "source_headline": "Several labour-surplus Indian sectors to see immediate duty-free access under EU FTA",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The agreement is likely to take effect in three to four months.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-and-eu-ink-mother-of-all-deals-unlock-25-trillion-market-126121601546_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "Agreement likely to take effect in three to four months",
+         "source_headline": "India and EU ink 'mother of all deals', unlock $25 trillion market",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Modi called the deal a 'golden chapter' in India-EU relations.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/golden-chapter-pm-modi-lauds-india-european-union-trade-deal-11008959/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "Prime Minister Narendra Modi on Wednesday lauded the India-European Union trade deal, calling it a \"golden chapter\" in the relations between the two blocs.",
+         "source_headline": "‘Golden chapter’: PM Modi lauds India-European Union trade deal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Von der Leyen urged that the FTA come into force as soon as possible.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/von-der-leyen-outlines-three-pronged-approach-to-deepen-india-eu-ties-126121601589_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "She said India and the European Union (EU) must stand together and maintain momentum on their free trade agreement",
+         "source_headline": "Von der Leyen outlines three-pronged approach to deepen India-EU ties",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.business-standard.com/economy/news/india-and-eu-ink-mother-of-all-deals-unlock-25-trillion-market-126121601546_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      },
+      {
+       "url": "https://www.livemint.com/economy/india-eu-free-trade-agreement-fta-11797434422580.html",
+       "outlet": "Mint",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/business/Economy/several-labour-surplus-indian-sectors-to-see-immediate-duty-free-access-under-eu-fta/article71823355.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://indianexpress.com/article/india/golden-chapter-pm-modi-lauds-india-european-union-trade-deal-11008959/",
+       "outlet": "Indian Express",
+       "tier": 2
+      },
+      {
+       "url": "https://www.business-standard.com/economy/news/von-der-leyen-outlines-three-pronged-approach-to-deepen-india-eu-ties-126121601589_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "EU defence and aerospace primes now have a cleaner trade framework for sourcing components from India; an Indian deep-tech firm with EU-grade quality certification should map which of its products move to zero duty and pitch European integrators before the pact takes effect.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard",
+       "indian express",
+       "mint",
+       "the hindu"
+      ],
+      "claims": 5,
+      "claims_supported": 5
+     }
+    },
+    {
+     "id": "g20-doral-rifts",
+     "headline": "Trump's G20 ends without full consensus; Brazil refuses to endorse the Doral Declaration",
+     "summary": "The G20 summit hosted by Donald Trump at his Doral golf club in Florida exposed rifts: Brazil declined to endorse the Doral Declaration over the omission of climate language, text it saw as legitimising unilateral US tariffs, and the exclusion of South Africa. Brazil, Canada and Mexico announced their own framework for cooperation on trade and critical minerals. Trump said the US could accept AI guardrails if China did too, and Xinhua reported that China and the US agreed to cooperate in the chip sector.",
+     "why_it_matters": "A G20 without consensus weakens it as a forum, and leaves the US-China pair — not the group — setting terms on chips and AI.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Brazil declined to endorse the G20 declaration.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "Brazil has declined to endorse the text of the G20 declaration, objecting to the omission of climate change and energy-transition language",
+         "source_headline": "Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Amitabh Kant said the lack of full consensus breaks with tradition.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "India’s former G20 Sherpa Amitabh Kant flagged that the US not receiving a full consensus on the Doral Declaration “breaks with tradition”",
+         "source_headline": "Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Brazil, Canada and Mexico announced a new cooperation framework at the summit.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Brazil, Canada and Mexico announced on Tuesday (December 15, 2026) a new framework for cooperation on trade, critical minerals",
+         "source_headline": "World leaders chart own course, expose rifts with Trump at G-20",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Trump said the US could agree to AI guardrails if China does too.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "U.S. President Donald Trump said Washington could agree to guardrails on artificial intelligence if Beijing does too",
+         "source_headline": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Xinhua reported that China and the US agreed to cooperate on chips.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/china-us-agree-to-cooperate-on-chips-in-xi-trump-talks/article71824229.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "China and the United States have agreed to “cooperate in the chip sector to achieve mutual benefit and win-win outcomes”, the official Xinhua news agency reported",
+         "source_headline": "China, U.S. agree to cooperate on chips in Xi-Trump talks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
+       "outlet": "Indian Express",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/china-us-agree-to-cooperate-on-chips-in-xi-trump-talks/article71824229.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Any US-China thaw on chip sales could ease global GPU and memory supply, but it also loosens the 'trusted alternative to China' pitch Indian hardware firms lean on; keep the China+1 case grounded in security, not scarcity.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "indian express",
+       "the hindu"
+      ],
+      "claims": 5,
+      "claims_supported": 5
+     }
+    },
+    {
+     "id": "india-us-500bn",
+     "headline": "Trump says India will buy $500 billion of US goods under the interim trade deal",
+     "summary": "US President Donald Trump said India has agreed to spend $500 billion on American products as the outcome of the interim trade deal, after the two sides announced a 'substantial conclusion' of negotiations; no signing date has been set. Mint reports that semiconductors and networking equipment could account for $150–200 billion of the five-year commitment, and that Indian companies could spend up to $40 billion a year on US-made AI chips and data-centre gear.",
+     "why_it_matters": "If the number holds, it reshapes India's import bill toward US tech and energy, but the figure is Trump's and the deal is not yet signed.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Trump said India agreed to spend $500 billion to buy American products.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "India has agreed to spend $500 billion to buy American products, U.S. President Donald Trump said.",
+         "source_headline": "India agrees to spend $500 billion to buy American products: Trump",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "No date has been set for signing the deal.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "announcing “substantial conclusion” of the negotiations, but no date has been set for the signing of the deal",
+         "source_headline": "India agrees to spend $500 billion to buy American products: Trump",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Semiconductors and networking equipment are expected to account for $150–200 billion.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "with semiconductors and networking equipment expected to account for $150 billion to $200 billion of that amount",
+         "source_headline": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Indian firms could spend up to $40 billion a year on US-made AI chips.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "Indian companies could spend up to $40 billion annually on US-made AI chips, including Nvidia's graphics processing units (GPUs)",
+         "source_headline": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Large committed purchases of US GPUs and networking gear may crowd out — or create integration and services work around — Indian compute hardware; founders in AI infrastructure should watch which items end up on the purchase list.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "mint",
+       "the hindu"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "states-sue-frontier-ai",
+     "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and Chinese labs to halt high-risk AI",
+     "summary": "A bipartisan group of four state attorneys general — Rhode Island, Kentucky, New Mexico and New Hampshire — filed suit in Rhode Island federal court against US and Chinese AI developers, asking a judge to halt the development and release of new high-risk AI systems until their safety can be independently verified. The defendants include Alphabet, Anthropic, OpenAI, Meta and SpaceX, as well as Alibaba, DeepSeek, Moonshot AI and Z.ai. The states rely on existing negligence and public-nuisance law rather than new AI statutes.",
+     "why_it_matters": "If courts accept that existing tort law reaches frontier AI, it creates a regulatory path that does not depend on Congress.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Four states sued major American and Chinese AI companies seeking to block release of risky AI systems.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Four U.S. states have sued major American and Chinese AI companies, seeking a court order to block the development and release of AI systems",
+         "source_headline": "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified",
+         "source_headline": "State AGs say they don’t need new laws to rein in frontier AI",
+         "check": {
+          "status": "matched",
+          "score": 0.95
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The defendants include US and Chinese labs.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, as well as against Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai.",
+         "source_headline": "State AGs say they don’t need new laws to rein in frontier AI",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The AGs invoke existing negligence and public-nuisance laws.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development",
+         "source_headline": "State AGs say they don’t need new laws to rein in frontier AI",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Indian AI and defence-AI startups building on US frontier models should plan for model-release delays or new safety-verification requirements upstream; evaluation and assurance tooling is a growing market.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "ukraine-russia-swap",
+     "headline": "Russia and Ukraine complete the war's largest prisoner swap as Kyiv is struck",
+     "summary": "Russia and Ukraine exchanged 2,004 prisoners of war over two days in Belarus, with US envoys Steve Witkoff and Jared Kushner present — the largest swap of the war, the BBC reports. As the exchange began, Russian missile strikes killed at least seven people in Kyiv. Separately, President Volodymyr Zelenskyy said he would be willing to step down and not seek re-election if that would end the war.",
+     "why_it_matters": "The swap and Zelenskyy's offer suggest movement in US-brokered talks, but strikes on Kyiv show the fighting continues.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "2,004 prisoners were exchanged over two days, the largest swap of the war.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Some 502 prisoners on each side were swapped on Wednesday, taking the total exchanged over the two days to 2,004.",
+         "source_headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Russian strikes killed at least seven people in Kyiv as the swap began.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Russian missile strikes killed at least seven people in Ukraine’s capital as a major prisoner swap between the warring sides began in neighbouring Belarus",
+         "source_headline": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Zelenskyy said he would be willing to step down if it ended the war.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "Ukrainian President Volodymyr Zelenskiy said he would be willing to step down and not seek re-election if it would end the war with Russia.",
+         "source_headline": "Zelenskyy says he would be willing to step down if Russia ends the war",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+       "outlet": "BBC",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "defense news",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "chhattisgarh-assembly-stormed",
+     "headline": "Panel to probe intelligence failure after tribal protesters stormed Chhattisgarh Assembly",
+     "summary": "Hundreds of protesters under the Sarva Adivasi Samaj banner stormed and vandalised the new Chhattisgarh Assembly in New Raipur on Tuesday, forcing the evacuation of the Chief Minister, Speaker, ministers and MLAs. The Indian Express reports the group had told the government and police 15 days earlier that it planned a three-phase protest including a gherao of the Vidhan Sabha; a high-level committee is now probing why the warnings went unheeded.",
+     "why_it_matters": "A breach of a state legislature after advance notice is a serious security and governance failure in a state with long-running tribal grievances.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Protesters stormed and vandalised the Chhattisgarh Assembly.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "hundreds of tribal protesters under the banner of Sarva Adivasi Samaj (SAS) stormed the newly constructed legislative assembly in New Raipur and vandalised it",
+         "source_headline": "Before Chhattisgarh assembly was stormed, tribals warned of gherao; panel to look at intel failure",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Chief Minister, Speaker, ministers and MLAs were evacuated.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "The Chief Minister, along with the Speaker, ministers, and MLAs, had to be evacuated from the Assembly on Tuesday",
+         "source_headline": "Before Chhattisgarh assembly was stormed, tribals warned of gherao; panel to look at intel failure",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The group had warned officials in advance; a committee is probing the lapse.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "On November 30, Thakur submitted a memorandum to the DGP, Chhattisgarh Police, and the Chief Secretary informing them about the plan.",
+         "source_headline": "Before Chhattisgarh assembly was stormed, tribals warned of gherao; panel to look at intel failure",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+       "outlet": "Indian Express",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "indian express"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Geopolitics & World",
+   "stories": [
+    {
+     "id": "israel-undof-nepal",
+     "headline": "Israeli artillery kills four Nepalese UN peacekeepers in southern Syria",
+     "summary": "The Israeli military said an artillery shell fired during operations in southern Syria 'inadvertently' struck a post of the UN disengagement observer force (Undof), killing four Nepalese peacekeepers and wounding 10 other UN staff. The strike came a day before the UN Security Council was due to vote on extending the mission's mandate by six months, Al Jazeera reports.",
+     "why_it_matters": "Peacekeeper deaths ahead of a mandate vote raise pressure on Undof's future in the Golan buffer zone.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Israel's military killed four Nepalese peacekeepers in a strike it called inadvertent.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.",
+         "source_headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The UN Security Council votes on Undof's mandate a day after the attack.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "just one day before the UN Security Council votes on whether to extend their mandate for another six months",
+         "source_headline": "Israeli attack on UN troops raises questions over Syria mission",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+       "outlet": "The Guardian",
+       "tier": 2
+      },
+      {
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the guardian"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "west-bank-settlements",
+     "headline": "Israel's new government approves first West Bank settlement expansion",
+     "summary": "Israel approved thousands of new homes in the occupied West Bank and gave official status to three outposts, the first settlement expansion under the new government. Defence Minister Avigdor Lieberman promised more construction. The approvals came a day after EU foreign policy chief Kaja Kallas visited Tel Aviv to reset relations.",
+     "why_it_matters": "The move undercuts the EU-Israel reset and hardens facts on the ground.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Israel approved thousands of homes and legalised three outposts.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”",
+         "source_headline": "Israel approves new settlement expansion in occupied West Bank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The defence minister pledged further construction.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "“We are committed to strengthening the settlement enterprise and we will continue to act to address the housing needs of the residents,”",
+         "source_headline": "Israel approves new settlement expansion in occupied West Bank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+       "outlet": "The Guardian",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the guardian"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "bangladesh-victory-day",
+     "headline": "Bangladesh tightens security on Victory Day amid fears Hasina may return",
+     "summary": "Bangladesh marked its 55th Victory Day with heightened security near the Indian border, amid fears that ousted Prime Minister Sheikh Hasina could try to return from exile in India, The Hindu reports.",
+     "why_it_matters": "Hasina's stated wish to return from India keeps Dhaka-Delhi ties tense.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Security was tightened on Victory Day amid fears Hasina could return.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/bangladesh-marks-victory-day-under-shadow-of-hasina-return/article71824190.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "security was tightened amid fears that ousted Prime Minister Sheikh Hasina could attempt to return from exile",
+         "source_headline": "Bangladesh marks Victory Day under shadow of Hasina return",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Bangladesh marked 55 years since independence.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/bangladesh-marks-victory-day-under-shadow-of-hasina-return/article71824190.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Bangladesh marks its 55th Victory Day amid heightened security following Sheikh Hasina's announcement that she wants to return from India.",
+         "source_headline": "Bangladesh marks Victory Day under shadow of Hasina return",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/bangladesh-marks-victory-day-under-shadow-of-hasina-return/article71824190.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "turkey-s400",
+     "headline": "Erdogan says Turkey is in talks with Indonesia and Russia on offloading its S-400s",
+     "summary": "Turkish President Recep Tayyip Erdogan said Ankara is in talks with Indonesia and Russia about offloading its S-400 air-defence systems, and that Trump told him at the G20 that the fighter jets Turkey wants were 'all set to go'. US law bars Turkey from the F-35 programme as long as it holds the S-400s; Jakarta has said it has no plans to acquire them.",
+     "why_it_matters": "Removing the S-400 obstacle would reopen Turkey's path to US fighters and reshape a major NATO arms dispute.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Erdogan said Trump told him the jets Turkey wants were 'all set to go'.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "U.S. President Donald Trump told him at the summit that the fighter jets Ankara wants to buy were \"all set to go,\"",
+         "source_headline": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "US law bars Turkey from the F-35 while it holds S-400s.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "As long as it possesses them, U.S. law bars Turkey from rejoining the program or buying the F-35 fighter jets that it wants.",
+         "source_headline": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "canada-csis-iran",
+     "headline": "Canada's spy chief says Iran probably behind attacks on synagogues and US consulate",
+     "summary": "CSIS director Dan Rogers said a gun-for-hire network behind drive-by shootings at Toronto synagogues, Jewish businesses and the US consulate bears 'the hallmarks of Iranian tradecraft'. He said CSIS-federal police coordination on Iran-related threats rose by nearly 40% this year.",
+     "why_it_matters": "Canada is naming Iran publicly as a domestic security threat.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Rogers linked the shootings to Iranian tradecraft.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”",
+         "source_headline": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Coordination with federal police on Iran threats rose nearly 40%.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "coordination between the CSIS and federal police on Iran-related threats had increased by nearly 40% this year",
+         "source_headline": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+       "outlet": "The Guardian",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the guardian"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy & Markets",
+   "stories": [
+    {
+     "id": "india-flash-pmi-dec",
+     "headline": "India's private sector hits seven-month high in December flash PMI",
+     "summary": "HSBC's flash India PMI showed private-sector activity at a seven-month high in December, with demand improving at its fastest pace since June and manufacturing output rising to 59.4 from 58. Business confidence fell to a five-month low and input-cost pressures edged higher.",
+     "why_it_matters": "Strong demand data cushion an equity market under pressure from IT selling and US rate worries.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Manufacturing output index rose to 59.4 from 58.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/india-business-activity-seven-month-high-december-2026-hsbc-s-flash-pmi-11797406895778.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The manufacturing output index increased to 59.4 from 58, signalling stronger factory production.",
+         "source_headline": "India’s business activity hits seven-month high in December on stronger demand",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Demand improved at the fastest pace since June.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/india-business-activity-seven-month-high-december-2026-hsbc-s-flash-pmi-11797406895778.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "India’s private sector continued to expand, with demand improving at its fastest pace since June.",
+         "source_headline": "India’s business activity hits seven-month high in December on stronger demand",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Business sentiment fell to a five-month low.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/india-business-activity-seven-month-high-december-2026-hsbc-s-flash-pmi-11797406895778.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "although positive sentiment fell to a five-month low in December",
+         "source_headline": "India’s business activity hits seven-month high in December on stronger demand",
+         "check": {
+          "status": "matched",
+          "score": 0.88
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/economy/india-business-activity-seven-month-high-december-2026-hsbc-s-flash-pmi-11797406895778.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Faster factory growth means tighter capacity at contract manufacturers and component suppliers; lock in vendor slots and lead times early for 2027 builds.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "india-crude-imports-nov",
+     "headline": "India's crude imports fall 16% in November to lowest since August",
+     "summary": "India's crude oil imports fell about 16% month-on-month in November to 19.65 million tonnes, the lowest since August, and were down about 6.2% year-on-year, according to Petroleum Planning and Analysis Cell data reported by Business Standard. Product imports rose 7.5% from October.",
+     "why_it_matters": "Lower crude intake trims the import bill as the rupee trades near 92 to the dollar.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Crude imports fell about 16% in November to 19.65 million tonnes.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-s-crude-oil-imports-fall-16-in-november-to-lowest-since-august-126121600595_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "crude oil imports fell around 16% in November from the previous month to 19.65 million metric tons, their lowest level since",
+         "source_headline": "India's crude oil imports hit lowest level since August, fall 16% in Nov",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Imports were down about 6.2% year-on-year.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-s-crude-oil-imports-fall-16-in-november-to-lowest-since-august-126121600595_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "On an annual basis, crude oil imports were down around 6.2% from 20.94 million tons in November last year",
+         "source_headline": "India's crude oil imports hit lowest level since August, fall 16% in Nov",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.business-standard.com/economy/news/india-s-crude-oil-imports-fall-16-in-november-to-lowest-since-august-126121600595_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "uk-cpi-boe",
+     "headline": "UK inflation holds steady as Bank of England weighs a hike",
+     "summary": "UK inflation held steady in November as cheaper petrol and diesel offset higher food and clothing costs, the ONS said. Most analysts expect the Bank of England to raise its base rate from 4% to 4.25% at Thursday's meeting, though the BBC describes the vote as on a knife-edge.",
+     "why_it_matters": "A BoE hike alongside last week's Fed increase would confirm a global tightening turn that pressures emerging-market currencies, including the rupee.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "UK prices rose at the same pace overall in November.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Prices continued to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November",
+         "source_headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Most analysts expect a rise from 4% to 4.25%.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%",
+         "source_headline": "Interest rate vote on knife-edge ahead of decision",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+       "outlet": "BBC",
+       "tier": 2
+      },
+      {
+       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+       "outlet": "BBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "us-stocks-rebound",
+     "headline": "Wall Street rebounds as chip stocks lead the biggest gain since Thanksgiving",
+     "summary": "The S&P 500 rose 1.2%, the Nasdaq 1.5% and the Dow 0.4% on Wednesday, led by Micron, Nvidia and other AI-related stocks, the AP reports. Airlines fell as oil rose, Treasury yields climbed, and indexes fell across much of Europe and Asia.",
+     "why_it_matters": "The rally followed two down days driven by Fed rate fears; it is a bounce, not yet a trend change.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The S&P 500 climbed 1.2%.",
+       "evidence": [
+        {
+         "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
+         "outlet": "AP",
+         "tier": 2,
+         "quote": "The S&P 500 climbed 1.2% Wednesday after flipping between modest losses and gains early in the day.",
+         "source_headline": "How major US stock indexes fared Wednesday 12/16/2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "AI-related stocks led the gains.",
+       "evidence": [
+        {
+         "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
+         "outlet": "AP",
+         "tier": 2,
+         "quote": "Micron Technology, Nvidia and other AI-related stocks helped lead the way.",
+         "source_headline": "How major US stock indexes fared Wednesday 12/16/2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
+       "outlet": "AP",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "ap"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business & Finance",
+   "stories": [
+    {
+     "id": "am-naik-dies",
+     "headline": "AM Naik, who built L&T into a defence-to-nuclear conglomerate, dies at 84",
+     "summary": "Anil Manibhai Naik, L&T's chairman emeritus and longest-serving leader, died on 16 December aged 84. He joined Larsen & Toubro as a junior engineer in 1965 and over 58 years turned it into a diversified group spanning infrastructure, defence, aerospace, nuclear power, IT and financial services.",
+     "why_it_matters": "Naik made L&T India's largest private defence and nuclear contractor, the model for private-sector participation in strategic programmes.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "AM Naik died on 16 December at 84.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "died on Wednesday, 16 December, at the age of 84",
+         "source_headline": "AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84",
+         "check": {
+          "status": "matched",
+          "score": 0.86
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "He transformed L&T into a diversified conglomerate including defence and aerospace.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "a diversified global conglomerate with interests spanning infrastructure, defence, aerospace, nuclear power, information technology and financial services",
+         "source_headline": "AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "L&T's defence arm — production partner for the Zorawar light tank — remains a key prime for Indian deep-tech suppliers to team with.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "apple-micron-8-5bn",
+     "headline": "Apple and Micron sign $8.5 billion deal for US-made memory chips",
+     "summary": "Apple and Micron signed an $8.5 billion deal for US-made advanced memory chips, including components for Apple's in-house 5G modems, with production expected from 2028, Mint reports citing Reuters. Micron plans to invest more than $1 billion to expand its Virginia facility; its shares rose 5%.",
+     "why_it_matters": "It is another large onshoring commitment under Trump-era pressure, and lifted chip stocks on the day.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Apple and Micron signed an $8.5 billion memory chip deal.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "Apple and Micron signed an $8.5 billion deal for US-made advanced memory chips, including components for Apple’s in-house 5G modems.",
+         "source_headline": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Micron shares rose 5% on the news.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "Micron's shares rose 5% in the wake of this announcement.",
+         "source_headline": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "motherson-akebono-imi",
+     "headline": "Motherson buys Akebono Brake and Integrated Micro-Electronics for up to $533 million",
+     "summary": "Samvardhana Motherson said it will buy Japan's Akebono Brake Industry and the Philippines' Integrated Micro-Electronics in cash deals worth up to $533 million, entering braking systems and electronics manufacturing.",
+     "why_it_matters": "India's largest auto-parts maker is buying electronics capability abroad rather than building it — a signal of where it sees value in EV supply chains.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Motherson will acquire Akebono and IMI for up to $533 million.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/motherson-bets-on-brakes-electronics-with-533-million-acquisitions-11797420100359.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "will acquire Japanese brake maker Akebono Brake Industry Co. and Philippine electronics manufacturer Integrated Micro-Electronics Inc. in cash deals worth up to $533 million",
+         "source_headline": "Motherson bets on brakes, electronics with $533 million acquisitions",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The deals take its acquisition tally to 56 since 2002.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/motherson-bets-on-brakes-electronics-with-533-million-acquisitions-11797420100359.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "take the Vivek Chaand Sehgal-led firm’s tally to 56 since 2002, including 34 in the past six years",
+         "source_headline": "Motherson bets on brakes, electronics with $533 million acquisitions",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/motherson-bets-on-brakes-electronics-with-533-million-acquisitions-11797420100359.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "An electronics-manufacturing acquirer of this size may look for Indian design or embedded-systems partners; EMS-adjacent hardware startups should take note.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "incred-listing",
+     "headline": "InCred Holdings ends debut 8.5% above IPO price after weak open",
+     "summary": "Shares of InCred Holdings, parent of lending-tech unicorn InCred Financial Services, recovered from a weak listing to close at ₹141.09 on the NSE, 8.53% above the ₹130 issue price, Inc42 reports. The ₹1,494 crore IPO was subscribed 4.41 times.",
+     "why_it_matters": "A recovered debut keeps India's late-2026 IPO window open for new-age lenders.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "InCred closed 8.53% above its issue price on NSE.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The stock closed at ₹141.09 on the NSE, 8.53% above its ₹130 issue price",
+         "source_headline": "[Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The IPO was subscribed 4.41 times.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "InCred Holdings makes a muted stock market debut after its ₹1,494 Cr IPO was subscribed 4.41X",
+         "source_headline": "[Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "prudential-icici-life",
+     "headline": "IRDAI lets Prudential shed promoter tag at ICICI Life, with 18 months to cut stake below 10%",
+     "summary": "Insurance regulator IRDAI approved Prudential's reclassification from promoter to investor at ICICI Life Insurance, on condition it cuts its stake below 10% within 18 months, Mint reports. Prudential is preparing to acquire 75% of Bharti Life Insurance.",
+     "why_it_matters": "The ruling sets a template for foreign insurers switching Indian partners now that FDI limits have been eased.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Prudential must cut its ICICI Life stake below 10% within 18 months.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/irdai-reclassifies-prudential-as-investor-sets-18-month-deadline-for-icici-life-stake-cut-11797421248107.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "the UK insurer must cut its stake to below 10% within 18 months",
+         "source_headline": "Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Prudential plans to acquire 75% of Bharti Life.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/irdai-reclassifies-prudential-as-investor-sets-18-month-deadline-for-icici-life-stake-cut-11797421248107.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "as it prepares to acquire a 75% stake in Bharti Life Insurance",
+         "source_headline": "Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/irdai-reclassifies-prudential-as-investor-sets-18-month-deadline-for-icici-life-stake-cut-11797421248107.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "stories": [
+    {
+     "id": "ai-safety-sworn-statements",
+     "headline": "Former OpenAI and Anthropic researchers allege safety standards were bent to stay competitive",
+     "summary": "Newly public sworn statements from former Anthropic and OpenAI researchers allege that commercial pressure shaped safety decisions — including a claim that Anthropic loosened its own security requirements eight days before launching Claude Opus 4 in May 2025, and that OpenAI researchers were told to put a positive spin on evidence of AI misbehaviour, TechCrunch reports. These are allegations; the article does not report findings against the companies.",
+     "why_it_matters": "The statements surfaced the same day four states sued frontier labs, adding evidentiary weight to calls for external safety verification.",
+     "developing_from": null,
+     "disputed": true,
+     "claims": [
+      {
+       "text": "Former researchers alleged Anthropic loosened security requirements before a launch.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements.",
+         "source_headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The allegations come from sworn statements.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "These allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers",
+         "source_headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "google-titanium-cyber-model",
+     "headline": "Google launches Titanium, a dedicated frontier cyber model, to a small set of partners",
+     "summary": "Google released Titanium, its first dedicated cybersecurity frontier model, to a small group of partner organisations, saying it outperforms rival labs' cyber models. Google says it is built for seven areas including vulnerability discovery, exploitation, penetration testing, malware reverse engineering and AI red teaming.",
+     "why_it_matters": "Offensive-capable AI is moving into gated, purpose-built products — a dual-use capability defence buyers will want and regulators will watch.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Google launched Titanium to a small set of partners.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations",
+         "source_headline": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Titanium covers seven areas of security work.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Titanium has been designed to handle seven specific areas of security work: vulnerability discovery, exploitation, penetration testing, bug patching",
+         "source_headline": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Indian cyber-defence startups face AI-accelerated exploit discovery from the attacker side; this also signals the kind of model-access partnerships Indian agencies may seek.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "bots-outnumber-humans",
+     "headline": "Bots now account for about three in five web requests, Cloudflare data shows",
+     "summary": "Cloudflare's annual internet review found that bots account for roughly three in five web requests, outnumbering humans for the first time, MIT Technology Review reports.",
+     "why_it_matters": "AI agents and crawlers are now the web's majority traffic, changing how sites are monetised and secured.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Bots account for roughly three in five web requests.",
+       "evidence": [
+        {
+         "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+         "outlet": "MIT Technology Review",
+         "tier": 2,
+         "quote": "For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review.",
+         "source_headline": "Bots have taken over the internet. The data confirms it",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Bots now outnumber humans online.",
+       "evidence": [
+        {
+         "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+         "outlet": "MIT Technology Review",
+         "tier": 2,
+         "quote": "That might be because bots now outnumber humans for the first time.",
+         "source_headline": "Bots have taken over the internet. The data confirms it",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+       "outlet": "MIT Technology Review",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mit technology review"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Technology",
+   "stories": [
+    {
+     "id": "nvidia-huang-hearing",
+     "headline": "Huang admitted more encounters with foreigners to Congress as Nvidia stock sits 50% off its peak",
+     "summary": "Nvidia CEO Jensen Huang admitted further sexual encounters with foreigners in a closed congressional hearing, the BBC reports, weeks after he was reinstated following his November resignation over an affair with an alleged Chinese spy. US officials believe that partner, a Megaspeed executive, fed information to Beijing; Megaspeed reportedly bought $4.8 billion of Nvidia chips. Nvidia shares closed Tuesday at $119.18, down 50% from their October peak.",
+     "why_it_matters": "Governance risk at the world's key AI-chip supplier is now a national-security story, with export-control implications.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Huang admitted more encounters with foreigners in a closed hearing.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive",
+         "source_headline": "Nvidia's Jensen Huang admitted more sexual encounters with foreigners in closed hearing",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "US officials believe Huang's affair partner is a Chinese spy.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "U.S. officials believe that one of Huang’s affair partners, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing.",
+         "source_headline": "The unfolding Jensen Huang scandal: a timeline",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Nvidia shares fell 50% from their all-time high.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Shares of the chip company fell 3.6% to $119.18, or less than half the level it reached at its peak period in early October.",
+         "source_headline": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+       "outlet": "BBC",
+       "tier": 2
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Expect tighter end-use scrutiny on Nvidia GPU sales to third-country intermediaries; Indian buyers of large GPU clusters should keep end-user documentation clean.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "techcrunch",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "dprk-crypto-7-4bn",
+     "headline": "North Korean hackers stole a record $7.4 billion in crypto in 2026, TRM Labs says",
+     "summary": "North Korean hackers were behind a record $7.4 billion in cryptocurrency thefts in 2026 — more than 83% of all crypto heists — according to TRM Labs, driven largely by the $6.36 billion Binance theft.",
+     "why_it_matters": "State-backed hacking at this scale funds weapons programmes and is a live threat to any exchange or treasury.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "North Korean hackers stole a record $7.4 billion in 2026.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "North Korean hackers were behind a record $7.4 billion in cryptocurrency thefts this year, according to new data from blockchain analysis firm TRM Labs.",
+         "source_headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+         "check": {
+          "status": "matched",
+          "score": 0.95
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Binance theft accounted for $6.36 billion.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "The firm attributed the spike to the massive $6.36 billion theft from cryptocurrency exchange giant Binance",
+         "source_headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "cyera-1bn",
+     "headline": "Agent-security startup Cyera raises $1 billion at a $20 billion valuation",
+     "summary": "Cyera, which sells a platform to monitor and approve AI-agent behaviour, raised $1 billion at a $20 billion valuation, up from $12 billion in June. Israeli early-stage firm Cyberstarts led the round with Goldman Sachs, Accel, Sequoia and Blackstone participating.",
+     "why_it_matters": "Investors are pricing agent security as a core layer of the AI stack.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Cyera raised $1 billion at a $20 billion valuation.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "noting that the cash infusion brings its total valuation to $20 billion",
+         "source_headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Cyberstarts led the round.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "The latest funding round was led by Cyberstarts, an Israeli cyber-focused early-stage venture capital firm",
+         "source_headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Agent governance is a fundable category; Indian security startups with AI-agent controls for government or defence networks have a clear global comparable.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "starlink-india-spectrum",
+     "headline": "Starlink seeks experimental spectrum to test India-made terminals, report says",
+     "summary": "Starlink has reportedly asked the Department of Telecommunications for a two-year allocation of experimental spectrum to test its India-made satellite broadband terminals, Inc42 reports.",
+     "why_it_matters": "Local terminal manufacturing is part of Starlink's path to an Indian commercial launch.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Starlink asked DoT for experimental spectrum.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Satcom operator Starlink has asked DoT for a two-year allocation of experimental spectrum to test its India-made satellite terminals.",
+         "source_headline": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The terminals are India-made.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Elon Musk-led satcom operator Starlink has reportedly asked the telecom department (DoT) for a two-year allocation of experimental spectrum",
+         "source_headline": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Local Starlink terminal production opens supply-chain slots for Indian RF, antenna and enclosure makers.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum",
+   "stories": [
+    {
+     "id": "ionq-iisc-coe",
+     "headline": "IonQ and IISc sign MoU for a quantum computing Centre of Excellence in Bengaluru",
+     "summary": "IonQ signed a memorandum of understanding with the Indian Institute of Science to set up a joint quantum computing Centre of Excellence; IISc faculty and students will get cloud access to IonQ's trapped-ion machines through Amazon Braket. IonQ describes IISc as the quantum computing hub under the National Quantum Mission. The same day, Karnataka and the US state of Maryland signed a Joint Declaration of Intent on cooperation in quantum, AI and other technologies.",
+     "why_it_matters": "A US quantum hardware leader is anchoring itself in India's NQM hub, which brings in access and talent but also vendor lock-in.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "IonQ announced an MoU with IISc to establish a quantum Centre of Excellence.",
+       "evidence": [
+        {
+         "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+         "outlet": "IonQ",
+         "tier": 1,
+         "quote": "The agreement intends to establish a joint Centre of Excellence for quantum computing in India.",
+         "source_headline": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://news.careers360.com/ionq-iisc-sign-mou-set-up-quantum-computing-coe-in-bengaluru",
+         "outlet": "Careers360",
+         "tier": 3,
+         "quote": "on Wednesday announced an MoU with IISc, Bengaluru, to set up a joint CoE for quantum computing in India",
+         "source_headline": "IISc researchers, students to get cloud access to IonQ quantum computers",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Researchers will get cloud access to IonQ systems via Amazon Braket.",
+       "evidence": [
+        {
+         "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+         "outlet": "IonQ",
+         "tier": 1,
+         "quote": "Researchers will access IonQ systems through Amazon Braket, the quantum computing service of Amazon Web Services (AWS).",
+         "source_headline": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "IISc is the NQM's quantum computing hub.",
+       "evidence": [
+        {
+         "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+         "outlet": "IonQ",
+         "tier": 1,
+         "quote": "IISc serves as the quantum computing hub under India’s National Quantum Mission",
+         "source_headline": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Karnataka and Maryland signed a Joint Declaration of Intent.",
+       "evidence": [
+        {
+         "url": "https://www.deccanherald.com/business/karnataka-maryland-to-cooperate-in-quantum-tech-ai-4257174",
+         "outlet": "Deccan Herald",
+         "tier": 3,
+         "quote": "The Government of Karnataka and the State of Maryland, United States of America, on Wednesday signed a Joint Declaration of Intent (JDI)",
+         "source_headline": "Karnataka & Maryland to cooperate in Quantum Tech, AI",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+       "outlet": "IonQ",
+       "tier": 1
+      },
+      {
+       "url": "https://news.careers360.com/ionq-iisc-sign-mou-set-up-quantum-computing-coe-in-bengaluru",
+       "outlet": "Careers360",
+       "tier": 3
+      },
+      {
+       "url": "https://www.deccanherald.com/business/karnataka-maryland-to-cooperate-in-quantum-tech-ai-4257174",
+       "outlet": "Deccan Herald",
+       "tier": 3
+      }
+     ],
+     "founder_angle": "Indian quantum-software and algorithm startups can partner with IISc to get access to trapped-ion hardware; hardware startups face a well-funded foreign incumbent courting the same national hub.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "careers360",
+       "deccan herald",
+       "ionq"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "qphox-series-a",
+     "headline": "QphoX raises €25 million to build optical interconnects for distributed quantum computers",
+     "summary": "Dutch company QphoX raised €25 million in a Series A co-led by Wind Capital and Santander Climate Fund to advance its quantum transducer, which converts microwave photons to optical photons to link quantum processors.",
+     "why_it_matters": "Interconnects are a bottleneck to scaling quantum computers beyond a single cryostat; capital is flowing to that layer.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "QphoX raised €25 million in a Series A.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "today announced that it has raised €25 million (USD $29 million at the time funding closed) in a Series A funding round co-led by Wind Capital and Santander Climate Fund",
+         "source_headline": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Its transducer converts microwave photons into optical photons.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "The company’s quantum transducer converts microwave photons into optical photons",
+         "source_headline": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+       "outlet": "The Quantum Insider",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the quantum insider"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "dwave-gate-model-sale",
+     "headline": "QuantumCT buys D-Wave's first gate-model quantum computer for $15 million",
+     "summary": "Connecticut's public-private partnership QuantumCT bought a D-Wave gate-model quantum computer for $15 million, becoming the first customer for D-Wave's gate-model systems. D-Wave says its first 17-qubit gate-model system is operational and being benchmarked.",
+     "why_it_matters": "State-backed purchases of on-premise quantum hardware are a model India's state quantum missions could copy.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "QuantumCT paid $15 million for a D-Wave gate-model system.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company's first customer for its gate-model systems.",
+         "source_headline": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "D-Wave's first 17-qubit gate-model system is operational.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "D-Wave has completed its first 17-qubit gate-model system, which is now operational and undergoing benchmarking",
+         "source_headline": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+       "outlet": "The Quantum Insider",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the quantum insider"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "pennylane-2",
+     "headline": "Xanadu releases PennyLane 2.0 for fault-tolerant quantum programming",
+     "summary": "Xanadu released PennyLane 2.0 in open beta, adding tools for resource estimation, compilation and development of fault-tolerant quantum programs.",
+     "why_it_matters": "Toolchains are shifting from noisy-device experiments toward fault-tolerant algorithm design.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Xanadu released PennyLane 2.0 in open beta.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs.",
+         "source_headline": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "PennyLane is an open-source framework for resource estimation.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "PennyLane® is the leading open-source framework for quantum resource estimation and one of the most widely used quantum software platforms in the world.",
+         "source_headline": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+       "outlet": "The Quantum Insider",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the quantum insider"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Research",
+   "stories": [
+    {
+     "id": "ai-emissions-nature-cc",
+     "headline": "AI could raise cumulative emissions 11% by 2040 — or cut them 1.4% — study finds",
+     "summary": "A paper in Nature Climate Change (doi:10.1038/s41558-026-02793-9) used expert elicitation and an integrated assessment model to estimate AI's effect on greenhouse-gas emissions to 2040. Phys.org reports the study finds cumulative CO₂ emissions could be 11% higher than in a no-AI scenario if AI is misaligned with climate goals, or 1.4% lower with effective policy.",
+     "why_it_matters": "It is one of the first attempts to put AI into mainstream climate-mitigation pathways; the spread shows policy, not technology, decides the sign.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The paper finds AI impacts are missing from mitigation assessments.",
+       "evidence": [
+        {
+         "url": "https://www.nature.com/articles/s41558-026-02793-9",
+         "outlet": "Nature Climate Change",
+         "tier": 1,
+         "quote": "These impacts are not represented in recent assessments of climate change mitigation.",
+         "source_headline": "Artificial intelligence drives divergent emission futures",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Emissions could be 11% higher with misaligned AI.",
+       "evidence": [
+        {
+         "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+         "outlet": "Phys.org",
+         "tier": 3,
+         "quote": "cumulative global CO₂ emissions between now and 2040 could be 11% higher than in a scenario without AI",
+         "source_headline": "AI could increase global emissions by 11% by 2040, study finds",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "HTTP Error 403: Forbidden"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "With climate-aligned AI, emissions could be 1.4% lower.",
+       "evidence": [
+        {
+         "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+         "outlet": "Phys.org",
+         "tier": 3,
+         "quote": "In a future with climate alignment of AI, including effective policy intervention, emissions could instead be 1.4% lower.",
+         "source_headline": "AI could increase global emissions by 11% by 2040, study finds",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "HTTP Error 403: Forbidden"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.nature.com/articles/s41558-026-02793-9",
+       "outlet": "Nature Climate Change",
+       "tier": 1
+      },
+      {
+       "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+       "outlet": "Phys.org",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "nature climate change",
+       "phys.org"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics, Law & Society",
+   "stories": [
+    {
+     "id": "google-ftc-coppa-1bn",
+     "headline": "Google pays record $1 billion to settle FTC claims it pushed AI on children",
+     "summary": "Google agreed to pay $1 billion to settle Federal Trade Commission claims under the Children's Online Privacy Protection Act — the largest COPPA penalty ever. It will let K-12 schools and parents choose a version of Search without AI Overviews or AI Mode, reversing its earlier position that AI could not be separated from Search. The FTC's consumer-protection chief said Google had 'pushed' AI tools onto children.",
+     "why_it_matters": "Regulators are treating default-on AI for minors as a privacy and consumer-protection violation, a precedent for every AI-in-education product.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The penalty is the largest ever under COPPA.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998.",
+         "source_headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "marking the largest settlement to date under the Children’s Online Privacy Protection Act (COPPA), Reuters says",
+         "source_headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Schools can choose Search without AI features.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "the company announced that it will allow K-12 school administrators to choose a version of Google Search that does not have AI features",
+         "source_headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Parents can switch to a 'web search mode' without AI Overviews or AI Mode.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/google-to-pay-1-billion-to-settle-ftc-children-s-privacy-claims-give-schools-ai-free-search-11797440933541.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "Under the settlement, Google will be required to let parents and schools switch to \"web search mode\", a version of Google Search that does not include AI Overviews or AI Mode",
+         "source_headline": "Google to pay $1 billion to settle FTC children’s privacy claims, give schools AI-free search",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The FTC said Google had pushed AI tools onto children.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Mufarrige said Google \"had pushed\" its AI tools and features onto children.",
+         "source_headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+       "outlet": "BBC",
+       "tier": 2
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      },
+      {
+       "url": "https://www.livemint.com/companies/news/google-to-pay-1-billion-to-settle-ftc-children-s-privacy-claims-give-schools-ai-free-search-11797440933541.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Indian ed-tech or AI products used by schools should build an AI-off mode and child-specific consent now; NCPCR is preparing social-media rules for children in India.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "mint",
+       "techcrunch"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "Your Field: Deep-Tech, Defence & Startups",
+   "stories": [
+    {
+     "id": "zorawar-leh-airlift",
+     "headline": "IAF flies the 25-tonne Zorawar light tank to Leh for high-altitude trials",
+     "summary": "An IAF C-17 Globemaster III airlifted the DRDO-developed Zorawar light tank from Chandigarh to Leh, at 10,628 feet, on Wednesday. ThePrint, citing PTI, reports earlier tests were done in desert conditions and this airlift is for high-altitude trials, with induction into the Army expected in 2027. L&T is the production partner.",
+     "why_it_matters": "Rapid air-mobility of an indigenous tank to Ladakh is the operational case for Zorawar against China's Type 15 deployments.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "An IAF C-17 airlifted Zorawar from Chandigarh to Leh.",
+       "evidence": [
+        {
+         "url": "https://www.tribuneindia.com/news/defence/indian-air-force-airlifts-indigenous-25-tonne-zorawar-light-tank-from-chandigarh-to-leh/",
+         "outlet": "The Tribune",
+         "tier": 3,
+         "quote": "An Indian Air Force (IAF) C-17 transport aircraft on Wednesday airlifted the 25-tonne indigenous Light Tank ‘Zorawar’ from Chandigarh to Leh",
+         "source_headline": "Indian Air Force plane flies indigenous 25-tonne Zorawar light tank from Chandigarh to Leh",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.greaterkashmir.com/security/iaf-airlifts-indigenous-light-tank-zorawar-from-chandigarh-to-leh-12916849",
+         "outlet": "Greater Kashmir",
+         "tier": 3,
+         "quote": "an Indian Air Force C-17 Globemaster III aircraft airlifted the 25-tonne indigenous light tank 'Zorawar' from Chandigarh to Leh",
+         "source_headline": "IAF airlifts indigenous light tank 'Zorawar' from Chandigarh to Leh",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://theprint.in/india/zorawar-tank-airlifted-in-iafs-c-17-globemaster-to-leh-for-high-altitude-trial/3128732/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Previously, tests were done in desert conditions, and the latest airlift is for doing high-altitude trials.",
+         "source_headline": "Zorawar tank airlifted in IAF's C-17 Globemaster to Leh for high-altitude trial",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Induction into the Army is expected in 2027.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/zorawar-tank-airlifted-in-iafs-c-17-globemaster-to-leh-for-high-altitude-trial/3128732/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "The compact and lightweight tank is expected to be inducted into the Army in 2027, they said.",
+         "source_headline": "Zorawar tank airlifted in IAF's C-17 Globemaster to Leh for high-altitude trial",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.tribuneindia.com/news/defence/indian-air-force-airlifts-indigenous-25-tonne-zorawar-light-tank-from-chandigarh-to-leh/",
+       "outlet": "The Tribune",
+       "tier": 3
+      },
+      {
+       "url": "https://www.greaterkashmir.com/security/iaf-airlifts-indigenous-light-tank-zorawar-from-chandigarh-to-leh-12916849",
+       "outlet": "Greater Kashmir",
+       "tier": 3
+      },
+      {
+       "url": "https://theprint.in/india/zorawar-tank-airlifted-in-iafs-c-17-globemaster-to-leh-for-high-altitude-trial/3128732/",
+       "outlet": "ThePrint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "High-altitude trials are where sub-systems fail — cold-start power, thermal sights, tracks, comms. Suppliers of ruggedised electronics should engage CVRDE and L&T on trial findings and the 2027 production batches.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "greater kashmir",
+       "the tribune",
+       "theprint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "dsc-a22-delivered",
+     "headline": "Navy takes delivery of Titagarh-built Diving Support Craft A22 at Visakhapatnam",
+     "summary": "The Indian Navy took delivery of Diving Support Craft A22 (Yard 327), designed and built by Titagarh Rail Systems, at Naval Dockyard Visakhapatnam on 15 December. The Navy says about 70% of the main and auxiliary equipment on DSC-class vessels comes from domestic manufacturers; the catamaran will serve the Eastern Naval Command for underwater maintenance, repair, salvage and rescue. The Statesman calls it the second vessel delivered under the project.",
+     "why_it_matters": "A rail-wagon maker delivering warships in series shows how open naval shipbuilding has become to non-traditional yards.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "DSC A22 was delivered on 15 December at Visakhapatnam.",
+       "evidence": [
+        {
+         "url": "https://indiannavy.gov.in/content/delivery-dsc-a22-yard-327-diving-support-craft-dsc-project-indian-navy",
+         "outlet": "Indian Navy",
+         "tier": 1,
+         "quote": "was been delivered to the Indian Navy on 15 Dec 2026 at Naval Dockyard, Visakhapatnam",
+         "source_headline": "DELIVERY OF DSC A22 (YARD 327) OF DIVING SUPPORT CRAFT (DSC) PROJECT TO THE INDIAN NAVY",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        },
+        {
+         "url": "https://www.thestatesman.com/india/indian-navy-receives-second-diving-support-craft-from-titagarh-rail-systems-1503675113.html",
+         "outlet": "The Statesman",
+         "tier": 3,
+         "quote": "with the indigenously built DSC A22 (Yard 327) being delivered at Naval Dockyard, Visakhapatnam, on December 15",
+         "source_headline": "Indian Navy receives second Diving Support Craft from Titagarh Rail Systems",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The vessel was designed and built by Titagarh Rail Systems.",
+       "evidence": [
+        {
+         "url": "https://indiannavy.gov.in/content/delivery-dsc-a22-yard-327-diving-support-craft-dsc-project-indian-navy",
+         "outlet": "Indian Navy",
+         "tier": 1,
+         "quote": "The vessel has been indigenously designed and constructed by M/s Titagarh Rail Systems Limited (TRSL), Kolkata.",
+         "source_headline": "DELIVERY OF DSC A22 (YARD 327) OF DIVING SUPPORT CRAFT (DSC) PROJECT TO THE INDIAN NAVY",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It augments the Eastern Naval Command for underwater maintenance and salvage.",
+       "evidence": [
+        {
+         "url": "https://indiannavy.gov.in/content/delivery-dsc-a22-yard-327-diving-support-craft-dsc-project-indian-navy",
+         "outlet": "Indian Navy",
+         "tier": 1,
+         "quote": "The induction of DSC A22 has augmented the Eastern Naval Command of Indian Navy with a specialised platform",
+         "source_headline": "DELIVERY OF DSC A22 (YARD 327) OF DIVING SUPPORT CRAFT (DSC) PROJECT TO THE INDIAN NAVY",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://indiannavy.gov.in/content/delivery-dsc-a22-yard-327-diving-support-craft-dsc-project-indian-navy",
+       "outlet": "Indian Navy",
+       "tier": 1
+      },
+      {
+       "url": "https://www.thestatesman.com/india/indian-navy-receives-second-diving-support-craft-from-titagarh-rail-systems-1503675113.html",
+       "outlet": "The Statesman",
+       "tier": 3
+      }
+     ],
+     "founder_angle": "70% indigenous equipment on small auxiliaries means steady demand for Indian marine electronics, diving systems and pumps — a reachable entry point to naval supply chains.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "indian navy",
+       "the statesman"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "india-deeptech-funding",
+     "headline": "Indian deep-tech funding: VyomIC, Aktoria, Dynolt raise; ex-Peak XV MDs launch $335M fund",
+     "summary": "Bengaluru spacetech VyomIC raised $11.5 million led by Zerodha's Rainmatter to build LEO satellites; robotics startup Aktoria Robotics raised a $6 million seed led by Accel; and power-electronics maker Dynolt raised $5 million led by Transition VC. Separately, former Peak XV managing directors launched Mettle Capital with a $335 million maiden fund that will back seed to Series B rounds, including in deep tech, Inc42 reports.",
+     "why_it_matters": "Early-stage hardware rounds are getting done, and a new mid-sized fund names deep tech in its mandate.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "VyomIC raised $11.5 million led by Rainmatter.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Bengaluru-based spacetech startup VyomIC has raised $11.5 Mn (about ₹106.5 Cr) in a funding round led by Zerodha’s Rainmatter.",
+         "source_headline": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Aktoria Robotics raised a $6 million seed led by Accel.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Aktoria Robotics has raised $6 Mn in a seed funding round led by Accel, with participation from Pioneer Fund, Duke Capital Partners",
+         "source_headline": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Dynolt raised $5 million led by Transition VC.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Dynolt raises $5 Mn led by Transition VC to expand power electronics manufacturing and R&D, after deploying over one lakh EV chargers.",
+         "source_headline": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Mettle Capital will invest $5–30 million each in about 20 startups.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Mettle Capital will invest $5 Mn-$30 Mn each in around 20 startups, backing seed to Series B rounds in AI, consumer, fintech, and deeptech",
+         "source_headline": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Mettle Capital writes $5–30 million cheques across about 20 startups — a new lead-investor option for Indian hardware companies raising Series A or B.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "pentagon-elite-8",
+     "headline": "Hegseth expands Pentagon 'Drone Dominance' to eight categories, including counter-drone",
+     "summary": "US Defense Secretary Pete Hegseth said the Drone Dominance programme will expand beyond small attack drones to eight categories he called the 'Elite 8', including strike drones, drone boats, ground drones and counter-drone systems. Separately, General Atomics will spend about $600 million to restart MQ-9 Reaper production after the US Air Force lost as many as 40 Reapers in operations since February.",
+     "why_it_matters": "Attrition of high-end drones is pushing the US toward mass-produced, cheaper unmanned systems across domains.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Drone Dominance will expand to eight categories.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories",
+         "source_headline": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Elite 8 includes drone boats, ground drones and counter-drone systems.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "The Elite 8 includes strike drones, drone boats, ground drones and counter-drone systems.",
+         "source_headline": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "General Atomics will spend about $600 million to resume Reaper production.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "General Atomics is taking steps to resume its MQ-9 Reaper drone production line in San Diego with an estimated expenditure of about $600 million.",
+         "source_headline": "General Atomics to spend around $600 million to resume Reaper drone production",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The USAF has lost as many as 40 Reapers since February.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "Since the end of February, the U.S. Air Force has lost as many as 40 of its MQ-9 Reaper drones in military operations",
+         "source_headline": "General Atomics to spend around $600 million to resume Reaper drone production",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+       "outlet": "Defense News",
+       "tier": 2
+      },
+      {
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "The US spec categories — drone boats, ground robots, counter-UAS — mirror iDEX challenge areas; Indian startups can benchmark against them and target allied export markets.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "army-crewless-cargo",
+     "headline": "US Army sends Saronic's crewless cargo ship on a 90-day logistics trial",
+     "summary": "The US Army sent an uncrewed cargo ship, the Marauder, on a 90-day trial between the continental US and Caribbean and Central American ports, in partnership with defence-tech firm Saronic — the US's first autonomous overseas cargo mission, according to Saronic.",
+     "why_it_matters": "Autonomous sealift is moving from demos to sustained logistics trials.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Army sent a cargo ship with no crew on a 90-day trial.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial",
+         "source_headline": "US Army sends crewless cargo ship on 90-day logistics trial",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It is a partnership with Saronic.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "The effort is a partnership between U.S. Army Western Hemisphere Command and Saronic",
+         "source_headline": "US Army sends crewless cargo ship on 90-day logistics trial",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Autonomous maritime logistics is a natural fit for Indian Navy island-support needs; startups in marine autonomy have a clear reference programme.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "cochin-shipyard-hydrogen",
+     "headline": "Cochin Shipyard launches three export vessels, including a hydrogen-powered container ship",
+     "summary": "Cochin Shipyard launched three vessels for international clients at once: a zero-emission hydrogen-powered container ship for Samskip of the Netherlands, a hybrid commissioning service operation vessel for Cyprus's Pelagic Wind Services, and a hybrid-electric service operation vessel for a UK operator.",
+     "why_it_matters": "Indian yards are winning high-tech export orders, not just domestic naval work.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "CSL launched three vessels for international clients.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "launching three technologically advanced vessels for international clients simultaneously from its building dock",
+         "source_headline": "Cochin Shipyard launches 3 advanced vessels for international clients, including world's first hydrogen-powered ship",
+         "check": {
+          "status": "matched",
+          "score": 0.9
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "One is a hydrogen-powered container ship for Samskip.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The vessels include a zero-emission, hydrogen-powered container ship for Samskip of the Netherlands",
+         "source_headline": "Cochin Shipyard launches 3 advanced vessels for international clients, including world's first hydrogen-powered ship",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Green-shipping exports create demand for Indian power electronics, battery and hydrogen-handling subsystems at CSL.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "france-mgcs-tank",
+     "headline": "French lawmakers urge ending the joint tank programme with Germany",
+     "summary": "A report to the French National Assembly's defence committee called for ending the Franco-German Main Ground Combat System tank programme and developing a domestic tank, which it estimated would cost more than €9 billion and break even at about 800 tanks — requiring export markets.",
+     "why_it_matters": "European defence cooperation is fragmenting into national programmes, raising costs and export pressure.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "French lawmakers called for ending the MGCS programme with Germany.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "French lawmakers in a report to the National Assembly’s defense committee called for the government to officially end a program with Germany",
+         "source_headline": "French lawmakers call to end tank program with Germany, push for domestic tank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A domestic tank would cost over €9 billion.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "Developing a tank domestically would cost more than €9 billion (US$9.6 billion) and would break even financially at around 800 tanks",
+         "source_headline": "French lawmakers call to end tank program with Germany, push for domestic tank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "17 Dec",
+   "event": "Bank of England rate decision",
+   "why": "Most analysts expect a hike from 4% to 4.25% (BBC); a second major central bank tightening after the Fed adds pressure on the rupee and EM risk appetite."
+  },
+  {
+   "date": "17 Dec",
+   "event": "UN Security Council vote on renewing the Undof Golan mission",
+   "why": "The vote comes a day after an Israeli strike killed four Nepalese peacekeepers; it tests the mission's future."
+  },
+  {
+   "date": "17 Dec",
+   "event": "Micron quarterly earnings",
+   "why": "Comes after the $8.5B Apple deal; it is a read on AI memory demand and pricing that feeds into GPU-server costs."
+  },
+  {
+   "date": "18 Dec",
+   "event": "Cow Group to submit SpiceJet revival plan to MoCA/DGCA",
+   "why": "A proposed €3 billion revival plan for the cash-strapped airline (Mint); watch the regulators' response."
+  },
+  {
+   "date": "Within 3–4 months",
+   "event": "India–EU FTA expected to enter into force",
+   "why": "Business Standard reports it is likely to take effect in three to four months; tariff schedules then start to apply. Ratification steps are worth tracking now."
+  }
+ ],
+ "roundup": [
+  {
+   "text": "The Supreme Court collegium recommended Punjab & Haryana HC Chief Justice Ashwani Kumar Mishra for elevation; he would be in line to be CJI in May 2033.",
+   "url": "https://www.barandbench.com/news/collegium-recommends-elevation-of-justice-ashwani-kumar-mishra-to-supreme-court",
+   "outlet": "Bar & Bench"
+  },
+  {
+   "text": "SEBI told exchanges and intermediaries to stop publishing IPO grey-market premiums, citing misleading expectations of listing gains.",
+   "url": "https://www.tribuneindia.com/news/business/sebi-directs-regulated-entities-to-stop-publishing-ipo-grey-market-premiums",
+   "outlet": "The Tribune"
+  },
+  {
+   "text": "Anthropic is reportedly in early talks with Goldman Sachs, Apollo and Blackstone for about $17B of debt to buy Nvidia chips (Bloomberg, via TNW).",
+   "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+   "outlet": "The Next Web"
+  },
+  {
+   "text": "Ramp is raising $3B at a $78B valuation, its third raise this year.",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "outlet": "TechCrunch"
+  },
+  {
+   "text": "GE Aerospace will invest nearly $350M in a new Ohio plant for US military engine production.",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+   "outlet": "Defense News"
+  },
+  {
+   "text": "Infosys raises the minimum daily office time that counts towards attendance from 3.5 to 6 hours from 1 January 2027.",
+   "url": "https://indianexpress.com/article/india/infosys-raises-minimum-office-hours-six-from-january-1-2027-11007901/",
+   "outlet": "Indian Express"
+  },
+  {
+   "text": "Svatantra Microfin's Ananya Birla says promoters will keep over 51% and cut unsecured loans from 88% of the book to 60–70% over the long term.",
+   "url": "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html",
+   "outlet": "Mint"
+  },
+  {
+   "text": "First randomised trial in critically ill flu patients suggests Tamiflu gave no benefit and may raise 90-day mortality.",
+   "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/",
+   "outlet": "New Scientist"
+  },
+  {
+   "text": "Newly found 'superfast rotator' asteroids challenge assumptions about asteroid make-up.",
+   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "outlet": "Quanta"
+  },
+  {
+   "text": "Pakistan's military says 10 civilians and a soldier were killed in a separatist attack in Gwadar, Balochistan.",
+   "url": "https://www.thehindu.com/news/international/pakistan-military-says-10-civilians-killed-in-militant-attack/article71824191.ece",
+   "outlet": "The Hindu"
+  },
+  {
+   "text": "Yemen's Houthis say a Saudi strike killed 15 people, including nine children.",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strike-kills-15-mostly-children/article71824193.ece",
+   "outlet": "The Hindu"
+  },
+  {
+   "text": "Cuba says it is releasing more than 700 prisoners in a process brokered with the US and the Vatican.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+   "outlet": "BBC"
+  },
+  {
+   "text": "Maldives and Bangladesh discuss reviving SAARC during Muizzu's state visit to Dhaka.",
+   "url": "https://www.thehindu.com/news/international/presidents-of-maldives-bangladesh-discuss-revitalising-saarc/article71821394.ece",
+   "outlet": "The Hindu"
+  },
+  {
+   "text": "US Supreme Court agrees to review the $83M E. Jean Carroll defamation judgment against Trump.",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+   "outlet": "BBC"
+  }
+ ],
+ "verification_summary": {
+  "stories": 40,
+  "VERIFIED": 11,
+  "SINGLE_SOURCE": 28,
+  "DISPUTED": 1,
+  "UNVERIFIED": 0,
+  "claims": 103,
+  "grounded": 103,
+  "evidence": 110,
+  "matched": 106,
+  "checked_at": "2026-12-17T13:56+05:30",
+  "grounding": 1.0
+ }
+}
