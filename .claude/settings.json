@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(./data/**)",
+      "Write(./data/**)",
+      "WebSearch",
+      "WebFetch",
+      "Bash(python3 tools/collect.py:*)",
+      "Bash(python3 tools/verify.py:*)",
+      "Bash(python3 tools/build.py:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git add -A)",
+      "Bash(git commit -m:*)",
+      "Bash(git push origin main)",
+      "Bash(open docs/index.html)",
+      "Bash(ls:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)"
+    ]
+  }
+}
