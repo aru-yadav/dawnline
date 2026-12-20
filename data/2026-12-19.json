@@ -1,0 +1,2956 @@
+{
+ "day": "2026-12-19",
+ "published": "16:21 IST, 20 Dec 2026 (late edition)",
+ "editor_note": "A Saturday of unfinished business: the UN could not choose a leader, Washington widened its chip and Iran blacklists, and a state-run Indian bank lost about ₹92.5 crore to hackers. All 38 feeds were up (516 story clusters) and this edition cites 62 pages. It is late: the 06:00 run started in the afternoon. Markets were shut on Saturday, so closes are from Friday 18 December. Brent is n/a because sources disagreed on the settlement. Mint and Ars Technica could not be used today, and three Indian defence items run in the roundup because we found only Tier 3 sources for them.",
+ "markets": [
+  {
+   "name": "Sensex",
+   "close": "83,654.40",
+   "change_pct": "+0.08%",
+   "as_of": "18 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-gains-68-points-sensex-ends-higher-as-pharma-it-and-banking-stocks-lead-recovery/"
+  },
+  {
+   "name": "Nifty 50",
+   "close": "25,728.55",
+   "change_pct": "+0.27%",
+   "as_of": "18 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-gains-68-points-sensex-ends-higher-as-pharma-it-and-banking-stocks-lead-recovery/"
+  },
+  {
+   "name": "Bank Nifty",
+   "close": "63,909.60",
+   "change_pct": "+0.52%",
+   "as_of": "18 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-gains-68-points-sensex-ends-higher-as-pharma-it-and-banking-stocks-lead-recovery/"
+  },
+  {
+   "name": "S&P 500",
+   "close": "7,301.33",
+   "change_pct": "+1.46%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Nasdaq",
+   "close": "24,888.18",
+   "change_pct": "+1.92%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Dow",
+   "close": "49,574.63",
+   "change_pct": "+1.23%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "FTSE 100",
+   "close": "10,684.84",
+   "change_pct": "−1.0% (week)",
+   "as_of": "18 Dec close",
+   "source_url": "https://1trueinvesting.substack.com/p/this-week-on-the-ftse-18-december"
+  },
+  {
+   "name": "Nikkei 225",
+   "close": "60,482.35",
+   "change_pct": "+1.20%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Hang Seng",
+   "close": "22,006.64",
+   "change_pct": "+0.61%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "USD/INR",
+   "close": "92.35",
+   "change_pct": "rupee −8 paise",
+   "as_of": "18 Dec close (provisional)",
+   "source_url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-on-december-18-2026-enn26121801024"
+  },
+  {
+   "name": "EUR/USD",
+   "close": "1.067",
+   "change_pct": "−0.59%",
+   "as_of": "18 Dec",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Brent",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "18 Dec (sources disagree on the settlement)",
+   "source_url": ""
+  },
+  {
+   "name": "Gold",
+   "close": "$3,675.10",
+   "change_pct": "−1.59%",
+   "as_of": "18 Dec, futures",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "US 10Y",
+   "close": "4.98%",
+   "change_pct": "−1 bp",
+   "as_of": "18 Dec",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "India 10Y",
+   "close": "7.2191%",
+   "change_pct": "from 7.2385%",
+   "as_of": "18 Dec close",
+   "source_url": "https://squawknews.com/news/1101017-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2191-previous-close-7-2385"
+  },
+  {
+   "name": "Bitcoin",
+   "close": "~$45,510",
+   "change_pct": "−0.98%",
+   "as_of": "18 Dec, 4 pm ET",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  }
+ ],
+ "sections": [
+  {
+   "id": "front",
+   "title": "Front Page",
+   "stories": [
+    {
+     "id": "un-caretaker-chief",
+     "headline": "UN Security Council turns to a caretaker after failing to pick a new secretary-general",
+     "summary": "The UN Security Council agreed to put a senior UN official in charge temporarily after failing in 11 votes since July to choose António Guterres's successor, council diplomats said. It is the first such failure since 1961. Two diplomats named Catherine Pollard, a Guyanese UN under-secretary-general, as the proposed caretaker. The Council meets on Monday to formalise its choice, and the General Assembly must then approve it. Guterres leaves on 31 December.",
+     "why_it_matters": "The deadlock shows the five veto powers cannot agree even on who runs the UN, which weakens the body as several wars and peacekeeping drawdowns need managing.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Council agreed on a caretaker after failing to choose a secretary-general for the first time since 1961.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece",
+         "outlet": "The Hindu (AP)",
+         "tier": 2,
+         "quote": "after it failed to choose a new secretary-general for the first time since 1961",
+         "source_headline": "UN Security Council agrees to a senior official as caretaker after failing to pick a new leader",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The proposed caretaker is Catherine Pollard, according to diplomats.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece",
+         "outlet": "The Hindu (AP)",
+         "tier": 2,
+         "quote": "The proposed caretaker is Catherine Pollard, who has decades of experience at the UN and currently serves as undersecretary-general",
+         "source_headline": "UN Security Council agrees to a senior official as caretaker after failing to pick a new leader",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
+         "outlet": "Kyiv Independent",
+         "tier": 3,
+         "quote": "Catherine Pollard, who currently serves as undersecretary-general for management strategy, policy and compliance, will be considered for appointment as caretaker",
+         "source_headline": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Eleven votes since July failed to produce a winner.",
+       "evidence": [
+        {
+         "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
+         "outlet": "Kyiv Independent",
+         "tier": 3,
+         "quote": "UN Security Council members have failed to confirm a permanent chief in 11 separate votes since July",
+         "source_headline": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece",
+         "outlet": "The Hindu (AP)",
+         "tier": 2,
+         "quote": "The Security Council failed in 11 votes starting in July to agree on a new secretary-general.",
+         "source_headline": "UN Security Council agrees to a senior official as caretaker after failing to pick a new leader",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece",
+       "outlet": "The Hindu (AP)",
+       "tier": 2
+      },
+      {
+       "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
+       "outlet": "Kyiv Independent",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "kyiv independent",
+       "the hindu (ap)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "us-israel-arms-6bn",
+     "headline": "US moves $6 billion in arms to Israel over a senior Democrat’s holds",
+     "summary": "The US State Department confirmed $7.75 billion in arms sales to four countries. Senator Jeanne Shaheen, the top Democrat on the Senate Foreign Relations Committee, put Israel's share at $6 billion and said the administration had pushed through her long-standing holds. The department said the weapons would replenish Israeli stockpiles but did not give country-by-country amounts. Israeli Prime Minister Gadi Eisenkot visits Donald Trump on Tuesday.",
+     "why_it_matters": "It signals that US military supply to Israel continues under the new Israeli government, with Congress holding little practical power to stop it.",
+     "founder_angle": "Large US replenishment orders compete for the same munitions and component supply chains. If you depend on US-origin parts, check lead times with suppliers now.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The State Department notified Congress of 13 arms cases to four countries worth $7.75 billion.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+         "outlet": "The Hindu (AFP)",
+         "tier": 2,
+         "quote": "of 13 arms sales cases to 4 countries totaling $7.75 billion",
+         "source_headline": "U.S. approves $6 billion in arms sales to Israel",
+         "check": {
+          "status": "matched",
+          "score": 0.88
+         }
+        },
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "The Department of State confirmed to the BBC the US would sell $7.8bn (£6.1bn) in weapons to four countries, including Israel.",
+         "source_headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Shaheen put the Israeli share at $6 billion and said her holds were overridden.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "said the state department had ignored her concerns over what she described as a $6bn arms shipment to Israel",
+         "source_headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        },
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency",
+         "source_headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The department says the arms will replenish Israeli stockpiles.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "The state department said the arms would replenish stockpiles Israel used in military action against Hamas, Hezbollah and other adversaries.",
+         "source_headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Eisenkot is due to meet Trump on Tuesday.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+         "outlet": "The Hindu (AFP)",
+         "tier": 2,
+         "quote": "Israeli Prime Minister Gadi Eisenkot is poised to visit President Donald Trump at Mar-a-Lago on Tuesday",
+         "source_headline": "U.S. approves $6 billion in arms sales to Israel",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+       "outlet": "The Hindu (AFP)",
+       "tier": 2
+      },
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+       "outlet": "BBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "the hindu (afp)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "sonia-gandhi-fir",
+     "headline": "Delhi Police register FIR against Sonia Gandhi after court order on 1980 voter roll entry",
+     "summary": "Delhi Police registered an FIR against Congress leader Sonia Gandhi on Saturday, hours after a magistrate's court ordered one. The complaint alleges her name was fraudulently included in the electoral roll in 1980, before she became an Indian citizen in 1983. The court criticised police for not acting earlier and wants a compliance report by 22 December. Congress called it political vendetta. An FIR opens an investigation; it is not a finding of guilt.",
+     "why_it_matters": "It lands two days before Parliament's Winter Session, already set to be dominated by fights over voter-roll revision, and makes disruption of the legislative calendar more likely.",
+     "founder_angle": "If you are waiting on a bill or a parliamentary committee this session, plan for delays.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Police registered an FIR against Gandhi hours after a court order.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "registered an FIR against Congress leader and Rajya Sabha member Sonia Gandhi, hours after a court ordered an investigation into allegations",
+         "source_headline": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The allegation concerns the 1980 roll, before citizenship in 1983.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "her name was fraudulently included in the electoral rolls in 1980, before she acquired Indian citizenship in 1983",
+         "source_headline": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A compliance report is due by 22 December.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "The court directed the SHO to file a compliance report by December 22.",
+         "source_headline": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Congress calls the move a political vendetta.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "the Congress called it an “act of political vendetta”",
+         "source_headline": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
+       "outlet": "Indian Express",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "indian express"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "bank-of-maharashtra-hack",
+     "headline": "Hackers take about ₹92.5 crore from three Bank of Maharashtra corporate clients, police say",
+     "summary": "State-owned Bank of Maharashtra disclosed a cybersecurity incident to the stock exchanges on Saturday and said it expected no material impact. Pune police say fraudsters moved about ₹92.5 crore out of three corporate accounts between 14 and 17 December and through almost 1,100 bank accounts. IANS reports that roughly ₹88 crore came from a Maharashtra rural roads scheme. The route was reportedly the bank's MahaPay corporate payment portal, though the investigation is still open. The BCCI, one of the three, said on Sunday that the bank had reversed its ₹3.92 crore loss.",
+     "why_it_matters": "The target was a bank's corporate payment channel, not individual customers, so the weak point is the system that companies and government agencies use to pay people.",
+     "founder_angle": "Review your own bank portal today: payment limits, dual approval, and alerts on new beneficiaries. For security startups, public-sector banks are likely to come under pressure to buy payment-fraud and monitoring tools.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The bank disclosed the incident to stock exchanges on 19 December.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Bank of Maharashtra disclosed a cybersecurity incident to the stock exchanges on December 19",
+         "source_headline": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "About ₹92.5 crore was taken from three corporate accounts and moved through almost 1,100 accounts.",
+       "evidence": [
+        {
+         "url": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore",
+         "outlet": "Outlook India",
+         "tier": 3,
+         "quote": "Fraudsters allegedly siphoned ₹92.5 crore from three corporate client accounts at Bank of Maharashtra after breaking into its MahaPay payment portal, police said.",
+         "source_headline": "Bank Of Maharashtra Cyber Theft: How Hackers Siphoned ₹92.5 Crore",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore",
+         "outlet": "Outlook India",
+         "tier": 3,
+         "quote": "They then pushed the money through almost 1,100 bank accounts.",
+         "source_headline": "Bank Of Maharashtra Cyber Theft: How Hackers Siphoned ₹92.5 Crore",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "About ₹88 crore came from a state rural roads scheme account.",
+       "evidence": [
+        {
+         "url": "https://ianslive.in/bank-of-maharashtra-hit-by-rs-9254-crore-cyber-fraud-bcci-maharashtra-govt-accounts-targeted--20261220131013",
+         "outlet": "IANS",
+         "tier": 3,
+         "quote": "approximately Rs 88 crore was allegedly siphoned off from an account linked to the Maharashtra government's Mukhyamantri Gram Sadak Yojana",
+         "source_headline": "Bank of Maharashtra hit by Rs 92.54 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The BCCI says its money was returned.",
+       "evidence": [
+        {
+         "url": "https://tribuneindia.com/news/bank-of-maharashtra-fraud/bcci-says-funds-secure-no-financial-loss-after-bank-of-maharashtra-cyber-attack",
+         "outlet": "The Tribune (ANI)",
+         "tier": 3,
+         "quote": "Bank of Maharashtra has reversed the entire amount of Rs 3.92 crore debited from the BCCI’s account during the incident.",
+         "source_headline": "BCCI says funds secure, no financial loss after Bank of Maharashtra cyber-attack",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore",
+       "outlet": "Outlook India",
+       "tier": 3
+      },
+      {
+       "url": "https://ianslive.in/bank-of-maharashtra-hit-by-rs-9254-crore-cyber-fraud-bcci-maharashtra-govt-accounts-targeted--20261220131013",
+       "outlet": "IANS",
+       "tier": 3
+      },
+      {
+       "url": "https://tribuneindia.com/news/bank-of-maharashtra-fraud/bcci-says-funds-secure-no-financial-loss-after-bank-of-maharashtra-cyber-attack",
+       "outlet": "The Tribune (ANI)",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "ians",
+       "inc42",
+       "outlook india",
+       "the tribune (ani)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "us-entity-list-47",
+     "headline": "US blacklists 47 entities in 12 destinations, mostly over AI chip diversion",
+     "summary": "The US Commerce Department added 47 entities to its Entity List with effect from 18 December. They sit under 12 destinations, including China, Singapore, Taiwan, Malaysia, Pakistan and the UAE; India is not among them. Most listings concern suspected diversion of advanced chips and servers, and the names include cloud providers such as Novagate Cloud and Megaspeed's Indonesian unit. For the chip-diversion groups we read in the rule, licence requests face a presumption of denial.",
+     "why_it_matters": "Washington is now going after resellers and rented computing power across Asia, not only buyers in China.",
+     "founder_angle": "Screen your GPU cloud and hardware resellers in Singapore, Malaysia and Taiwan against the new list before your next purchase. Buying through a listed intermediary could cut off your access to US technology.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "BIS added 47 entities under 12 named destinations, not including India.",
+       "evidence": [
+        {
+         "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+         "outlet": "US Federal Register (BIS)",
+         "tier": 1,
+         "quote": "adding 47 entities to the Entity List, under the destinations of Brazil, People’s Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE)",
+         "source_headline": "Additions and Revisions to the Entity List",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The rule took effect on 18 December 2026.",
+       "evidence": [
+        {
+         "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+         "outlet": "US Federal Register (BIS)",
+         "tier": 1,
+         "quote": "This rule is effective December 18, 2026.",
+         "source_headline": "Additions and Revisions to the Entity List",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Megaspeed's Indonesian company and cloud firms were named over diversion risk.",
+       "evidence": [
+        {
+         "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+         "outlet": "US Federal Register (BIS)",
+         "tier": 1,
+         "quote": "significant risk of these entities being or becoming involved in the diversion of advanced computing commodities",
+         "source_headline": "Additions and Revisions to the Entity List",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
+         "outlet": "The Next Web",
+         "tier": 3,
+         "quote": "The US Commerce Department has put Megaspeed’s Indonesian company and 46 other entities on its trade blacklist.",
+         "source_headline": "US blacklists Megaspeed’s Indonesian unit and 46 more firms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Licence applications are reviewed under a presumption of denial.",
+       "evidence": [
+        {
+         "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+         "outlet": "US Federal Register (BIS)",
+         "tier": 1,
+         "quote": "licenses will be reviewed under a presumption of denial",
+         "source_headline": "Additions and Revisions to the Entity List",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
+         "outlet": "The Next Web",
+         "tier": 3,
+         "quote": "Officials will review those requests under a presumption of denial, meaning they expect to refuse them.",
+         "source_headline": "US blacklists Megaspeed’s Indonesian unit and 46 more firms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+       "outlet": "US Federal Register (BIS)",
+       "tier": 1
+      },
+      {
+       "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
+       "outlet": "The Next Web",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "the next web",
+       "us federal register (bis)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "sc-highway-toll",
+     "headline": "Supreme Court: NHAI cannot charge full toll on unfinished or broken highways",
+     "summary": "The Supreme Court dismissed an appeal by the National Highways Authority of India and upheld an order cutting tolls to 20% of earlier rates at two NH-44 plazas, until the Lakhanpur–Udhampur stretch is fully operational. The judgment, dated 18 December, says a toll is a fee and must match the road actually provided.",
+     "why_it_matters": "The reasoning applies beyond one road: commuters elsewhere can now cite it to challenge tolls on stretches under construction, which is a revenue risk for NHAI and toll operators.",
+     "founder_angle": "Objective evidence of road condition now has legal weight. That is an opening for road-inspection, sensing and monitoring products sold to NHAI, concessionaires or state agencies.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Court upheld a cut to 20% of earlier rates at two NH-44 toll plazas.",
+       "evidence": [
+        {
+         "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685",
+         "outlet": "Deccan Herald",
+         "tier": 2,
+         "quote": "reducing toll charges to 20% of the earlier rates at two toll plazas on National Highway-44 until the stretch between Lakhanpur and Udhampur becomes fully operational",
+         "source_headline": "NHAI cannot charge commuters for roads in disrepair, Supreme Court rules; upholds 80% toll cut on NH-44",
+         "check": {
+          "status": "matched",
+          "score": 0.96
+         }
+        },
+        {
+         "url": "https://www.scconline.com/blog/post/2026/12/19/supreme-court-no-toll-on-under-construction-highways-nh44/",
+         "outlet": "SCC Online",
+         "tier": 3,
+         "quote": "upheld the High Court’s directions restricting toll collection to 20 per cent of the earlier rates at Lakhanpur and Bann Toll Plazas",
+         "source_headline": "Toll cannot be levied on under-construction highways or unmaintained roads; 20% toll on under-construction NH-44 stretch upheld: SC",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It held that tolls must be proportionate to the infrastructure provided.",
+       "evidence": [
+        {
+         "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685",
+         "outlet": "Deccan Herald",
+         "tier": 2,
+         "quote": "holding that toll charges must be proportionate to the quality of infrastructure actually provided",
+         "source_headline": "NHAI cannot charge commuters for roads in disrepair, Supreme Court rules; upholds 80% toll cut on NH-44",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685",
+       "outlet": "Deccan Herald",
+       "tier": 2
+      },
+      {
+       "url": "https://www.scconline.com/blog/post/2026/12/19/supreme-court-no-toll-on-under-construction-highways-nh44/",
+       "outlet": "SCC Online",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "deccan herald",
+       "scc online"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "manipur-kangpokpi-ambush",
+     "headline": "Woman killed, two hurt as Christmas shoppers are ambushed in Manipur’s Kangpokpi",
+     "summary": "A 48-year-old Kuki-Zo woman was killed and two people were injured when they were fired on in Kangpokpi district on Saturday evening. Police blamed unknown miscreants. A local committee said the group was returning from Christmas shopping, accused armed Naga groups, and demanded the highway be secured within 24 hours. Security forces also exchanged fire at a nearby village in Ukhrul.",
+     "why_it_matters": "Violence between communities is continuing just before Christmas and ahead of state elections due early next year.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Nengmeikim Khongsai, 48, died of a bullet wound to the head.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/kuki-zo-woman-killed-two-injured-in-manipur-kangpokpi-ambush-parallel-firing-at-sinakeithei-ukhrul-11013091/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "The deceased has been identified as Nengmeikim Khongsai. The 48-year-old received a bullet wound on her head.",
+         "source_headline": "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The committee claims it was the eighth such attack on that road and blames armed Naga groups.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/kuki-zo-woman-killed-two-injured-in-manipur-kangpokpi-ambush-parallel-firing-at-sinakeithei-ukhrul-11013091/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "this was the eighth time that Kuki-Zo civilians had been attacked along the very road stretch by armed Naga groups",
+         "source_headline": "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://indianexpress.com/article/india/kuki-zo-woman-killed-two-injured-in-manipur-kangpokpi-ambush-parallel-firing-at-sinakeithei-ukhrul-11013091/",
+       "outlet": "Indian Express",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "indian express"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "bsf-pakistan-border-killing",
+     "headline": "BSF rejects Pakistan’s account of a border killing in Ferozepur",
+     "summary": "The Border Security Force rejected Pakistan's allegations over a man its troops shot dead at the Punjab border on 17 December. The BSF says he was armed, had come about 180 metres inside India and fired first, and that heroin and a pistol were recovered. Pakistan condemned what it called unprovoked firing, named him as a farmer called Aslam, and said there is no evidence he was armed or had crossed the border. The two accounts conflict.",
+     "why_it_matters": "Both foreign ministries are now arguing publicly over the incident, which raises the diplomatic stakes of a routine border shooting.",
+     "founder_angle": "The BSF cites dense fog and very low visibility in this incident. All-weather sensing for fence lines remains a real operational gap to design for.",
+     "developing_from": null,
+     "disputed": true,
+     "claims": [
+      {
+       "text": "The BSF says the intruder had entered about 180 metres into India.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "crossed the International Boundary and entered about 180 metres into Indian territory, attempting to scale the fence",
+         "source_headline": "‘He crossed over, opened fire’: BSF hits back at Pakistan over border killing",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The BSF says he fired first and calls Pakistan's allegations incorrect.",
+       "evidence": [
+        {
+         "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "When challenged and directed to stop and surrender, one of the armed intruders drew his weapon and opened fire on the BSF patrol.",
+         "source_headline": "‘He crossed over, opened fire’: BSF hits back at Pakistan over border killing",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
+         "outlet": "Indian Express",
+         "tier": 2,
+         "quote": "portraying the incident of 17 December 2026 are factually incorrect and devoid of truth",
+         "source_headline": "‘He crossed over, opened fire’: BSF hits back at Pakistan over border killing",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Pakistan says there is no evidence he was armed or had crossed the border.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/pakistan-condemns-killing-of-civilian-by-bsf/article71834949.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "There is no evidence to suggest that he was armed or had crossed the International Border",
+         "source_headline": "Pakistan condemns killing of 'civilian' by BSF",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
+       "outlet": "Indian Express",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/pakistan-condemns-killing-of-civilian-by-bsf/article71834949.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "indian express",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Geopolitics & World",
+   "stories": [
+    {
+     "id": "houthi-saudi-power",
+     "headline": "Houthis claim new strikes on Saudi power stations and tell Red Sea ports to evacuate",
+     "summary": "Yemen's Houthis said on Saturday they had hit three power stations in Saudi Arabia's Jazan region, and called for all Saudi ports on the Red Sea to be evacuated. On Friday they had claimed attacks on two refineries, two power stations and a gas facility. Saudi authorities have confirmed Friday's hit on an electricity station in Jazan, which they said caused a fire and brief outages. The wider claims are not confirmed.",
+     "why_it_matters": "A threat to Saudi Red Sea ports puts at risk the main route that avoids the Strait of Hormuz, so oil and freight costs could rise even without a confirmed hit on a refinery.",
+     "founder_angle": "Build schedule and freight slack into anything moving through the Red Sea. Demand for low-cost air defence of power and oil sites is rising in the Gulf.",
+     "developing_from": null,
+     "disputed": true,
+     "claims": [
+      {
+       "text": "The Houthis claimed strikes on three Jazan power stations and urged evacuation of Saudi Red Sea ports.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "struck three power stations in neighbouring Saudi Arabia’s southwestern Jazan region and called for the evacuation of all Saudi ports along the Red Sea coast",
+         "source_headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "On Friday they claimed attacks on two refineries, two power stations and a gas facility.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
+         "outlet": "The Hindu (Reuters)",
+         "tier": 2,
+         "quote": "attacked two refineries and two power stations",
+         "source_headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Saudi authorities reported a fire and brief power disruption in Jazan.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
+         "outlet": "The Hindu (Reuters)",
+         "tier": 2,
+         "quote": "causing a fire in a transformer and briefly disrupting power supplies to a limited number of customers",
+         "source_headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
+       "outlet": "The Hindu (Reuters)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the hindu (reuters)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "romania-black-sea-drones",
+     "headline": "Romania blames Russia for drone strikes on three merchant ships off its coast",
+     "summary": "Romanian President Nicușor Dan said Russian drones launched from Crimea hit three commercial ships in the Black Sea on Friday, citing their flight paths. The Turkish captain of one, the Oris Sofi, was reported missing. BBC says 18 commercial ships have been struck in the region recently. Russia denies targeting merchant shipping.",
+     "why_it_matters": "Attacks in and near a NATO member's waters raise the risk of a direct clash between the alliance and Russia, and threaten a key grain export route.",
+     "founder_angle": "NATO's Black Sea members need maritime drone detection and ship self-protection soon. Indian counter-drone firms with exportable systems have a live use case to pitch.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Romania's president says the drones were Russian and came from Crimea.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+         "outlet": "The Hindu (AP)",
+         "tier": 2,
+         "quote": "Without a doubt, the drones that hit the commercial ships yesterday are Russian drones sent from the Crimean Peninsula.",
+         "source_headline": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula",
+         "source_headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Eighteen commercial ships have been struck in the region recently.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Eighteen commercial ships have been struck in the region recently.",
+         "source_headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Russia denies involvement.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+         "outlet": "The Hindu (AP)",
+         "tier": 2,
+         "quote": "Russia has repeatedly denied any involvement in the incidents.",
+         "source_headline": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+       "outlet": "The Hindu (AP)",
+       "tier": 2
+      },
+      {
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+       "outlet": "BBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "the hindu (ap)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "bangladesh-awami-clashes",
+     "headline": "At least seven killed in Bangladesh as Awami League shutdown turns violent",
+     "summary": "At least seven people were killed and more than 80 injured on Saturday in clashes between security forces and supporters of Sheikh Hasina's banned Awami League in Gopalganj and Madaripur, police officials said. The party claims at least 13 died. It has called a further lockdown from 20 to 24 December. When we last covered this on 16 December, security was being tightened over her possible return; it has now turned deadly.",
+     "why_it_matters": "Hasina lives in India and Dhaka wants her extradited, so an escalation strains India's relations with its neighbour and security on its eastern border.",
+     "founder_angle": "If you have suppliers, staff or shipments in Bangladesh, expect road closures through 24 December.",
+     "developing_from": "2026-12-16",
+     "disputed": true,
+     "claims": [
+      {
+       "text": "At least seven were killed and more than 80 injured on Saturday.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "At least seven people were killed and more than 80 were injured on Saturday",
+         "source_headline": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Awami League says at least 13 people were killed.",
+       "evidence": [
+        {
+         "url": "https://www.thedailystar.net/news/news/gopalganj-paralysed-amid-als-five-day-lockdown-4365291",
+         "outlet": "The Daily Star",
+         "tier": 3,
+         "quote": "at least 13 people had been killed and more than 50 injured by gunfire from law enforcement agencies",
+         "source_headline": "Gopalganj paralysed amid AL's five-day lockdown",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The party called a lockdown from 20 to 24 December.",
+       "evidence": [
+        {
+         "url": "https://www.thedailystar.net/news/news/gopalganj-paralysed-amid-als-five-day-lockdown-4365291",
+         "outlet": "The Daily Star",
+         "tier": 3,
+         "quote": "The party called the lockdown from December 20 to 24 in protest against deaths during clashes",
+         "source_headline": "Gopalganj paralysed amid AL's five-day lockdown",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thedailystar.net/news/news/gopalganj-paralysed-amid-als-five-day-lockdown-4365291",
+       "outlet": "The Daily Star",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "the daily star",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "nepal-undof-probe",
+     "headline": "Nepal and Syria demand a UN-led inquiry into Israeli fire that killed four peacekeepers",
+     "summary": "Syria and Nepal called on Saturday for an independent, UN-led investigation into the Israeli artillery fire that killed four Nepalese peacekeepers on 16 December. Israel says a shell struck the post inadvertently, has opened its own inquiry and halted artillery and mortar fire in the area. The UN force has begun its own probe, and a UN board of inquiry will follow.",
+     "why_it_matters": "Countries that supply peacekeepers, India among the largest, will watch whether an attack on UN troops brings real accountability.",
+     "developing_from": "2026-12-16",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Syria and Nepal called for an independent UN-led probe.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+         "outlet": "The Hindu (Reuters)",
+         "tier": 2,
+         "quote": "called for an independent, United Nations-led probe into the killing of",
+         "source_headline": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Israel says it has halted artillery and mortar fire in the area pending its own probe.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+         "outlet": "The Hindu (Reuters)",
+         "tier": 2,
+         "quote": "all artillery and mortar fire in",
+         "source_headline": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A UN board of inquiry will be convened.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+         "outlet": "The Hindu (Reuters)",
+         "tier": 2,
+         "quote": "a UN board of inquiry would be convened to review the circumstances around the incident",
+         "source_headline": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+       "outlet": "The Hindu (Reuters)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the hindu (reuters)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "kyiv-car-bomb-suspect",
+     "headline": "Ukraine says it has identified the suspect in the Kyiv car bombing that killed a general",
+     "summary": "Ukraine's security service says it has identified the man behind the 11 December car bomb that killed Brigadier General Serhiy Sirchenko, two other officers and their driver in Kyiv. It describes a 66-year-old native of Russia who worked for Russian intelligence and left the country before the blast. It has not released his name. Russia had not responded.",
+     "why_it_matters": "A general killed in the capital shows that insider access and vetting, not only air defence, are weak points in wartime Ukraine.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The SBU says the suspect is a 66-year-old native of Russia who fled before the blast.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "who had taken the car to Kyiv before the attack and fled the country before the blast",
+         "source_headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Three officers were killed, including Brig Gen Sirchenko.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were the three military figures killed in the attack.",
+         "source_headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+       "outlet": "BBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "el-nino-ecuador-peru",
+     "headline": "El Niño rains kill at least 12 in Ecuador, days after a landslide killed 21 in Peru",
+     "summary": "Flash floods in Ecuador's Manabí province killed at least 12 people on Friday, nine in San Vicente and three in Manta. Ecuador's risk agency counts at least 74 deaths from the rains since August. In Peru, a landslide in Huancavelica killed 21. The Guardian describes this El Niño as the strongest in decades.",
+     "why_it_matters": "A very strong El Niño affects food prices, power demand and insurance well beyond Latin America.",
+     "founder_angle": "El Niño years often bring weaker Indian monsoons. Agri, water and hydropower customers may plan for that in their 2027 budgets.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "At least nine died in San Vicente and three in Manta.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "At least nine people died on Friday in San Vicente",
+         "source_headline": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "Three also died in the nearby port city of Manta, also in Manabí.",
+         "source_headline": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "At least 74 have died in Ecuador since August.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "The downpours have killed at least 74 people in Ecuador since August, according to the country’s risk management agency.",
+         "source_headline": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Peru landslide toll is 21.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "The latest official figures put the death toll at 21",
+         "source_headline": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+       "outlet": "The Guardian",
+       "tier": 2
+      },
+      {
+       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+       "outlet": "The Guardian",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the guardian"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy & Markets",
+   "stories": [
+    {
+     "id": "us-sanctions-indian-firms",
+     "headline": "US sanctions two Indian logistics firms over Iranian petrochemicals",
+     "summary": "The US State Department sanctioned Tuticorin-based Aacen Shipping Agencies and Mumbai customs broker U.M. Khona and Co., along with three of their executives, on Friday for facilitating trade in Iranian petrochemicals. The action also covers firms in China, the UAE and Pakistan. Any property they hold in the US, or under the control of US persons, is blocked.",
+     "why_it_matters": "Washington is now penalising service providers such as port agents and customs brokers, not only buyers and shippers of Iranian products.",
+     "founder_angle": "Add customs brokers and freight agents to your sanctions screening. A sanctioned intermediary can freeze your dollar payments even if your own goods are clean.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Aacen Shipping Agencies and U.M. Khona and Co. were sanctioned with their executives.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Mumbai-based customs broker U.M. Khona and Co. and its principal executive officers Harsh Jayant Lapsia and Jayant Laxmichand Lapsia, have been sanctioned",
+         "source_headline": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "Tuticorin-based Aacen Shipping Agencies Private Limited was designated for serving as a shipping agent at Chidambaranar (VOC) Port",
+         "source_headline": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The wider action targeted eight trading firms, two vessel managers and others.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "targeted a customs broker, a shipping agent, two vessel management companies, eight trading firms, four individuals, and one vessel",
+         "source_headline": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard",
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "hormuz-cost-india",
+     "headline": "Hormuz disruption added about $41 billion to India’s oil and gas import bill",
+     "summary": "India paid $38 billion more for the same volume of crude between March and November 2026, Business Standard reports, while its gas import bill rose to $12.1 billion from $9.1 billion. Around 70% of crude now arrives by routes outside Hormuz, up from 55% before the conflict. In November, Middle Eastern crude made up 42.4% of imports and Russian crude 32.4%, according to Kpler.",
+     "why_it_matters": "India kept fuel flowing but paid heavily for it, which feeds into the trade deficit, the rupee and inflation.",
+     "founder_angle": "Energy security is now a budget line. Storage, LPG substitutes, efficiency and maritime-domain awareness all have a clearer case with state-run oil companies.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The oil import bill rose $38 billion for the same crude volume in March–November; gas rose to $12.1 billion.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "India's oil import bill rose by $38 billion for importing the same volume of crude between March and November 2026, while the gas import bill rose to $12.1 billion from $9.1 billion last year",
+         "source_headline": "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Crude arriving outside Hormuz rose to around 70%.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "the share of crude imports arriving through routes outside Hormuz increased to around 70 per cent from 55 per cent before the conflict",
+         "source_headline": "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price",
+         "check": {
+          "status": "matched",
+          "score": 0.95
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Russia's share was 32.4% in November.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "Russia's share stood at 32.4 per cent, according to Kpler data",
+         "source_headline": "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business & Finance",
+   "stories": [
+    {
+     "id": "kotak-indusind-rbi",
+     "headline": "RBI lets Kotak Mahindra Bank buy up to 9.99% of IndusInd Bank",
+     "summary": "The Reserve Bank of India has cleared Kotak Mahindra Bank to hold up to 9.99% of IndusInd Bank. The approval lapses if the stake is not acquired within a year, and Kotak needs fresh permission if its holding falls below 5% and it wants to raise it again. It is permission to buy, not evidence of a purchase or a merger plan.",
+     "why_it_matters": "It gives one of India's largest private banks the option of a significant stake in a smaller rival.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The RBI approved a holding of up to 9.99% for one year.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent",
+         "source_headline": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.outlookmoney.com/banking/kotak-mahindra-bank-gets-rbi-nod-to-buy-up-to-999-per-cent-stake-in-indusind-bank",
+         "outlet": "Outlook Money",
+         "tier": 3,
+         "quote": "Kotak Mahindra Bank cannot own more than 9.99 per cent of IndusInd Bank",
+         "source_headline": "Kotak Mahindra Bank Gets RBI Nod To Buy Up To 9.99 Per Cent Stake In IndusInd Bank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The approval lapses if the purchase is not completed in time.",
+       "evidence": [
+        {
+         "url": "https://www.outlookmoney.com/banking/kotak-mahindra-bank-gets-rbi-nod-to-buy-up-to-999-per-cent-stake-in-indusind-bank",
+         "outlet": "Outlook Money",
+         "tier": 3,
+         "quote": "If the bank does not complete the acquisition within this period, the approval will lapse.",
+         "source_headline": "Kotak Mahindra Bank Gets RBI Nod To Buy Up To 9.99 Per Cent Stake In IndusInd Bank",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      },
+      {
+       "url": "https://www.outlookmoney.com/banking/kotak-mahindra-bank-gets-rbi-nod-to-buy-up-to-999-per-cent-stake-in-indusind-bank",
+       "outlet": "Outlook Money",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard",
+       "outlook money"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "battery-smart-drhp",
+     "headline": "Battery-swapping startup Battery Smart files for a ₹1,650 crore IPO",
+     "summary": "Tiger Global-backed Battery Smart has filed draft papers with SEBI for a ₹1,650 crore IPO, made up of ₹1,500 crore in new shares and a ₹150 crore offer for sale. It plans to put ₹772 crore into a subsidiary to cut debt and ₹500 crore into batteries. Founders Pulkit Khurana and Siddharth Sikka will each sell ₹30 crore of shares.",
+     "why_it_matters": "It tests whether public investors will fund an asset-heavy energy business whose biggest planned use of the money is paying down debt.",
+     "founder_angle": "This is a useful disclosure document for any hardware founder: read how it presents battery ownership, subsidiary debt and supplier risk before you structure your own asset financing.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The IPO comprises a ₹1,500 crore fresh issue and a ₹150 crore offer for sale.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Battery Smart has filed draft papers for a ₹1,650 Cr IPO, comprising a ₹1,500 Cr fresh issue and a ₹150 Cr OFS",
+         "source_headline": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "₹772 crore goes to subsidiary debt and ₹500 crore to batteries.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The startup plans to deploy ₹772 Cr towards its subsidiary’s debt and ₹500 Cr towards batteries",
+         "source_headline": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "anglo-los-bronces",
+     "headline": "Chile orders Anglo American’s Los Bronces copper mine shut for 10 days after a spill",
+     "summary": "Chile's environmental regulator ordered the Los Bronces mine to stop work for 10 days after acidic, copper-rich solution spilled into a tributary of the Mapocho River near Santiago. Anglo American said it would comply and blamed a sudden snow thaw. Authorities say water quality in some homes has been affected. A similar leak happened last month.",
+     "why_it_matters": "Los Bronces holds more than 2% of the world's known copper resources, according to Anglo, so a longer stoppage would matter to copper supply.",
+     "founder_angle": "Copper feeds motors, cabling and power electronics. If you have a large order due this quarter, ask suppliers how long their quoted prices hold.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The regulator ordered a 10-day suspension after an acidic spill.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "to suspend operations for 10 days after copper-rich acidic solutions were spilled into a tributary of the Mapocho River",
+         "source_headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The mine accounts for more than 2% of known copper resources, per the company.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Los Bronces mine accounting for more than 2% of globally-known copper resources, according to Anglo American",
+         "source_headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+       "outlet": "BBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "stories": [
+    {
+     "id": "anthropic-pretraining-block",
+     "headline": "Anthropic will block its next Opus model from pretraining research, and critics cry foul",
+     "summary": "Anthropic said its next Opus model will refuse research on pretraining, the first stage of building large language models. Users will be told when they are blocked and can continue on an older model. The company says it wants to slow AI-driven gains in AI capability; its own internal research models are exempt. TechCrunch reports a largely hostile response, with many posts accusing the company of anti-competitive behaviour. (Disclosure: this edition is produced with Anthropic's Claude.)",
+     "why_it_matters": "A leading lab is now limiting what customers may build with its model, which makes vendor policy a technical dependency for anyone training models.",
+     "founder_angle": "If you train language models, including sovereign or defence ones, do not rely on a single closed model for that work. Keep an open-weight fallback tested.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Anthropic will block pretraining research starting with its next Opus model.",
+       "evidence": [
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "outlet": "Anthropic",
+         "tier": 1,
+         "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+         "source_headline": "Expanding our safeguards on AI research",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "will block research on pretraining, the first stage of building large language models",
+         "source_headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+         "check": {
+          "status": "matched",
+          "score": 0.9
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Blocks will be visible and users can fall back to an earlier model.",
+       "evidence": [
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "outlet": "Anthropic",
+         "tier": 1,
+         "quote": "Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.",
+         "source_headline": "Expanding our safeguards on AI research",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Anthropic's internal research models do not have these limits.",
+       "evidence": [
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "outlet": "Anthropic",
+         "tier": 1,
+         "quote": "Our internal research models do not have these limits",
+         "source_headline": "Expanding our safeguards on AI research",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Many online posts accused the company of anti-competitive behaviour.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "numerous posts accused the company of anti-competitive behavior",
+         "source_headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+         "check": {
+          "status": "matched",
+          "score": 0.83
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+       "outlet": "Anthropic",
+       "tier": 1
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "anthropic",
+       "techcrunch"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "openai-human-oversight",
+     "headline": "OpenAI finds its researchers often misjudge what their AI agents decided",
+     "summary": "In a study of its own teams, OpenAI says its Codex agent made 16 times more research design decisions in November than in April. When 94 researchers were quizzed on their own sessions, they correctly identified the agent's choice 51% of the time for the decisions they rated most important; guessing would score 33%. The Decoder notes that Codex mentioned just under half of its more consequential decisions in its final messages.",
+     "why_it_matters": "Human review is the usual safeguard for AI agents, and this is evidence from a leading lab that it can fail quietly.",
+     "founder_angle": "If you use coding agents on safety-critical or defence software, require a logged list of design decisions with every change. Auditors and military customers will ask for it.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Design decisions by Codex rose 16-fold from April to November.",
+       "evidence": [
+        {
+         "url": "https://openai.com/index/human-oversight-of-ai-research/",
+         "outlet": "OpenAI",
+         "tier": 1,
+         "quote": "the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic",
+         "source_headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        },
+        {
+         "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+         "outlet": "The Decoder",
+         "tier": 3,
+         "quote": "OpenAI's Codex coding agent made 16 times as many design decisions as it did in April",
+         "source_headline": "OpenAI's AI agents took on more research decisions while humans lost track",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Researchers were right 51% of the time against a 33% random baseline.",
+       "evidence": [
+        {
+         "url": "https://openai.com/index/human-oversight-of-ai-research/",
+         "outlet": "OpenAI",
+         "tier": 1,
+         "quote": "researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct)",
+         "source_headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Codex mentioned just under half of its more consequential decisions.",
+       "evidence": [
+        {
+         "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+         "outlet": "The Decoder",
+         "tier": 3,
+         "quote": "Codex mentioned just under half of its more consequential design decisions in its final messages to researchers.",
+         "source_headline": "OpenAI's AI agents took on more research decisions while humans lost track",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://openai.com/index/human-oversight-of-ai-research/",
+       "outlet": "OpenAI",
+       "tier": 1
+      },
+      {
+       "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+       "outlet": "The Decoder",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "openai",
+       "the decoder"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Technology",
+   "stories": [
+    {
+     "id": "ism2-design-guidelines",
+     "headline": "MeitY sets the terms for Semicon 2.0 chip-design support: up to ₹15 crore in seed funding",
+     "summary": "The IT ministry has issued guidelines for the design pillar of India's second semiconductor mission, which opened this week. Startups and MSMEs can get milestone-linked seed funding for 50% of project cost, up to ₹15 crore per application, and the government can co-invest alongside venture investors on the same terms. Sales incentives pay 9% of net sales for five years, capped at ₹30 crore per application and ₹120 crore per company. Leaving the scheme means repaying at least 1.5 times the support.",
+     "why_it_matters": "The rules turn a headline programme into terms a company can model, including exit costs that could complicate a later sale or relocation.",
+     "founder_angle": "Directly relevant if you design your own silicon. Check two points with counsel before applying: the product must first launch commercially after 31 August 2026, and the exit repayment could weigh on an acquisition.",
+     "developing_from": "2026-12-18",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Seed funding covers 50% of project cost, capped at ₹15 crore per application.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "milestone-linked seed funding covering 50% of the project cost, capped at ₹15 Cr per application",
+         "source_headline": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The sales incentive is 9% of net sales for five years, with caps.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "reimbursed 9% of net sales for five years",
+         "source_headline": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The DLI is capped at ₹30 Cr per application and ₹120 Cr per company, applied collectively across related entities.",
+         "source_headline": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Exit after seed funding or equity requires repaying at least 1.5 times total support.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "or 1.5X of the total support received, whichever is higher",
+         "source_headline": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+         "check": {
+          "status": "matched",
+          "score": 0.86
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Eligible products must launch after 31 August 2026.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "must be designed by the applicant and first launched commercially after 31 August 2026",
+         "source_headline": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "meta-whatsapp-ai-india",
+     "headline": "India to question Meta over barring rival AI assistants from WhatsApp",
+     "summary": "IT Minister Ashwini Vaishnaw said the government will call Meta to discuss its policy barring third-party general-purpose AI assistants from WhatsApp, PTI reported. Meta has begun enforcing the restriction on assistants including Instinct and Twin, days after launching its own agent, Muse, in India.",
+     "why_it_matters": "WhatsApp is India's main messaging channel, so who may run an assistant on it shapes the whole consumer AI market.",
+     "founder_angle": "If your product reaches users through WhatsApp's Business API, treat it as a channel that can close. Build a second one before you need it.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The minister said the government will call Meta over the restrictive policy.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "We will call Meta to discuss why they have come up with a restrictive policy",
+         "source_headline": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Meta has begun enforcing the restrictions on rival assistants.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Meta has begun enforcing restrictions on rival general-purpose AI assistants, including Instinct and Twin, from using WhatsApp’s Business API",
+         "source_headline": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum",
+   "stories": [
+    {
+     "id": "microsoft-pqc-2027",
+     "headline": "Microsoft pulls its quantum-safe deadline forward two years, to the end of 2027",
+     "summary": "Microsoft said it will move critical products and services to post-quantum cryptography by the end of 2027; in June it had set 2029. Azure technology chief Mark Russinovich cited AI's growing ability to find attacks on the mathematics behind today's encryption. Microsoft promised a roadmap in late January. The US National Security Agency urged vendors earlier this month to speed up the same transition.",
+     "why_it_matters": "The driver is now AI as well as future quantum computers, and Microsoft's date will become a de facto deadline for many of its enterprise customers.",
+     "founder_angle": "Start a cryptographic inventory now: protocols, libraries, firmware signing keys. Defence and telecom buyers are likely to write quantum-safe requirements into tenders, and long-lived hardware is hardest to fix later.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Microsoft's new target is the end of 2027, moved up from 2029.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "Microsoft is pushing up its goal to secure products and services against encryption attacks to the end of 2027",
+         "source_headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+         "outlet": "CyberScoop",
+         "tier": 3,
+         "quote": "it is accelerating its timeline to shift critical products and services to post-quantum cryptography to the end of 2027",
+         "source_headline": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The June target had been 2029.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "In June of this year, the company said it was accelerating the deadline to 2029.",
+         "source_headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A roadmap is due in late January 2027.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "we will provide additional details on our plan and roadmap in late January 2027",
+         "source_headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+       "outlet": "CNBC",
+       "tier": 2
+      },
+      {
+       "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+       "outlet": "CyberScoop",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "cnbc",
+       "cyberscoop"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "helios-3d-simulation",
+     "headline": "Quantinuum’s Helios takes quantum simulation into three dimensions",
+     "summary": "Two preprints use Quantinuum's 98-qubit Helios trapped-ion machine to simulate physics in three spatial dimensions. One encodes a lattice gauge theory in 96 qubits and reports signs of string breaking. The other prepares and tracks emergent magnetic monopoles in a model of spin ice. Neither paper has been peer reviewed yet.",
+     "why_it_matters": "Most hardware is limited to flat, two-dimensional problems. Helios can link any qubit to any other, which opens up materials questions closer to real ones.",
+     "founder_angle": "If you sell to quantum or materials labs, the useful near-term work is in simulation and error handling, not code-breaking.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "A 3+1D gauge theory was encoded in 96 link qubits on Helios.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.25299",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "We encode a periodic lattice of $4\\times4\\times2$ matter sites in $96$ link qubits.",
+         "source_headline": "Observing many-body dynamics of a 3+1D lattice gauge theory on a quantum computer",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A second study simulated spin-ice monopoles on the 98-qubit machine.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.27222",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "we use the Helios 98-qubit trapped-ion quantum computer to simulate spin ice on a three-dimensional pyrochlore lattice",
+         "source_headline": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2612.25299",
+       "outlet": "arXiv",
+       "tier": 1
+      },
+      {
+       "url": "https://arxiv.org/abs/2612.27222",
+       "outlet": "arXiv",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "arxiv"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "qm-ibm-falcon-testbed",
+     "headline": "Quantum Machines to run an IBM chip on its own controls at an open New Mexico testbed",
+     "summary": "Quantum Machines and the US tech hub Elevate Quantum announced a testbed in Albuquerque that pairs a 27-qubit IBM Falcon chip with Quantum Machines' control electronics. Commercial services are due to start in January 2027. The companies say it will be the first to run Quantum Machines' third-party electronics on an IBM chip. This comes from their press release.",
+     "why_it_matters": "Separating the chip from its control system lets suppliers test components on known hardware instead of building a whole machine.",
+     "founder_angle": "A paid, open testbed is a cheaper way to validate control electronics or cryogenic parts than owning a machine, and a model India's National Quantum Mission hubs could copy.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The testbed combines a 27-qubit IBM Falcon chip with Quantum Machines' controls and opens in January 2027.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "The testbed system will integrate a 27-qubit IBM Quantum Falcon chip with Quantum Machines’ quantum control technology and is due to launch commercial services in January of 2027.",
+         "source_headline": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Elevate Quantum will host and operate it.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "It will be hosted and operated by Elevate Quantum",
+         "source_headline": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+       "outlet": "The Quantum Insider",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the quantum insider"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Research",
+   "stories": [
+    {
+     "id": "gwtc6-490-signals",
+     "headline": "Gravitational-wave catalogue reaches 490 signals, with eight unusually heavy black holes",
+     "summary": "The LIGO-Virgo-KAGRA collaboration has released version 6.0 of its catalogue, lifting the count of likely gravitational-wave events to 490. It covers observations up to 18 November 2025. Highlights include eight remnant black holes of about 100 solar masses or more, and two mergers whose spins suggest the black holes formed apart and met later. The papers went public on 16 December and are on arXiv.",
+     "why_it_matters": "With this many events, astronomers can study how black holes form as a population, not case by case.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The catalogue now holds 490 events above the probability threshold.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.29073",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "to 490, enabling many follow-up studies toward understanding the gravitational-wave universe",
+         "source_headline": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+         "check": {
+          "status": "matched",
+          "score": 0.9
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Eight remnants have masses of about 100 Suns or more.",
+       "evidence": [
+        {
+         "url": "https://www.caltech.edu/about/news/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals",
+         "outlet": "Caltech",
+         "tier": 3,
+         "quote": "eight black hole remnants with masses approximately 100 times that of the Sun or greater",
+         "source_headline": "LIGO, Virgo, and KAGRA Detect Nearly 500 Gravitational-Wave Signals",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Two signals show negative effective spin.",
+       "evidence": [
+        {
+         "url": "https://www.caltech.edu/about/news/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals",
+         "outlet": "Caltech",
+         "tier": 3,
+         "quote": "two new signals, GW250813 and GW250818, that exhibit a negative effective spin",
+         "source_headline": "LIGO, Virgo, and KAGRA Detect Nearly 500 Gravitational-Wave Signals",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2612.29073",
+       "outlet": "arXiv",
+       "tier": 1
+      },
+      {
+       "url": "https://www.caltech.edu/about/news/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals",
+       "outlet": "Caltech",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "arxiv",
+       "caltech"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics, Law & Society",
+   "stories": [
+    {
+     "id": "ncpcr-child-safety-draft",
+     "headline": "Child rights panel proposes age tiers and default-off feeds for under-18s in India",
+     "summary": "India's National Commission for Protection of Child Rights has proposed draft guidelines that would make platforms primarily responsible for the safety of users under 18. Accounts of children below 13 would stay under parental control. Autoplay, algorithmic feeds and recommendations would be off by default on child accounts, and notifications muted from 10 pm to 7 am. These are draft proposals, not rules in force.",
+     "why_it_matters": "It follows this week's record EU fine on TikTok over addictive design, and moves India toward regulating how products are built, not just what they carry.",
+     "founder_angle": "Any app with under-18 users would need age checks and a separate default mode. Privacy-preserving age verification is the product gap this creates.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The draft would make intermediaries primarily responsible for under-18 safety.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The draft guidelines seek to make social media intermediaries primarily responsible for ensuring a safer digital environment for users below 18 years of age",
+         "source_headline": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Autoplay, algorithmic feeds and recommendations would be off by default.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "For child accounts, autoplay, algorithmic feeds and recommendation engines will be switched off by default.",
+         "source_headline": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Accounts of under-13s would stay under parental control.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Their accounts will have to remain under parental control, with parents receiving access to supervision tools to monitor account activity.",
+         "source_headline": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "california-ai-labels",
+     "headline": "From January, California will make big platforms detect and show AI labels",
+     "summary": "From January 2027, the California AI Transparency Act requires large platforms to detect standard AI-generation labels in images, audio and video and let users read them. AI providers have had to add such labels since August. Camera and phone makers must offer watermarking from January 2028. IEEE Spectrum notes that label metadata is easy to remove or alter.",
+     "why_it_matters": "California's rules tend to become global defaults, so labelled media will probably reach Indian users too.",
+     "founder_angle": "Tamper-resistant provenance for images and video is useful to the military and courts as well as social media. The weakness of today's labels is the opening.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Large platforms must detect AI labels starting in January 2027.",
+       "evidence": [
+        {
+         "url": "https://spectrum.ieee.org/california-deepfake-law",
+         "outlet": "IEEE Spectrum",
+         "tier": 2,
+         "quote": "is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video",
+         "source_headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Camera and smartphone makers follow in January 2028.",
+       "evidence": [
+        {
+         "url": "https://spectrum.ieee.org/california-deepfake-law",
+         "outlet": "IEEE Spectrum",
+         "tier": 2,
+         "quote": "it will require camera and smartphone makers to offer watermarking on their devices",
+         "source_headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+         "check": {
+          "status": "matched",
+          "score": 0.9
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Metadata labels are easy to strip or change.",
+       "evidence": [
+        {
+         "url": "https://spectrum.ieee.org/california-deepfake-law",
+         "outlet": "IEEE Spectrum",
+         "tier": 2,
+         "quote": "because that metadata layer is accessible to anyone, it’s also easy to remove or modify",
+         "source_headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://spectrum.ieee.org/california-deepfake-law",
+       "outlet": "IEEE Spectrum",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "ieee spectrum"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "Your Field: Deep-Tech, Defence & Startups",
+   "stories": [
+    {
+     "id": "l3harris-rocket-motors",
+     "headline": "L3Harris breaks ground on a $1 billion rocket-motor expansion as the US defence bill stalls",
+     "summary": "L3Harris began a more than $1 billion expansion of its solid rocket motor campus in Virginia, which it says will triple manufacturing of critical munitions. A new Javelin facility should produce a motor every 14 minutes once fully running in the first half of 2027. The company warned that the stalled annual defence bill puts some multi-year contracts in doubt.",
+     "why_it_matters": "Solid rocket motors remain the bottleneck in Western missile production, and even large contractors are investing ahead of confirmed orders.",
+     "founder_angle": "Propellant, casings, nozzles and inspection are where capacity is short worldwide. Indian makers with qualified processes can pitch as second sources, subject to export licences.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The expansion costs more than $1 billion and aims to triple output of critical munitions.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "broke ground Friday on a more than $1 billion expansion of its solid rocket motor campus",
+         "source_headline": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Javelin line targets a motor every 14 minutes.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "will be able to turn out a Javelin missile motor every 14 minutes",
+         "source_headline": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The lack of an authorisation bill is creating concern.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "does create some concern around not just our investment, but the entire industrial base",
+         "source_headline": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "south-korea-unmanned",
+     "headline": "South Korea leans on unmanned weapons, and its exporters are building the range",
+     "summary": "Defense News reports that South Korea is betting on unmanned systems to offset a much larger North Korean military. Hanwha Systems won a contract this year to build 40 ARION-SMET ground vehicles for the army. Hanwha also unveiled the M-IFV, an uncrewed combat vehicle based on the K21. Hyundai Rotem showed a scale model of a tracked uncrewed vehicle and expects a prototype by 2029.",
+     "why_it_matters": "South Korea already competes with India for arms exports, and it is now turning uncrewed concepts into funded orders.",
+     "founder_angle": "Treat Hanwha and Hyundai Rotem as direct competitors for uncrewed ground vehicles, including in India. Compare your unit cost and high-altitude performance with theirs.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Hanwha Systems won a contract for 40 ARION-SMET vehicles.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "Hanwha Systems won a contract to build 40 ARION-SMET 6×6 UGVs for the army",
+         "source_headline": "South Korea bets big on unmanned weaponry in standoff with the North",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Hanwha's M-IFV is an uncrewed vehicle based on the K21.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "the M-IFV unmanned combat vehicle based on the Korean army’s K21 infantry fighting vehicle",
+         "source_headline": "South Korea bets big on unmanned weaponry in standoff with the North",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Hyundai Rotem expects a prototype by 2029.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "the company expects a prototype to be built by 2029",
+         "source_headline": "South Korea bets big on unmanned weaponry in standoff with the North",
+         "check": {
+          "status": "matched",
+          "score": 0.86
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "20–22 Dec",
+   "event": "SpaceX Starship Flight 16 launch window",
+   "why": "SpaceX wants to catch both the booster and the ship. Full recovery would change launch-cost expectations across the industry; if it slips past 22 Dec, the next try is 4 Jan."
+  },
+  {
+   "date": "21 Dec",
+   "event": "UN Security Council meets on a caretaker secretary-general",
+   "why": "Formalising the choice would avoid a leadership gap when Guterres leaves on 31 Dec."
+  },
+  {
+   "date": "21 Dec",
+   "event": "RBI 28-day variable rate repo auction",
+   "why": "Shows how much cash the RBI is adding while policy tightens; affects short-term borrowing costs."
+  },
+  {
+   "date": "21 Dec",
+   "event": "Parliament's Winter Session begins",
+   "why": "The Sonia Gandhi FIR and the voter-roll row could eat into time for the GST and bank foreign-ownership bills."
+  },
+  {
+   "date": "22 Dec",
+   "event": "Eisenkot meets Trump at Mar-a-Lago",
+   "why": "First visit by Israel's new prime minister; Gaza, Syria and Iran policy could all shift."
+  },
+  {
+   "date": "22 Dec",
+   "event": "Delhi Police compliance report due in the Sonia Gandhi case",
+   "why": "Indicates how fast the investigation will move."
+  },
+  {
+   "date": "23 Dec",
+   "event": "US third-quarter GDP (final) and November PCE inflation",
+   "why": "The Federal Reserve's preferred inflation gauge; a surprise could move the dollar, bond yields and the rupee."
+  },
+  {
+   "date": "20–24 Dec",
+   "event": "Awami League lockdown in Bangladesh",
+   "why": "Further violence could affect border trade and India–Bangladesh relations."
+  },
+  {
+   "date": "24–25 Dec",
+   "event": "Christmas trading hours: US closes early on 24 Dec; US and Indian markets shut on 25 Dec",
+   "why": "Thin trading can exaggerate price moves."
+  }
+ ],
+ "roundup": [
+  {
+   "text": "DRDO's engine lab GTRE has tendered for 11 machines to test aero-engine alloys at up to 1,200°C, to be installed in Hyderabad.",
+   "url": "https://www.indiandefensenews.in/2026/12/gtre-issues-tender-to-procure-11.html",
+   "outlet": "Indian Defence News"
+  },
+  {
+   "text": "Cyronics signed an iDEX SPARK grant agreement to develop a man-portable navigation aid for the Air Force's advanced landing grounds.",
+   "url": "https://www.indiandefensenews.in/2026/12/cyronics-secures-idex-spark-grant-to.html",
+   "outlet": "Indian Defence News"
+  },
+  {
+   "text": "Titagarh Rail Systems received a DRDO technology licence to make the Type P metal canister; Rajnath Singh handed over the agreement.",
+   "url": "https://www.equitybulls.com/news/380911/hon-ble-raksha-mantri-hands-over-licensing-agreement",
+   "outlet": "EquityBulls"
+  },
+  {
+   "text": "Rocket Lab closed its $8 billion purchase of Iridium, gaining 66 satellites and L-band spectrum.",
+   "url": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/",
+   "outlet": "Via Satellite"
+  },
+  {
+   "text": "The European Central Bank raised its deposit rate to 2.75% on 17 December, its third increase this year.",
+   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+   "outlet": "StockAnalysis"
+  },
+  {
+   "text": "The US State Department took some systems offline over a potential breach; an official said no data appears to have been improperly accessed.",
+   "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
+   "outlet": "ABC News"
+  },
+  {
+   "text": "Indian startups raised $253.1 million between 14 and 18 December, down 38% on the previous week.",
+   "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "outlet": "Inc42"
+  },
+  {
+   "text": "The NCLT dismissed an insolvency petition by Paytm's parent against gaming platform WinZO over alleged dues of nearly ₹3.6 crore.",
+   "url": "https://inc42.com/buzz/nclt-dismisses-paytms-insolvency-plea-against-winzo/",
+   "outlet": "Inc42"
+  },
+  {
+   "text": "India and JICA signed a ₹6,624 crore loan for Delhi Metro Phase 5A, completing the project's financing.",
+   "url": "https://www.business-standard.com/economy/news/india-jica-sign-6-624-crore-first-loan-pact-for-delhi-metro-phase-5a-126121801190_1.html",
+   "outlet": "Business Standard"
+  },
+  {
+   "text": "The India Deep Tech Alliance reported nearly ₹2,170 crore invested across 56 companies in its first year.",
+   "url": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
+   "outlet": "Analytics India Magazine"
+  },
+  {
+   "text": "A new material made from CO₂ in ordinary air can be moulded like plastic and taken apart in lime water for reuse.",
+   "url": "https://theprimary.com/science/2026-12-19/carbon-dioxide-ambient-air-recyclable-plastics",
+   "outlet": "Primary"
+  },
+  {
+   "text": "The EFF released a browser extension that removes AI summaries from Google and Bing, and urged Google to offer an off switch.",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "outlet": "TechCrunch"
+  }
+ ],
+ "verification_summary": {
+  "stories": 31,
+  "VERIFIED": 8,
+  "SINGLE_SOURCE": 20,
+  "DISPUTED": 3,
+  "UNVERIFIED": 0,
+  "claims": 89,
+  "grounded": 89,
+  "evidence": 106,
+  "matched": 102,
+  "checked_at": "2026-12-20T16:22+05:30",
+  "grounding": 1.0
+ }
+}
