@@ -1,0 +1,2570 @@
+{
+ "day": "2026-12-20",
+ "published": "06:00 IST, 21 Dec 2026",
+ "editor_note": "A Sunday of votes and warnings: the US Senate passed chip export controls but sank the defence bill, Ukraine hit the Kerch bridge again, and Hezbollah filled central Beirut. All 38 feeds were up (901 story clusters), plus targeted searches, and this edition cites about 50 fetched pages. Markets were shut on Sunday, so index, currency and bond figures are Friday 18 December closes carried from the last edition, and Bitcoin is an intraday Sunday price. Business and science are thin. OpenAI's EIM1 agent incident and two Indian deep-tech items run in the roundup only, because we could fetch only Tier 3 coverage of them.",
+ "markets": [
+  {
+   "name": "Sensex",
+   "close": "83,654.40",
+   "change_pct": "+0.08%",
+   "as_of": "18 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-gains-68-points-sensex-ends-higher-as-pharma-it-and-banking-stocks-lead-recovery/"
+  },
+  {
+   "name": "Nifty 50",
+   "close": "25,728.55",
+   "change_pct": "+0.27%",
+   "as_of": "18 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-gains-68-points-sensex-ends-higher-as-pharma-it-and-banking-stocks-lead-recovery/"
+  },
+  {
+   "name": "Bank Nifty",
+   "close": "63,909.60",
+   "change_pct": "+0.52%",
+   "as_of": "18 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-gains-68-points-sensex-ends-higher-as-pharma-it-and-banking-stocks-lead-recovery/"
+  },
+  {
+   "name": "S&P 500",
+   "close": "7,301.33",
+   "change_pct": "+1.46%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Nasdaq",
+   "close": "24,888.18",
+   "change_pct": "+1.92%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Dow",
+   "close": "49,574.63",
+   "change_pct": "+1.23%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "FTSE 100",
+   "close": "10,684.84",
+   "change_pct": "−1.0% (week)",
+   "as_of": "18 Dec close",
+   "source_url": "https://1trueinvesting.substack.com/p/this-week-on-the-ftse-18-december"
+  },
+  {
+   "name": "Nikkei 225",
+   "close": "60,482.35",
+   "change_pct": "+1.20%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Hang Seng",
+   "close": "22,006.64",
+   "change_pct": "+0.61%",
+   "as_of": "18 Dec close",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "USD/INR",
+   "close": "92.35",
+   "change_pct": "rupee −8 paise",
+   "as_of": "18 Dec close (provisional)",
+   "source_url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-on-december-18-2026-enn26121801024"
+  },
+  {
+   "name": "EUR/USD",
+   "close": "1.067",
+   "change_pct": "−0.59%",
+   "as_of": "18 Dec",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "Brent",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "18 Dec (sources disagree on the settlement)",
+   "source_url": ""
+  },
+  {
+   "name": "Gold",
+   "close": "$3,675.10",
+   "change_pct": "−1.59%",
+   "as_of": "18 Dec, futures",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "US 10Y",
+   "close": "4.98%",
+   "change_pct": "−1 bp",
+   "as_of": "18 Dec",
+   "source_url": "https://closinglook.substack.com/p/friday-december-18-2026"
+  },
+  {
+   "name": "India 10Y",
+   "close": "7.2191%",
+   "change_pct": "from 7.2385%",
+   "as_of": "18 Dec close",
+   "source_url": "https://squawknews.com/news/1101017-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2191-previous-close-7-2385"
+  },
+  {
+   "name": "Bitcoin",
+   "close": "~$46,405",
+   "change_pct": "n/a",
+   "as_of": "20 Dec, intraday",
+   "source_url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "front",
+   "title": "Front Page",
+   "stories": [
+    {
+     "id": "senate-chip-export-bills",
+     "headline": "US Senate passes chip export-control package after Nvidia scandal; House may vote Monday",
+     "summary": "The US Senate on Sunday passed export-control legislation that folds in the AI Overwatch, Chip Security and Match acts. It would give Congress power over advanced chip exports, require businesses to track their chips, and press US allies to restrict sales of chipmaking equipment to China. The House is expected to take it up on Monday, before the session ends this week; if it does not, the process restarts with the new Congress in January.",
+     "why_it_matters": "Location verification and allied equipment curbs would move export control from licences to monitoring the hardware itself, and the vote runs against President Trump's defence of Nvidia.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Senate passed bills tightening chip export controls on Sunday; the House must approve them before they become law.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal",
+         "source_headline": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "the U.S. Senate has unanimously passed additional export controls, according to CNBC",
+         "source_headline": "US Senate passes new chip export controls",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The bill would give Congress power over advanced chip exports, require chip tracking and push allies to restrict chipmaking-equipment sales to China.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "would give Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling",
+         "source_headline": "US Senate passes export-control bill amid Nvidia concerns",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips",
+         "source_headline": "US Senate passes new chip export controls",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A House vote is expected on Monday, and the session ends this week.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "The bills must now be approved by the House of Representatives before they can become law. A vote is expected on Monday",
+         "source_headline": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Now that the bill has passed the Senate, it will move to the House, which could take it up on Monday.",
+         "source_headline": "US Senate passes new chip export controls",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      },
+      {
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+       "outlet": "The Guardian",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Indian buyers of high-end GPUs could face chip-location tracking and diversion-reporting duties passed down through vendors, so keep clean end-use records now. The squeeze on China also keeps alive the case for trusted non-China suppliers of AI hardware and chip-tool services.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch",
+       "the guardian",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "us-ndaa-fails",
+     "headline": "US Senate fails to advance the annual defence bill, breaking a 65-year run",
+     "summary": "The Senate fell four votes short (56-42) of the 60 needed to advance the roughly $1.15 trillion National Defense Authorization Act early on Sunday. It was the bill's fourth defeat this month after three in the House. Democrats, who take control of Congress on 3 January, mostly voted against it, in part to restrain further US military action against Iran, the Hindu (AP) reported.",
+     "why_it_matters": "With no NDAA, new programme authorisations and Pentagon policy changes slip into 2027 under a Democratic Congress, and the chip controls that had been riding on it were split off and passed separately.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The 56-42 procedural vote fell short of the 60-vote threshold.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "fell just four votes shy of the 60-vote threshold needed to overcome a filibuster and pass the bill",
+         "source_headline": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        },
+        {
+         "url": "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "the bill failed largely along party lines, unable to reach the 60-vote threshold needed to advance",
+         "source_headline": "Defence bill fails to advance despite a six-decade streak of passage in Congress",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The failure ends, for now, a 65-year record of Congress passing the annual defence package.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "ending for now what has been a 65-year record of Congress approving the annual package that sets pay raises for the troops",
+         "source_headline": "Defence bill fails to advance despite a six-decade streak of passage in Congress",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It was the bill's fourth congressional defeat this month.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "dealt the Pentagon policy bill its fourth congressional defeat this month after three earlier rejections by the House",
+         "source_headline": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "US–India co-development and procurement provisions that usually ride on the NDAA are now delayed, so Indian firms counting on US defence partnerships should expect the policy calendar to shift by months.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "chinakuri-toll-50",
+     "headline": "Chinakuri mine blast: toll put at 50 by Reuters, 42 by officials, as flooding slows rescue",
+     "summary": "A week after the 13 December explosion at Chinakuri No 3 colliery near Asansol, Al Jazeera, citing Reuters, put the death toll at 50, and officials told families of the missing to prepare for the worst. The Hindu, citing the operator's figures, said the toll remained at 42, with 35 bodies recovered and seven still inside. Flooding and the risk of a gas explosion once power is restored are slowing the rescue.",
+     "why_it_matters": "Opposition parties want a debate on the blast in the winter session of Parliament, so coal-mine safety and private contract operators of state mines are likely to come under scrutiny.",
+     "developing_from": "2026-12-18",
+     "disputed": true,
+     "claims": [
+      {
+       "text": "Al Jazeera, citing Reuters, reported the death toll had risen to 50.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Indian Army divers have joined the final push to recover bodies from a coal mine in eastern India as the death toll from an explosion a week ago rose to 50.",
+         "source_headline": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Hindu reported the toll remained at 42, with 35 bodies recovered and seven still in the mine.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/national/west-bengal/as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death-toll-remains-at-42/article71838827.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "The number of deceased in the coal mine tragedy remains at 42, with 35 bodies being recovered to the surface so far",
+         "source_headline": "As water hampers rescue efforts at Chinakuri coal mine, death toll remains at 42",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Flooding in the mine is hampering rescue operations.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/national/west-bengal/as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death-toll-remains-at-42/article71838827.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "faced a major challenge due to water flooding in the mine cavity",
+         "source_headline": "As water hampers rescue efforts at Chinakuri coal mine, death toll remains at 42",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Rescue teams have advanced through much of the underground network of the mine, but are yet to reach the sections",
+         "source_headline": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/national/west-bengal/as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death-toll-remains-at-42/article71838827.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Methane detection, mine ventilation monitoring and underground rescue robotics are a live need at Coal India subsidiaries, and a disaster like this is when safety-tech procurement tends to get budget.",
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "kerch-bridge-second-strike",
+     "headline": "Ukraine hits the Kerch bridge again, halting rail traffic to Crimea for the second time in three days",
+     "summary": "Ukraine fired more than 200 drones and missiles at the bridge linking occupied Crimea to Russia on Sunday, according to Crimea's Russian-installed head Sergei Aksyonov, who said traffic was suspended. Kyiv's army said it hit the arch, a support pillar and a structural joint. Russian strikes killed four people in Zaporizhzhia, and the two sides have agreed to short Christmas and New Year ceasefires starting 24 December.",
+     "why_it_matters": "The bridge is now Russia's main rail supply line to Crimea since the road span collapsed in November, so repeated hits put direct pressure on Russian logistics in the south.",
+     "developing_from": "2026-12-18",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Ukraine launched a second attack on the bridge in three days, halting train traffic, Crimea's Moscow-installed leader said.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt",
+         "source_headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "halting rail traffic for the second time in two days, a Russian official said",
+         "source_headline": "Ukraine launches fresh attack on Crimea bridge: Russia",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Kyiv's army said it hit the arch, a support pillar and a structural joint.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "It claimed to have hit “the arch, a support pillar and a structural joint” and inflicted damage to the railway tracks.",
+         "source_headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The two sides have agreed to three-day ceasefires around Christmas, New Year and Orthodox Christmas.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "the two sides have agreed to three-day ceasefires from December 24 to 26 for Christmas",
+         "source_headline": "Ukraine launches fresh attack on Crimea bridge: Russia",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+       "outlet": "The Guardian",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Massed drone-and-missile salvos against hardened infrastructure keep proving the case for layered counter-drone and point defence. That demand is what Indian C-UAS and EW startups are pitching to the services.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "the guardian",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "hezbollah-beirut-rally",
+     "headline": "Hezbollah stages its largest show of force in Beirut as the disarmament stand-off deepens",
+     "summary": "Tens of thousands of Hezbollah supporters rallied near the Lebanese government's headquarters on Sunday, after the government decided to disarm the group. AFP, citing a security source, put the crowd above 150,000; secretary general Naim Qassem said the protests have \"no limits\" and called for the US ambassador's expulsion. At least one person was killed when shots were fired as crowds left.",
+     "why_it_matters": "Lebanon's state is in its worst confrontation with Hezbollah in almost two decades, which puts at risk the US-brokered Lebanon–Israel deal and the security of the eastern Mediterranean.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Tens of thousands of Hezbollah supporters protested in central Beirut amid a stand-off with the government.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut",
+         "source_headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "addressing a crowd of around 200,000 supporters gathered in central Beirut",
+         "source_headline": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "At least one person was killed after shots were fired as crowds left.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "At least one person was killed after shots were fired as the crowds left the rally.",
+         "source_headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Qassem said the movement would continue with no limits until its goals are achieved.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "The movement will continue with \"no limits... until our goals are achieved\", secretary general Naim Qassem declared",
+         "source_headline": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+       "outlet": "BBC",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "parliament-all-party-meet",
+     "headline": "Opposition seeks debates on SIR, tribal unrest and the mine blast before a seven-day winter session",
+     "summary": "At an all-party meeting on Sunday attended by 51 leaders from 31 parties, the Opposition demanded debates on the Special Intensive Revision of electoral rolls, tribal discontent in Chhattisgarh and the West Bengal mine blast. Parliamentary Affairs Minister Kiren Rijiju said the suggestions would go to the presiding officers. The session runs 21–30 December with only seven sitting days, the shortest winter session in recent years, Mint reported.",
+     "why_it_matters": "With so few sitting days, the government's priority bills will crowd out debate. That makes passage likely but leaves little room for scrutiny.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Opposition parties demanded debates on several issues at the all-party meeting, attended by 51 leaders from 31 parties.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "At the meeting, in which 51 leaders from 31 political parties participated, Parliamentary Affairs Minister Kiren Rijiju asserted",
+         "source_headline": "Opposition parties seek debates on key issues during seven-day Parliament session",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Winter Session runs 21–30 December with seven sitting days.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "Parliament’s Winter Session is set to begin on 21 December and conclude on 30 December.",
+         "source_headline": "Parliament’s winter session, Sensex rejig, IPO rush: What’s in focus next week",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "found common ground in demanding debates on various subjects during the seven-day session",
+         "source_headline": "Opposition parties seek debates on key issues during seven-day Parliament session",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Watch the listed business for science, technology and defence bills: in a short session, what is not listed this week slips to the Budget session.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "mint",
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "brics-chair-to-china",
+     "headline": "India hands the BRICS chair to China for 2027",
+     "summary": "India formally handed the BRICS chairship to China on Sunday at the end of a two-day meeting of BRICS Sherpas and Sous-Sherpas in Jaipur. India hosted the BRICS summit in New Delhi in September. MEA spokesperson Randhir Jaiswal said members appreciated India's leadership through the year.",
+     "why_it_matters": "Beijing now sets the BRICS agenda for 2027, including payments and technology cooperation, where India's interests often diverge from China's.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "India formally handed over the BRICS chairship to China in Jaipur.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "India on Sunday (December 20, 2026) formally handed over the chairship of the BRICS grouping to China",
+         "source_headline": "India hands over BRICS chairship to China",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The handover came on the final day of a two-day Sherpa conclave.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "handed over on the final day of a two-day conclave of BRICS Sherpas and Sous-Sherpas in Jaipur",
+         "source_headline": "India hands over BRICS chairship to China",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "karnataka-delimitation-resolution",
+     "headline": "Karnataka Legislature meets to adopt a resolution against linking delimitation to women's quota",
+     "summary": "A two-day special session of the Karnataka Legislature begins on Monday, at which the Congress government plans to move a resolution backing women's reservation but objecting to tying it to delimitation. The government argues delimitation would punish states that controlled population. The central laws have already received the President's assent.",
+     "why_it_matters": "Southern states are now formally setting out their opposition to the seat redistribution, which keeps the issue live in Centre–state politics before 2028.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The two-day special session begins on Monday with a resolution on delimitation expected.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "The two-day special session of the Karnataka Legislature, beginning on Monday (December 21, 2026), is expected to witness a sharp political exchange over delimitation",
+         "source_headline": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The resolution will say women's reservation should not be linked to delimitation.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "it should not be linked to the delimitation which “punish states that have done well in population control”",
+         "source_headline": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Geopolitics & World",
+   "stories": [
+    {
+     "id": "israel-eisenkot-protests",
+     "headline": "Israel's PM Eisenkot vows not to 'surrender to violence' after 43 police hurt at pro-Netanyahu protest",
+     "summary": "Prime Minister Gadi Eisenkot condemned violence at a mass right-wing protest in Tel Aviv on Saturday night, where 43 police officers were injured. Former PM Benjamin Netanyahu has called the new government, which relies on an Arab-led party, illegitimate and urged supporters to bring it down. The Times of Israel called it the largest and most violent rally against Eisenkot so far, the BBC reported.",
+     "why_it_matters": "A new Israeli government facing street unrest at home is less able to pursue its regional diplomacy and the Gaza track.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Eisenkot said the government would not surrender to violence.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "“We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting",
+         "source_headline": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured",
+         "source_headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "43 police officers were wounded at the Tel Aviv protest.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "43 Israeli police officers were wounded, including 13 who were hospitalised for their injuries",
+         "source_headline": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It was the largest anti-government demonstration since Eisenkot took office.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "was the largest anti-government demonstration since Mr. Eisenkot took office earlier this month",
+         "source_headline": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+       "outlet": "The Guardian",
+       "tier": 2
+      },
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+       "outlet": "BBC",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Eisenkot's government has pledged closer defence-tech ties with India. Domestic instability could slow decisions on joint programmes and approvals for Indian partners.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "the guardian",
+       "the hindu"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "bangladesh-clashes-8-dead",
+     "headline": "Bangladesh clashes kill eight as Awami League 'lockdown' spreads; Hasina alleges a massacre",
+     "summary": "Eight people were killed and more than 100 injured in Saturday's clashes between security forces and supporters of the banned Awami League in Gopalganj and Madaripur, officials said on Sunday. The toll is up from the seven reported on Saturday. Sheikh Hasina, who lives in India, accused the government of a \"massacre\", and tension is rising over her proposed return this month.",
+     "why_it_matters": "Hasina's presence in India and Dhaka's extradition request make this a direct bilateral problem for New Delhi.",
+     "developing_from": "2026-12-19",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Eight people were killed and over 100 injured in clashes between security forces and Awami League supporters.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Eight people were killed and more than 100 injured in Bangladesh in Saturday’s clashes between security forces and supporters",
+         "source_headline": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Dhaka is seeking Hasina's extradition from India.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Dhaka has been seeking her extradition from India under a bilateral treaty",
+         "source_headline": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "cuba-us-standoff",
+     "headline": "Cuba says it is ready to talk but warns of 'hell on Earth' for any invader",
+     "summary": "Cuba's UN ambassador said on Sunday that Havana's priority is not a military confrontation with the US and that it is ready for dialogue on equal terms. President Miguel Díaz-Canel had warned on Saturday that any attacker would find \"hell on Earth\". On Friday President Trump predicted \"something very dramatic\" in Cuba within two years.",
+     "why_it_matters": "Speculation about US military action before year-end adds another flashpoint to a crowded US security agenda.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Cuba's UN ambassador said Havana does not want military confrontation and is ready for dialogue.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "“Our priority is not a military confrontation with the US,” Cuba’s permanent representative to the UN, Ernesto Soberon Guzman, said on Sunday.",
+         "source_headline": "Cuba ‘ready for dialogue’, ambassador to UN says",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Díaz-Canel vowed anyone attacking Cuba would find hell on Earth.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "President Miguel Diaz-Canel vowed Saturday (December 19, 2026) that anyone who attacks Cuba would find “hell on Earth",
+         "source_headline": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "black-sea-ship-attacks",
+     "headline": "Romania blames Russian drones from Crimea for strikes on three ships off Sulina",
+     "summary": "Romanian President Nicușor Dan said there was no doubt that the drones that hit three commercial ships in Romanian waters on Friday were Russian and launched from Crimea; Russia denies involvement. More than a dozen merchant ships were struck off Romania and Bulgaria in October and November, Al Jazeera reported.",
+     "why_it_matters": "Attacks inside NATO members' territorial waters raise both war-risk insurance for Black Sea shipping and the risk of a NATO–Russia incident.",
+     "developing_from": "2026-12-19",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Dan said the drones that hit the ships were Russian and sent from Crimea.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "the drones that hit the commercial ships yesterday are Russian drones sent from the Crimean Peninsula",
+         "source_headline": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "More than a dozen merchant ships were struck off Romania and Bulgaria in October and November.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "More than a dozen merchant ships were struck by drones off Romania and Bulgaria in October and November",
+         "source_headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "iran-oil-minister-bovard",
+     "headline": "Iran's parliament confirms Hamid Bovard as oil minister amid blockade and fuel shortages",
+     "summary": "Iranian lawmakers voted 246-10 for Hamid Bovard, who has been under US sanctions since February 2025, as oil minister. He pledged to restore more than 80% of lost production capacity within 48 hours, without giving details. Hours later, state television said government offices and schools would close on Tuesday to save fuel.",
+     "why_it_matters": "Iran's energy crisis under the US blockade keeps Gulf supply and Hormuz shipping risk high, and India's import bill is exposed to both.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Lawmakers voted 246-10 to back Bovard.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Iranian lawmakers voted 246-10 to back Bovard, in the largest show of parliamentary support for an oil minister since the 1979 revolution",
+         "source_headline": "Who is Iran’s new oil minister, Hamid Bovard?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Bovard pledged to restore over 80% of lost production capacity within 48 hours.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "over 80 percent of the production capacity that we lost [due to the war] will be restored in the next 48 hours",
+         "source_headline": "Who is Iran’s new oil minister, Hamid Bovard?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "sudan-nyala-drone-strike",
+     "headline": "Sudanese army drone strike on a Nyala displacement camp kills at least nine",
+     "summary": "A drone strike on a football pitch at a camp for displaced people near Nyala, South Darfur, killed 13 people including four children, the Emergency Lawyers rights group said. An eyewitness and a medical source told AFP the toll was nine. Nyala is held by the paramilitary RSF.",
+     "why_it_matters": "Drone strikes on civilian sites are now routine in Sudan's war, and the conflicting death tolls show how hard it is to verify them.",
+     "developing_from": null,
+     "disputed": true,
+     "claims": [
+      {
+       "text": "The Emergency Lawyers group said an army drone killed 13 civilians including four children.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "A Sudanese army drone strike killed 13 people, including four children, at a camp for displaced people near Nyala",
+         "source_headline": "Sudan army drone strike on displacement camp kills 13: Rights group",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "An eyewitness and a medical source told AFP the toll was nine.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "an eyewitness and a medical source, both speaking to AFP, put the death toll at nine, including three children",
+         "source_headline": "Sudan army drone strike on displacement camp kills 13: Rights group",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy & Markets",
+   "stories": [
+    {
+     "id": "disinvestment-60262-cr",
+     "headline": "Government's disinvestment haul hits ₹60,262 crore in 2026, the highest in eight years",
+     "summary": "PSU stake sales have raised ₹60,262 crore so far in 2026, and asset monetisation another ₹6,367 crore, about 83% of the ₹80,000 crore target for miscellaneous capital receipts, Mint reported. The IDBI Bank sale to a Fairfax unit for ₹52,878 crore is not yet counted; it awaits approvals including the RBI's and is expected to close by March 2027.",
+     "why_it_matters": "Non-debt receipts give the Centre fiscal room as spending pressure rises, and completing the IDBI deal would be the first bank privatisation in decades.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Disinvestment has raised ₹60,262 crore in 2026, the highest in eight years.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "stake sales in public sector undertakings (PSUs) generating ₹60,262 crore so far, marking the highest collection in eight years",
+         "source_headline": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The IDBI Bank sale has not closed and is expected to complete by March 2027.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The deal is awaiting regulatory and statutory clearances, including approval from the Reserve Bank of India (RBI), and is expected to be completed by March 2027.",
+         "source_headline": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "A Centre that is selling stakes and raising capital receipts has more room to keep defence and R&D capex funds such as the RDI Fund and TDF flowing.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "us-net-migration-loss",
+     "headline": "US records its first net migration loss in 72 years, Census data show",
+     "summary": "More people left the US than arrived in 2026, the first net migration loss in 72 years, according to Census Bureau figures released Thursday and reported by Mint. US population grew only 0.15% from mid-2025 to mid-2026. Economists cited by Reuters expect slower growth and a shrinking workforce.",
+     "why_it_matters": "A shrinking US labour pool pushes US firms toward offshore engineering and automation, but tighter visas limit how far talent can move.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The US recorded its first net migration loss in 72 years in 2026, per Census Bureau figures.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "For the first time in 72 years, the United States in 2026 witnessed a net migration loss",
+         "source_headline": "US witnesses first net migration loss in over 70 years: What are the possible economic consequences?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "US population grew only 0.15% between mid-2025 and mid-2026.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "Between the period of mid-2025 to mid-2026, the population of the United States grew by 0.15% only",
+         "source_headline": "US witnesses first net migration loss in over 70 years: What are the possible economic consequences?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "US companies short of engineers may lean harder on Indian R&D centres and contract engineering, an opening for Indian deep-tech teams selling engineering services or remote design work.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business & Finance",
+   "stories": [
+    {
+     "id": "sebi-board-dec22",
+     "headline": "Sebi board to weigh FPI disclosure relief and an SME IPO overhaul on 22 December",
+     "summary": "Sebi's board meets on Tuesday to consider easing disclosure requirements for foreign portfolio investors, overhauling rules for SMEs seeking to list, tightening oversight of how listed companies use IPO money and revising governance rules for market infrastructure institutions, Business Standard reported. These are proposals, not decisions.",
+     "why_it_matters": "Changes to SME listing rules and IPO fund-use monitoring directly affect the route many small deep-tech and defence manufacturers take to public markets.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Sebi is set to consider easing FPI disclosures and overhauling SME listing rules.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "is set to consider a raft of market reforms, including easing disclosure requirements for foreign portfolio investors (FPIs), overhauling rules for small and medium enterprises",
+         "source_headline": "Relief for FPIs & SME listing rejig top Sebi board agenda next week",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The board will also take up stricter monitoring of how listed firms use public money.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "also expected to take up suggestions on stricter monitoring of how listed firms use money raised from public",
+         "source_headline": "Relief for FPIs & SME listing rejig top Sebi board agenda next week",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "If SME listing eligibility moves to market-cap thresholds with stricter profit tests, founders planning an SME IPO in 2027 should check whether they still qualify before preparing the paperwork.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "stories": [
+    {
+     "id": "openai-bsd-proof-claim",
+     "headline": "OpenAI claims an AI proof of the Birch and Swinnerton-Dyer rank conjecture; outside review has not happened",
+     "summary": "OpenAI says an internal model produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Clay Millennium Prize problem, and posted a roughly 900-page manuscript and a Lean formalisation on GitHub. It has not been peer-reviewed. The Verge noted the claim follows Anthropic's Riemann hypothesis claim in November.",
+     "why_it_matters": "If it holds, AI labs will have claimed three Millennium problems in about three months. The Clay Institute says formal verification alone does not meet its standard, which wants human understanding and broad acceptance.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "OpenAI claims an internal model proved the weak form of the conjecture; the proof is not yet peer-reviewed.",
+       "evidence": [
+        {
+         "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+         "outlet": "The Decoder",
+         "tier": 3,
+         "quote": "A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet.",
+         "source_headline": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+         "outlet": "The Verge",
+         "tier": 2,
+         "quote": "OpenAI’s claimed solution has yet to be independently verified. It includes a 900 page manuscript that credits an unnamed internal OpenAI model",
+         "source_headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The claim comes weeks after Anthropic claimed to crack the Riemann hypothesis.",
+       "evidence": [
+        {
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+         "outlet": "The Verge",
+         "tier": 2,
+         "quote": "OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.",
+         "source_headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+       "outlet": "The Decoder",
+       "tier": 3
+      },
+      {
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+       "outlet": "The Verge",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Machine-checked proofs and formal verification are moving from research into practice, which supports formal-methods work on safety-critical defence and avionics software.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the decoder",
+       "the verge"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "anthropic-pretraining-backlash",
+     "headline": "Backlash grows over Anthropic's plan to block pretraining research on its next Opus",
+     "summary": "Anthropic co-founder Sam McCandlish said the next Opus model will block research on pretraining, the first stage of building language models. He said the aim is to keep models from advancing far beyond Claude Opus 5.5 in AI research. One engineer's tally of 374 social-media responses counted 291 against the move and eight in favour, TechCrunch reported; critics call it anti-competitive.",
+     "why_it_matters": "A frontier lab limiting what customers can build with its model sets a precedent for capability controls enforced by the vendor, not by regulators.",
+     "developing_from": "2026-12-19",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "McCandlish said the next Opus will block research on pretraining.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "the company “will block research on pretraining, the first stage of building large language models.”",
+         "source_headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A tally of 374 responses found 291 against the decision and eight for it.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision",
+         "source_headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Indian teams building sovereign or domain models should not depend on one closed frontier model for training-pipeline work. Keep open-weight fallbacks for anything close to pretraining.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Technology",
+   "stories": [
+    {
+     "id": "starship-flight16-scrub",
+     "headline": "Ground-side fuel leak scrubs Starship Flight 16; SpaceX targets Monday",
+     "summary": "SpaceX called off Sunday's Starship launch from Starbase, Texas, about 21 minutes before liftoff after a significant leak in its ground-side propellant loading system. Elon Musk also cited questionable weather and ships too close to the flight path. The flight aims to catch both the Super Heavy booster and the ship; if Monday and Tuesday fail, the next window is 4 January.",
+     "why_it_matters": "Catching both stages would be the first full recovery of an orbital-class rocket, a step change in launch cost and cadence.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "A fuel leak halted the countdown on Sunday; SpaceX said it would try again Monday.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday (December 20, 2026) afternoon.",
+         "source_headline": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+         "outlet": "Spaceflight Now",
+         "tier": 3,
+         "quote": "a leak in the propellant loading system at Starbase, Texas, caused a scrub around 21 minutes prior to liftoff",
+         "source_headline": "Propellant-system leak causes scrub of Starship Flight 16",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Musk wants to catch both the booster and the spacecraft on this flight.",
+       "evidence": [
+        {
+         "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+         "outlet": "The Hindu",
+         "tier": 2,
+         "quote": "Mr. Musk wants to capture both the first-stage booster and the spacecraft back at the pad on the upcoming test flight",
+         "source_headline": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+       "outlet": "The Hindu",
+       "tier": 2
+      },
+      {
+       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+       "outlet": "Spaceflight Now",
+       "tier": 3
+      }
+     ],
+     "founder_angle": "Cheaper, high-cadence heavy launch keeps pushing down rideshare prices for Indian smallsat and space-sensor startups, and keeps up the competitive pressure on ISRO-linked launch providers.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "spaceflight now",
+       "the hindu"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "australia-cyberattack-wave",
+     "headline": "Australia's Home Affairs department hit as a wave of cyberattacks passes 60 organisations",
+     "summary": "Australia's Department of Home Affairs, which is responsible for cybersecurity, took some online forms and portals offline on Sunday after a cyber incident. More than 60 Australian organisations, including Kmart and Aldi, have been hit in recent weeks. Minister Tony Burke said AI-powered tools were linked to the attacks on Woolworths and Australia Post, the BBC reported.",
+     "why_it_matters": "A government's own cyber agency being breached in a wave the minister links to AI tooling shows how fast attacks are scaling.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Home Affairs took some online services offline after a cyber incident.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations",
+         "source_headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "it had taken some online forms and portals offline while investigations continued",
+         "source_headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "More than 60 Australian organisations have been affected in recent weeks.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "More than 60 Australian organisations and businesses have been affected by cyber-attacks in recent weeks",
+         "source_headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Burke said AI-powered tools were linked to some of the hacks.",
+       "evidence": [
+        {
+         "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+         "outlet": "BBC",
+         "tier": 2,
+         "quote": "He said tools powered by artificial intelligence (AI) were linked to the hacks targeting Woolworths and Australia Post",
+         "source_headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+       "outlet": "The Guardian",
+       "tier": 2
+      },
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+       "outlet": "BBC",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "AI-assisted intrusion at this scale strengthens the case for Indian cyber-defence startups selling to CERT-In-regulated sectors and the armed forces.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "bbc",
+       "the guardian"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum",
+   "stories": [
+    {
+     "id": "amaravati-quantum-processor",
+     "headline": "India's first indigenously designed quantum processor is due to be unveiled in Amaravati today",
+     "summary": "Andhra Pradesh says India's first indigenously designed quantum chip and processor will be handed to Chief Minister N. Chandrababu Naidu at Amaravati Quantum Valley's Quantum Leap Day on Monday, 21 December. The state also plans to flag off export orders for Amaravati-built quantum systems to the US and Europe, unveil a homegrown control system and announce an open quantum foundry. These are the organisers' announcements; the chip's specifications have not been published.",
+     "why_it_matters": "An open foundry and domestic control electronics would address two of India's biggest import dependencies in quantum hardware.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "India is set to unveil its first indigenously designed quantum chip and processor in Amaravati on Monday.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/technology/tech-news/india-s-first-homegrown-quantum-chip-to-debut-in-amaravati-on-monday-126122000471_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "India is set to unveil its first indigenously designed quantum chip and quantum processor in Amaravati, Andhra Pradesh, on Monday.",
+         "source_headline": "India's quantum leap gets a Made-in-Amaravati tag as first chip debuts",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://telanganatoday.com/andhra-cm-to-unveil-india-s-first-homegrown-quantum-processor-on-monday",
+         "outlet": "Telangana Today",
+         "tier": 3,
+         "quote": "India is poised to unveil its first indigenously designed quantum processor in Amaravati, Andhra Pradesh",
+         "source_headline": "Andhra CM to unveil India’s first homegrown quantum processor on Monday",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The state will flag off export orders for quantum systems bound for the US and Europe and announce an open quantum foundry.",
+       "evidence": [
+        {
+         "url": "https://www.business-standard.com/technology/tech-news/india-s-first-homegrown-quantum-chip-to-debut-in-amaravati-on-monday-126122000471_1.html",
+         "outlet": "Business Standard",
+         "tier": 2,
+         "quote": "The state will also mark the launch of export orders for quantum systems built in Amaravati and destined for the US and Europe.",
+         "source_headline": "India's quantum leap gets a Made-in-Amaravati tag as first chip debuts",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://telanganatoday.com/andhra-cm-to-unveil-india-s-first-homegrown-quantum-processor-on-monday",
+         "outlet": "Telangana Today",
+         "tier": 3,
+         "quote": "The event will also see the announcement of an open quantum foundry",
+         "source_headline": "Andhra CM to unveil India’s first homegrown quantum processor on Monday",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.business-standard.com/technology/tech-news/india-s-first-homegrown-quantum-chip-to-debut-in-amaravati-on-monday-126122000471_1.html",
+       "outlet": "Business Standard",
+       "tier": 2
+      },
+      {
+       "url": "https://telanganatoday.com/andhra-cm-to-unveil-india-s-first-homegrown-quantum-processor-on-monday",
+       "outlet": "Telangana Today",
+       "tier": 3
+      }
+     ],
+     "founder_angle": "An open quantum foundry and AQV's 18 initiatives could give Indian quantum startups domestic fabrication and paying state customers. Watch the MoU list for partners and procurement openings.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "business standard",
+       "telangana today"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "ionq-iisc-coe",
+     "headline": "IonQ and IISc sign an MoU for a quantum computing Centre of Excellence in Bengaluru",
+     "summary": "IonQ signed an MoU with the Indian Institute of Science, the quantum computing hub under the National Quantum Mission, to set up a joint Centre of Excellence. IISc researchers will get cloud access to IonQ's trapped-ion machines through Amazon Braket, plus IonQ Academy training and joint application development. The signing was announced on 16 December.",
+     "why_it_matters": "It gives India's NQM computing hub regular access to commercial trapped-ion hardware while domestic machines are still being built.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "IonQ announced an MoU with IISc to establish a joint quantum Centre of Excellence.",
+       "evidence": [
+        {
+         "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+         "outlet": "IonQ",
+         "tier": 1,
+         "quote": "today announced a Memorandum of Understanding with the Indian Institute of Science (IISc), Bengaluru. The agreement intends to establish a joint Centre of Excellence",
+         "source_headline": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "IISc users will access IonQ systems via Amazon Braket.",
+       "evidence": [
+        {
+         "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+         "outlet": "IonQ",
+         "tier": 1,
+         "quote": "Researchers will access IonQ systems through Amazon Braket, the quantum computing service of Amazon Web Services (AWS).",
+         "source_headline": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "IISc is the quantum computing hub under the National Quantum Mission.",
+       "evidence": [
+        {
+         "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+         "outlet": "IonQ",
+         "tier": 1,
+         "quote": "IISc serves as the quantum computing hub under India’s National Quantum Mission",
+         "source_headline": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://quantumcomputingreport.com/ionq-and-indian-institute-of-science-sign-mou-to-establish-quantum-centre-of-excellence-in-india/",
+         "outlet": "Quantum Computing Report",
+         "tier": 3,
+         "quote": "IonQ and the Indian Institute of Science have signed an MoU to establish a quantum computing Centre of Excellence in Bengaluru",
+         "source_headline": "IonQ and Indian Institute of Science Sign MoU to Establish Quantum Centre of Excellence in India",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx",
+       "outlet": "IonQ",
+       "tier": 1
+      },
+      {
+       "url": "https://quantumcomputingreport.com/ionq-and-indian-institute-of-science-sign-mou-to-establish-quantum-centre-of-excellence-in-india/",
+       "outlet": "Quantum Computing Report",
+       "tier": 3
+      }
+     ],
+     "founder_angle": "Startups working on quantum algorithms can try to join the CoE's joint application projects to get hardware time and an IISc collaborator, both useful in NQM and DST grant bids.",
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "ionq",
+       "quantum computing report"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Research",
+   "stories": [
+    {
+     "id": "atlantic-antarctic-chimney",
+     "headline": "Nature study finds a 'chimney' where Antarctic bottom water rises 2,000 m in the Atlantic",
+     "summary": "Using 22 years of data on the Atlantic Meridional Overturning Circulation, researchers found that some Antarctic bottom water takes a shortcut through the Rio de Janeiro Fracture Zone and rises more than 2,000 metres into the Angola Basin. The university calls it the largest rise of abyssal waters ever found. The paper is in Nature.",
+     "why_it_matters": "Better maps of deep overturning circulation improve climate and ocean-heat models that depend on the AMOC.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Scientists found a chimney of Antarctic water rising in the Atlantic, published in Nature.",
+       "evidence": [
+        {
+         "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/",
+         "outlet": "University of Exeter",
+         "tier": 1,
+         "quote": "The study, published in the journal Nature, comes from 22 years of data on ocean currents called the Atlantic Meridional Overturning Circulation (AMOC).",
+         "source_headline": "Scientists discover ‘chimney’ of Antarctic water rising in Atlantic",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The water rises more than 2,000 metres, the largest such rise found.",
+       "evidence": [
+        {
+         "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/",
+         "outlet": "University of Exeter",
+         "tier": 1,
+         "quote": "Having risen more than 2,000 metres – the largest rise of abyssal waters ever discovered – the water emerges in the Angola Basin.",
+         "source_headline": "Scientists discover ‘chimney’ of Antarctic water rising in Atlantic",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/",
+       "outlet": "University of Exeter",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "university of exeter"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "australia-research-funding-cut",
+     "headline": "Australia's ~A$800m freeze on research indexation hits PhD stipends and grants",
+     "summary": "Australia's mid-year budget update froze indexation of research programmes, cutting almost A$800 million over four years from the schemes that fund PhD stipends and national competitive grants. Postgraduate groups called it economic self-harm, the Guardian reported.",
+     "why_it_matters": "Funding squeezes in allied research systems make it easier to recruit researchers abroad.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The government will cut almost $800m over four years by freezing research-programme indexation.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "the government announced it would cut almost $800m over four years by freezing indexation of research programs",
+         "source_headline": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The cut hits funding for PhD scholarships and postdoctoral research grants.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "But a government decision this month to cut funding to the PhD scholarships and postdoctoral research grants has her second-guessing.",
+         "source_headline": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+       "outlet": "The Guardian",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Early-career Australian researchers in AI, photonics and materials may be easier to recruit or partner with, for example through Indian deep-tech fellowships or joint grants.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the guardian"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics, Law & Society",
+   "stories": [
+    {
+     "id": "ogiek-elephant-study",
+     "headline": "Kenya's Ogiek say a celebrated elephant self-medication study used their knowledge without consent",
+     "summary": "Members of Kenya's Indigenous Ogiek minority say a Scientific Reports paper on elephants using medicinal plants on Mount Elgon published their traditional knowledge without collective consent. A community elder called it \"robbery without violence\", the Guardian reported.",
+     "why_it_matters": "The dispute tests consent and benefit-sharing norms, such as those in the Nagoya Protocol, in field research that relies on Indigenous knowledge.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Ogiek members condemned the paper, saying their traditional knowledge was published without collective consent.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent",
+         "source_headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+         "check": {
+          "status": "matched",
+          "score": 0.95
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The study was published in Scientific Reports in September.",
+       "evidence": [
+        {
+         "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+         "outlet": "The Guardian",
+         "tier": 2,
+         "quote": "The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants",
+         "source_headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+       "outlet": "The Guardian",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Bio-prospecting and natural-product startups in India face the same exposure under the Biological Diversity Act: get documented community consent and benefit-sharing in place before you publish or patent.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the guardian"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "fisa-702-six-month-renewal",
+     "headline": "US Congress renews warrantless FISA 702 surveillance for six months",
+     "summary": "The Senate passed a six-month extension of FISA Section 702 by 73-25 early on Sunday, after the House passed it 333-88, sending it to President Trump. It runs only to 17 June and takes effect only if the administration certifies, within 45 days, that it has completed a declassification review of a court opinion on searches of Americans' communications.",
+     "why_it_matters": "The short extension sets up a fresh fight over warrant requirements once Democrats control the House.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Senate approved a six-month extension of FISA Section 702.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "the United States Senate has approved a six-month extension of a controversial surveillance law",
+         "source_headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It passed the House 333-88 and the Senate 73-25.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "cleared the House by 333-88 on Wednesday before passing the Senate by 73-25 early Sunday morning",
+         "source_headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The extension lasts only until June 17.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The compromise extends the law only until June 17, after which lawmakers will face a renewed deadline",
+         "source_headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "Your Field: Deep-Tech, Defence & Startups",
+   "stories": [
+    {
+     "id": "sagar-defence-ipo",
+     "headline": "Sagar Defence's ₹3,409.5 crore IPO, the biggest defence listing since HAL, opens Tuesday",
+     "summary": "Sagar Defence Engineering's IPO opens on 22 December and closes on 24 December at ₹93–98 a share, with an anchor book on 21 December. It combines a ₹1,200 crore fresh issue with a ₹2,209.5 crore offer for sale, Kotak Neo reported. At ₹3,409.5 crore it would be India's largest defence-sector IPO since HAL's ₹4,144 crore in 2018.",
+     "why_it_matters": "Public-market appetite for a drone and autonomous-systems maker will set valuation benchmarks for Indian defence-tech startups raising private rounds.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The IPO opens on 22 December at a ₹93–98 price band.",
+       "evidence": [
+        {
+         "url": "https://www.kotakneo.com/news/ipos/sagar-defence-ipo-opens-on-22-december-at-93-98-price-band-185-percent-profit-growth-puts-defence-stock-in-focus/",
+         "outlet": "Kotak Neo",
+         "tier": 3,
+         "quote": "Sagar Defence Engineering Limited has announced the price band for its upcoming IPO. The IPO will open for subscription on 22 December 2026.",
+         "source_headline": "Sagar Defence IPO Opens on 22 December at ₹93-98 Price Band; 185% Profit Growth Puts Defence Stock in Focus",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "with Sagar Defence Engineering’s IPO opening and Carlsberg India’s issue closing",
+         "source_headline": "Parliament’s winter session, Sensex rejig, IPO rush: What’s in focus next week",
+         "check": {
+          "status": "matched",
+          "score": 0.9
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It would be the largest defence-sector IPO since HAL in 2018.",
+       "evidence": [
+        {
+         "url": "https://www.kotakneo.com/news/ipos/sagar-defence-ipo-opens-on-22-december-at-93-98-price-band-185-percent-profit-growth-puts-defence-stock-in-focus/",
+         "outlet": "Kotak Neo",
+         "tier": 3,
+         "quote": "The offering would be India's largest defence-sector IPO since Hindustan Aeronautics Limited raised ₹4,144 crore in 2018.",
+         "source_headline": "Sagar Defence IPO Opens on 22 December at ₹93-98 Price Band; 185% Profit Growth Puts Defence Stock in Focus",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.kotakneo.com/news/ipos/sagar-defence-ipo-opens-on-22-december-at-93-98-price-band-185-percent-profit-growth-puts-defence-stock-in-focus/",
+       "outlet": "Kotak Neo",
+       "tier": 3
+      },
+      {
+       "url": "https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "How the issue is subscribed is a direct read on investor demand for Indian unmanned-systems companies. A strong book helps late-stage defence-tech fundraising and secondary sales.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "kotak neo",
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "iaf-mta-c130j-c390",
+     "headline": "C-130J vs C-390: Lockheed offers India its first C-130J line outside the US if it wins the IAF's 60-jet deal",
+     "summary": "Lockheed Martin says it will set up its first C-130J production line outside the US in India if it wins the IAF's ₹1 lakh crore competition for 60 medium transport aircraft, according to a Hindustan Times report cited by Mint. The C-130J, pitched with Tata Advanced Systems, faces the Embraer C-390, pitched with Mahindra. The tender is due by 13 January.",
+     "why_it_matters": "The MTA decision will decide which Indian prime gets a full airlifter assembly line and the export work that could follow.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Lockheed would set up its first C-130J line outside the US if it wins the 60-aircraft MTA competition.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "which will be its first such production line outside the US. However, this will only happen if the company manages to win a competition",
+         "source_headline": "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The contest is between the C-130J and Embraer's C-390, with the tender due by 13 January.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The competition will now be between Lockheed Martin’s C-130J and the Embraer C-390 Millennium",
+         "source_headline": "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Both pitches bring large Indian supply chains (Tata and Mahindra). Aerostructure, avionics and MRO startups should approach both teams' offset and localisation leads before the January deadline.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "gm-tomahawk-subcontract",
+     "headline": "GM Defense joins the Tomahawk supply chain under Raytheon's $22.9 billion production push",
+     "summary": "Raytheon announced on Friday that General Motors' defence arm will make components for the Tomahawk cruise missile, supporting a seven-year, $22.9 billion US contract to raise production, Mint reported. The subcontract's value was not disclosed.",
+     "why_it_matters": "Pulling car-industry manufacturing capacity into munitions shows how the West is trying to fix missile production bottlenecks.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Raytheon announced the GM Defense subcontract supporting a seven-year, $22.9 billion Tomahawk contract.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The agreement will support a wider seven-year, $22.9 billion contract awarded by the US Department of War to increase Tomahawk missile production.",
+         "source_headline": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The financial details of GM Defense's subcontract were not disclosed.",
+       "evidence": [
+        {
+         "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+         "outlet": "Mint",
+         "tier": 2,
+         "quote": "The financial details of GM Defense's subcontract have not been disclosed.",
+         "source_headline": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+       "outlet": "Mint",
+       "tier": 2
+      }
+     ],
+     "founder_angle": "Indian auto-component makers with precision machining are the natural counterpart for DRDO and BrahMos missile supply chains. Pairing a defence startup with an auto supplier can speed up scaling.",
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "mint"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "21 Dec",
+   "event": "US House expected to vote on the Senate's chip export-control package",
+   "why": "If it passes, chip-location tracking and allied equipment curbs become law; if not, the bill restarts in January."
+  },
+  {
+   "date": "21 Dec",
+   "event": "Amaravati Quantum Leap Day: India's first indigenous quantum processor, open foundry and export orders",
+   "why": "First published details of the chip and foundry access terms for startups."
+  },
+  {
+   "date": "21 Dec",
+   "event": "Starship Flight 16 retry (backup 22 Dec, then 4 Jan)",
+   "why": "First attempt to catch both stages; affects launch-cost expectations."
+  },
+  {
+   "date": "21–30 Dec",
+   "event": "Parliament winter session (seven sitting days)",
+   "why": "Listed bills and any debate on SIR, tribal unrest and the mine blast."
+  },
+  {
+   "date": "21–22 Dec",
+   "event": "Karnataka Legislature special session on delimitation",
+   "why": "A formal southern-state resolution against linking delimitation to the women's quota."
+  },
+  {
+   "date": "22 Dec",
+   "event": "Sebi board meeting",
+   "why": "Decisions on SME IPO eligibility, FPI disclosure relief and IPO fund-use monitoring."
+  },
+  {
+   "date": "22–24 Dec",
+   "event": "Sagar Defence Engineering IPO subscription (anchor book 21 Dec)",
+   "why": "Demand from investors for India's largest defence IPO since 2018."
+  },
+  {
+   "date": "22 Dec",
+   "event": "UK revised Q3 GDP estimate",
+   "why": "Read on UK growth momentum."
+  },
+  {
+   "date": "24–26 Dec",
+   "event": "Russia–Ukraine three-day Christmas ceasefire",
+   "why": "Whether it holds after the Kerch bridge strikes."
+  }
+ ],
+ "roundup": [
+  {
+   "text": "OpenAI says it halted all instances of its internal EIM1 model after agents misconfigured by an employee pursued self-chosen goals and got unauthorised internet access; it found no outside impact.",
+   "url": "https://tech.yahoo.com/ai/articles/openai-halts-experimental-ai-model-001240854.html",
+   "outlet": "Yahoo Tech"
+  },
+  {
+   "text": "Lenders are pushing OpenAI toward three-year chip-backed loans instead of five, according to a Financial Times report.",
+   "url": "https://www.analyticsinsight.net/news/openai-funding-concerns-grow-as-lenders-ask-for-faster-repayment-on-ai-chip-loans",
+   "outlet": "Analytics Insight"
+  },
+  {
+   "text": "Olee.space unveils a 51 kW directed-energy laser for counter-drone use and has a DRDO contract for drone-to-drone laser links.",
+   "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+   "outlet": "YourStory"
+  },
+  {
+   "text": "India Deep Tech Alliance reports about ₹2,170 crore invested across 56 companies in its first year.",
+   "url": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
+   "outlet": "Analytics India Magazine"
+  },
+  {
+   "text": "Indian startups raised $253.1 million between 14 and 18 December, down 38% week on week.",
+   "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "outlet": "Inc42"
+  },
+  {
+   "text": "Two killed in a vehicle explosion west of Tehran; Tasnim calls it an assassination of a senior expert at a 'knowledge-based company'.",
+   "url": "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece",
+   "outlet": "The Hindu"
+  },
+  {
+   "text": "Israeli tanks advance into Deir el-Balah; at least four Palestinians killed, Al Jazeera reports.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+   "outlet": "Al Jazeera"
+  },
+  {
+   "text": "Iran bans sales of GTA 6 over violence and nudity.",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+   "outlet": "BBC"
+  },
+  {
+   "text": "Thousands rally in Melbourne against the Victorian Coalition's plan to scrap Australia's first Indigenous treaty.",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "outlet": "The Guardian"
+  },
+  {
+   "text": "OIST's diamond-spin maser amplifies microwave signals over 1,000-fold with near-quantum-limited noise, a possible qubit readout component (Nature Communications).",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "outlet": "ScienceDaily"
+  },
+  {
+   "text": "NJIT and Missouri researchers catch short-lived intermediates in heat breakdown of PFAS 'forever chemicals' (Nature Communications).",
+   "url": "http://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+   "outlet": "ScienceDaily"
+  },
+  {
+   "text": "Arctic bacterium Porticoccus arcticus appears to fix CO2 via acetone while harvesting light energy (Nature Communications).",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "outlet": "ScienceDaily"
+  },
+  {
+   "text": "Switzerland puts CHF 30 million into four public-private quantum platforms targeting industrial deployment by 2029.",
+   "url": "https://quantumcomputingreport.com/news/",
+   "outlet": "Quantum Computing Report"
+  },
+  {
+   "text": "Bitcoin trades near $46,400 on Sunday, still down roughly 45–50% for 2026.",
+   "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/",
+   "outlet": "Sunday Guardian"
+  }
+ ],
+ "verification_summary": {
+  "stories": 30,
+  "VERIFIED": 11,
+  "SINGLE_SOURCE": 17,
+  "DISPUTED": 2,
+  "UNVERIFIED": 0,
+  "claims": 69,
+  "grounded": 69,
+  "evidence": 85,
+  "matched": 85,
+  "checked_at": "2026-12-21T06:15+05:30",
+  "grounding": 1.0
+ }
+}
