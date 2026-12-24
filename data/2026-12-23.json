@@ -1,0 +1,2615 @@
+{
+ "day": "2026-12-23",
+ "published": "06:28 IST, 24 Dec 2026",
+ "editor_note": "Washington and Beijing bought six more months of trade peace while China was reported to be weighing a rare-earth ban, and SpaceX admitted throttling Starlink over Ukraine. All 38 feeds were up (1,810 story clusters), plus targeted searches; the stories cite 35 pages. This edition is shorter than usual, especially on India, business and AI: we now cite only pages that allow our reader in, which rules out The Hindu, Mint, Indian Express, Business Standard, the BBC and The Guardian among others. Several Indian items run in the roundup because we could reach only Tier 3 coverage of them, and some market levels are marked n/a.",
+ "markets": [
+  {
+   "name": "Sensex",
+   "close": "82,965.33",
+   "change_pct": "+0.16%",
+   "as_of": "23 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-rises-61-points-sensex-gains-134-points-as-realty-auto-and-financial-services-stocks-lift-markets/"
+  },
+  {
+   "name": "Nifty 50",
+   "close": "25,526.00",
+   "change_pct": "+0.24%",
+   "as_of": "23 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-rises-61-points-sensex-gains-134-points-as-realty-auto-and-financial-services-stocks-lift-markets/"
+  },
+  {
+   "name": "Bank Nifty",
+   "close": "62,990.50",
+   "change_pct": "+0.40%",
+   "as_of": "23 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-rises-61-points-sensex-gains-134-points-as-realty-auto-and-financial-services-stocks-lift-markets/"
+  },
+  {
+   "name": "S&P 500",
+   "close": "7,378.44",
+   "change_pct": "+0.82%",
+   "as_of": "23 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Nasdaq",
+   "close": "25,028.96",
+   "change_pct": "+1.14%",
+   "as_of": "23 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Dow",
+   "close": "50,106.46",
+   "change_pct": "+0.65%",
+   "as_of": "23 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "FTSE 100",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "23 Dec (no close on a fetched page)",
+   "source_url": ""
+  },
+  {
+   "name": "Nikkei 225",
+   "close": "n/a",
+   "change_pct": "-1.3%",
+   "as_of": "23 Dec close (level not on fetched page)",
+   "source_url": "https://www.ksat.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+  },
+  {
+   "name": "Hang Seng",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "23 Dec (no close on a fetched page)",
+   "source_url": ""
+  },
+  {
+   "name": "USD/INR",
+   "close": "92.85",
+   "change_pct": "n/a",
+   "as_of": "23 Dec close, approximate; sixth straight fall for the rupee",
+   "source_url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
+  },
+  {
+   "name": "EUR/USD",
+   "close": "1.0678",
+   "change_pct": "-0.11%",
+   "as_of": "23 Dec ECB fixing",
+   "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-23"
+  },
+  {
+   "name": "Brent",
+   "close": "$90.65",
+   "change_pct": "n/a",
+   "as_of": "23 Dec last price on Investrade; AP quoted $88.45, probably a later contract",
+   "source_url": "https://investrade.com/market-review-december-23-2026/"
+  },
+  {
+   "name": "Gold",
+   "close": "$3,618.60",
+   "change_pct": "n/a",
+   "as_of": "23 Dec settlement (Feb futures)",
+   "source_url": "https://investrade.com/market-review-december-23-2026/"
+  },
+  {
+   "name": "US 10Y",
+   "close": "5.02%",
+   "change_pct": "n/a",
+   "as_of": "23 Dec close",
+   "source_url": "https://investrade.com/market-review-december-23-2026/"
+  },
+  {
+   "name": "India 10Y",
+   "close": "n/a",
+   "change_pct": "n/a",
+   "as_of": "23 Dec (no close on a fetched page)",
+   "source_url": ""
+  },
+  {
+   "name": "Bitcoin",
+   "close": "$47,153.00",
+   "change_pct": "+0.54% (24h)",
+   "as_of": "23 Dec, 21:00 UTC (not a close)",
+   "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-23"
+  }
+ ],
+ "sections": [
+  {
+   "id": "front",
+   "title": "Front Page",
+   "stories": [
+    {
+     "id": "us-china-truce-rare-earths",
+     "headline": "US and China extend their trade truce to 10 July as Beijing is reported to weigh a rare-earth export ban",
+     "summary": "Washington announced on Wednesday that the US–China trade truce, due to expire on 10 January, will now run to 10 July. The same day Reuters, as cited by CNBC, reported that Beijing was weighing broader rare-earth export curbs, including a possible outright ban, in response to the chip export-control bill now on Donald Trump’s desk. Trump has not committed to signing it and told the Wall Street Journal it could “likely cause a large-scale trade war”. China has not formally imposed any new curb.",
+     "why_it_matters": "The truce buys time on tariffs, but the chip bill could still break it. Trump’s decision is the next trigger.",
+     "founder_angle": "Anything you build with rare-earth magnets (motors, actuators, seekers, drones) carries this risk. Map which parts trace back to Chinese material, and price a second source or a buffer stock before Trump decides.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The truce was extended from 10 January to 10 July.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "the agreement, which was set to expire Jan. 10, would be extended through July 10.",
+         "source_headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls-3/",
+         "outlet": "AP (via BNN Bloomberg)",
+         "tier": 2,
+         "quote": "the United States and China agreed to a six-month extension of their trade truce until July 10.",
+         "source_headline": "U.S. stocks rise in their last full day of trading for the week",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Reuters reported that Beijing was weighing broader rare-earth curbs, including a ban.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "Reuters reported Wednesday that Beijing was weighing broader restrictions on rare-earth exports, including a possible outright ban.",
+         "source_headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Trump has not committed to signing the export-control bill.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "Trump on Tuesday declined to commit to signing the export control legislation, which sailed through both chambers of Congress in the past week.",
+         "source_headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Trump warned of a large-scale trade war.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "which he warned in a text message to The Wall Street Journal early Wednesday, could \"likely cause a large-scale trade war.\"",
+         "source_headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+       "outlet": "CNBC",
+       "tier": 2
+      },
+      {
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls-3/",
+       "outlet": "AP (via BNN Bloomberg)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "ap (via bnn bloomberg)",
+       "cnbc"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "spacex-starlink-ukraine-limits",
+     "headline": "SpaceX says it capped Starlink in Ukraine at 80 mph after links were used for drone warfare",
+     "summary": "SpaceX acknowledged on Wednesday that it limited Starlink across Ukraine to terminals moving no faster than 80 mph. It said connections bought under a US Air Force contract were being used on drones, which it says the contract excludes. The company says it later lifted the cap on contracted links in Ukrainian-held territory but kept it in Russian-controlled areas. Ukrainian officials have said the restrictions disrupted military operations.",
+     "why_it_matters": "A private supplier changed a wartime network’s behaviour across a whole country, citing contract terms. Any military that depends on a commercial constellation has the same exposure.",
+     "founder_angle": "This is a strong argument for sovereign or multi-provider links. If your drone or command system assumes one satcom vendor, design in a fallback bearer, and read the airborne-use clause in your terminal contract.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "SpaceX set a default 80 mph limit across Ukraine.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph (128 kilometers per hour), Ukraine’s highest road speed limit",
+         "source_headline": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "SpaceX says the contracted service excludes aircraft.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said.",
+         "source_headline": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The cap was lifted on contracted links in Ukrainian-held territory but remains in Russian-controlled areas.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it said.",
+         "source_headline": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Ukrainian officials say the restrictions disrupted operations.",
+       "evidence": [
+        {
+         "url": "https://www.koreatimes.co.kr/world/20261224/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+         "outlet": "Reuters (via The Korea Times)",
+         "tier": 2,
+         "quote": "Ukrainian officials have said the restrictions disrupted military operations against Russia.",
+         "source_headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+       "outlet": "Defense News",
+       "tier": 2
+      },
+      {
+       "url": "https://www.koreatimes.co.kr/world/20261224/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+       "outlet": "Reuters (via The Korea Times)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news",
+       "reuters (via the korea times)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "ukraine-strikes-before-truce",
+     "headline": "Russian barrage kills at least 17 in Ukraine hours before a 48-hour Christmas truce begins",
+     "summary": "Russia hit Kyiv, Zaporizhzhia and other cities on Wednesday, hours before a Christmas ceasefire. AP counted 17 dead and Al Jazeera at least 20, and the tolls were still moving. President Zelenskyy said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 drones. The 48-hour truce began at 21:00 GMT, and the Kremlin said the agreement still stands. We found no independent report yet on whether it is holding.",
+     "why_it_matters": "The truce is the first of three planned holiday pauses. How it holds will shape expectations for the next two.",
+     "founder_angle": "A single raid mixing ballistic missiles, cruise missiles and more than 240 drones shows why air defence buyers want cheap interceptors alongside expensive ones.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "AP reported 17 killed.",
+       "evidence": [
+        {
+         "url": "https://www.wcax.com/2026/12/23/an-hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-ukraine/",
+         "outlet": "AP (via WCAX)",
+         "tier": 2,
+         "quote": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+         "source_headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Al Jazeera reported at least 20 killed.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+         "source_headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Zelenskyy gave the scale of the attack.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Zelenskyy said Russia had fired 36 ballistic missiles at Ukraine, as well as 40 cruise and air-launched missiles.",
+         "source_headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The truce began at 21:00 GMT and the Kremlin said it stands.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "48-hour truce began at 21:00 GMT.",
+         "source_headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.wcax.com/2026/12/23/an-hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-ukraine/",
+         "outlet": "AP (via WCAX)",
+         "tier": 2,
+         "quote": "Kremlin spokesman Dmitry Peskov said Wednesday that the truce agreement still stands.",
+         "source_headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.wcax.com/2026/12/23/an-hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-ukraine/",
+       "outlet": "AP (via WCAX)",
+       "tier": 2
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "ap (via wcax)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "basra-tankers-iraq-exports",
+     "headline": "Drones hit three tankers near Basra and Iraq stops oil exports for the day, a security official says",
+     "summary": "Three oil tankers were attacked by drones near Basra on Wednesday, an Iraqi security official told Al Jazeera, and a security source said Iraq was unable to export oil that day. An Iraqi committee found the attacks did not originate inside Iraq, according to the Basra Provincial Council. The attacks follow Monday’s killing in Iraq of members of Iran’s Revolutionary Guards, which Tehran blames on the US. No one had been publicly identified as responsible in the report we read.",
+     "why_it_matters": "Attacks on ships near Basra threaten a major supply route even on a day when crude prices fell.",
+     "founder_angle": "Expect freight, insurance and fuel costs to stay volatile. Hardware companies importing through the Gulf should check war-risk clauses, and maritime surveillance or counter-drone firms have a visible need to point to.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Three tankers were attacked by drones near Basra.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Three oil tankers have been attacked by drones near the Basra port in southern Iraq, an Iraqi security official told Al Jazeera.",
+         "source_headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Iraq was unable to export oil on Wednesday.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The security source said Iraq was unable to export oil on Wednesday due to the escalating attacks on oil tankers.",
+         "source_headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The investigation found the attacks did not come from inside Iraq.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "confirmed the attacks did not originate from within Iraqi territory.",
+         "source_headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The attacks followed the killing of Revolutionary Guards members.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Monday’s killing in Iraq of members of Iran’s Islamic Revolutionary Guard Corps.",
+         "source_headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "pakistan-strikes-afghanistan",
+     "headline": "Pakistani air strikes hit Afghanistan; the UN counts at least 8 civilians dead and India condemns ‘aggression’",
+     "summary": "Pakistan struck targets in Afghanistan early on Wednesday. The UN mission in Afghanistan said at least 8 civilians were killed and 19 wounded, including children, while Afghan authorities put the dead at 12. Pakistan said it had killed 19 fighters, including commanders. India condemned the strikes as a violation of international law.",
+     "why_it_matters": "The accounts of who was killed conflict, and the UN figure is the only one not from a party to the fighting. India’s wording sides it openly with Kabul on sovereignty.",
+     "founder_angle": "Tension on Pakistan’s western border keeps India’s own border surveillance and air defence needs in view. Treat it as context, not as a signal of any specific tender.",
+     "developing_from": null,
+     "disputed": true,
+     "claims": [
+      {
+       "text": "The UN mission reported at least 8 civilians killed and 19 wounded.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The UN mission in Afghanistan said the strikes killed at least 8 civilians and wounded 19 others, including children.",
+         "source_headline": "Pakistan launches deadly air raids on Afghanistan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Afghan authorities reported 12 killed.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Pakistani air strikes have killed at least 12 people in Afghanistan and injured 20 others",
+         "source_headline": "Pakistan launches deadly air raids on Afghanistan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Pakistan said it killed 19 fighters.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "killing 19 fighters, including wanted commanders",
+         "source_headline": "Pakistan launches deadly air raids on Afghanistan",
+         "check": {
+          "status": "matched",
+          "score": 0.8
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "India condemned the strikes.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/india-condemns-pakistans-airstrikes-on-afghanistan/3134837/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "This is yet another attack in the persistent series of heinous acts of aggression by Pakistan.",
+         "source_headline": "India condemns Pakistan's airstrikes on Afghanistan",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://theprint.in/india/india-condemns-pakistans-airstrikes-on-afghanistan/3134837/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "It constitutes a violation of international law and is a threat to the region’s peace and security.",
+         "source_headline": "India condemns Pakistan's airstrikes on Afghanistan",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://theprint.in/india/india-condemns-pakistans-airstrikes-on-afghanistan/3134837/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "theprint (pti)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "chinakuri-36-bodies",
+     "headline": "Chinakuri mine: 36 bodies recovered and 28 identified as shifting gas levels slow the search",
+     "summary": "Coal Minister G Kishan Reddy told Parliament that 36 bodies have been recovered from the Chinakuri mine and 28 identified by DNA profiling. The 13 December blast trapped 58 of the 61 workers underground. He said poisonous gas levels are changing hourly. PTI separately reported 42 dead, with 20 miners still feared trapped; those figures do not add up to 58, so the count remains unsettled.",
+     "why_it_matters": "The toll is still unsettled ten days on. Eight people linked to the private operator have been arrested.",
+     "founder_angle": "Gas sensing, robots that can enter unventilated tunnels, and through-earth communications are the gaps this rescue has exposed. Coal India subsidiaries and the mine-safety directorate are the buyers to talk to.",
+     "developing_from": "2026-12-20",
+     "disputed": true,
+     "claims": [
+      {
+       "text": "36 bodies have been recovered and 28 identified.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/bengal-mine-blast-28-of-36-bodies-identified-hazardous-conditions-hampering-rescue-says-reddy/3134467/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "28 of the 36 bodies recovered from the blast-hit Chinakuri coal mine",
+         "source_headline": "Bengal mine blast: 28 of 36 bodies identified, hazardous conditions hampering rescue, says Reddy",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The blast trapped 58 of 61 workers.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/bengal-mine-blast-28-of-36-bodies-identified-hazardous-conditions-hampering-rescue-says-reddy/3134467/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "trapped 58 of the 61 workers present inside the mine",
+         "source_headline": "Bengal mine blast: 28 of 36 bodies identified, hazardous conditions hampering rescue, says Reddy",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Gas levels fluctuate hourly.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/bengal-mine-blast-28-of-36-bodies-identified-hazardous-conditions-hampering-rescue-says-reddy/3134467/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "The levels of poisonous gases such as carbon monoxide and methane inside the underground mine are fluctuating every hour",
+         "source_headline": "Bengal mine blast: 28 of 36 bodies identified, hazardous conditions hampering rescue, says Reddy",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "PTI reported 42 dead and 20 still feared trapped.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/families-claim-chinakuri-mine-blast-result-of-neglect-deaths-akin-to-murder-rahul/3134606/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "20 miners are still feared trapped underground.",
+         "source_headline": "Families claim Chinakuri mine blast result of neglect, deaths akin to murder: Rahul",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://theprint.in/india/bengal-mine-blast-28-of-36-bodies-identified-hazardous-conditions-hampering-rescue-says-reddy/3134467/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      },
+      {
+       "url": "https://theprint.in/india/families-claim-chinakuri-mine-blast-result-of-neglect-deaths-akin-to-murder-rahul/3134606/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "theprint (pti)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "cci-muse-whatsapp",
+     "headline": "Nonprofit asks India’s competition regulator to block Meta’s Muse on WhatsApp unless rivals are let back in",
+     "summary": "Together We Fight Society has asked the Competition Commission of India to restrain Meta from offering its Muse assistant inside WhatsApp in India while third-party AI assistants are excluded, TechCrunch reported on Tuesday. Meta launched Muse in India last week, two days after cutting off third-party AI agents from the WhatsApp Business API. The regulator has acknowledged the complaint, according to a person familiar with the matter. Meta did not respond to requests for comment.",
+     "why_it_matters": "WhatsApp has more than 500 million users in India, so access rules there decide who can distribute an AI agent at scale.",
+     "founder_angle": "If your product reaches customers through the WhatsApp Business API, treat that channel as revocable and build a second one now. A regulator’s order, if one comes, will take time.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The complaint seeks to restrain Muse while rivals are excluded.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "for so long as third-party AI assistants and agents are excluded from it.",
+         "source_headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Meta launched Muse two days after cutting off third-party agents.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "just two days after it cut off third-party AI agents from using WhatsApp’s Business API to serve customers.",
+         "source_headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The regulator acknowledged the complaint.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "The CCI has acknowledged receipt of the complaint but has yet to seek further information from the nonprofit",
+         "source_headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Geopolitics & World",
+   "stories": [
+    {
+     "id": "serbia-soskic-designate",
+     "headline": "Serbia’s student movement gets its prime minister-designate: former central banker Dejan Šoškić",
+     "summary": "Dejan Šoškić, who ran Serbia’s central bank from 2010 to 2012, was named prime minister-designate on Wednesday after the student movement’s election win. The movement holds 140 of the 250 seats in parliament. He has not yet presented a government programme. Officials have not ruled out sabotage in the explosives-factory disaster his government will inherit.",
+     "why_it_matters": "It ends weeks of political vacuum, days after a former prime minister was arrested.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Šoškić was named prime minister-designate.",
+       "evidence": [
+        {
+         "url": "https://www.ksat.com/business/2026/12/23/serbian-central-bank-ex-governor-soskic-named-prime-minister-designate-after-student-election-win/",
+         "outlet": "AP (via KSAT)",
+         "tier": 2,
+         "quote": "Serbian central bank ex-governor Soskic named prime minister-designate after student election win",
+         "source_headline": "Serbian central bank ex-governor Soskic named prime minister-designate after student election win",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "He headed the central bank from 2010 to 2012.",
+       "evidence": [
+        {
+         "url": "https://www.ksat.com/business/2026/12/23/serbian-central-bank-ex-governor-soskic-named-prime-minister-designate-after-student-election-win/",
+         "outlet": "AP (via KSAT)",
+         "tier": 2,
+         "quote": "Soskic headed the National Bank of Serbia from 2010 to 2012.",
+         "source_headline": "Serbian central bank ex-governor Soskic named prime minister-designate after student election win",
+         "check": {
+          "status": "matched",
+          "score": 0.88
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The movement holds 140 of 250 seats.",
+       "evidence": [
+        {
+         "url": "https://www.ksat.com/business/2026/12/23/serbian-central-bank-ex-governor-soskic-named-prime-minister-designate-after-student-election-win/",
+         "outlet": "AP (via KSAT)",
+         "tier": 2,
+         "quote": "The student-backed group has a comfortable majority of 140 seats in the 250-member legislature.",
+         "source_headline": "Serbian central bank ex-governor Soskic named prime minister-designate after student election win",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "He has yet to present a programme.",
+       "evidence": [
+        {
+         "url": "https://www.ksat.com/business/2026/12/23/serbian-central-bank-ex-governor-soskic-named-prime-minister-designate-after-student-election-win/",
+         "outlet": "AP (via KSAT)",
+         "tier": 2,
+         "quote": "Soskic has yet to present his government's program.",
+         "source_headline": "Serbian central bank ex-governor Soskic named prime minister-designate after student election win",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.ksat.com/business/2026/12/23/serbian-central-bank-ex-governor-soskic-named-prime-minister-designate-after-student-election-win/",
+       "outlet": "AP (via KSAT)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "ap (via ksat)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "pollard-sworn-in",
+     "headline": "Catherine Pollard is sworn in as interim UN secretary-general",
+     "summary": "Catherine Pollard was sworn in on Wednesday as interim UN secretary-general while the Security Council remains deadlocked over a permanent choice. The General Assembly approved her by acclamation, without a vote. She pledged “consistency, stability and service”.",
+     "why_it_matters": "The UN avoids a gap at the top when António Guterres leaves, but the contest for a permanent chief is unresolved.",
+     "developing_from": "2026-12-21",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Pollard was sworn in as interim chief.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+         "source_headline": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "She was approved by acclamation.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Pollard was approved by \"acclamation\", meaning unanimously without a vote.",
+         "source_headline": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "south-america-el-nino",
+     "headline": "Deadly floods spread across South America as a record El Niño takes hold",
+     "summary": "Torrential rain has set off deadly floods and mudslides across South America this week, Al Jazeera reports. In Paraguay more than 200,000 people have been forced from their homes or face evacuation. The report estimates at least 25 deaths. In western Bolivia, a flash flood trapped 34 gold miners.",
+     "why_it_matters": "The same El Niño affects India’s farm output, reservoirs and power demand next year.",
+     "founder_angle": "Flood mapping, rapid satellite imagery and drone logistics are the services agencies buy after events like this. A strong El Niño makes Indian state disaster authorities a realistic customer for 2027.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Floods and mudslides hit South America this week.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Torrential rains have unleashed a wave of deadly floods and mudslides across South America this week.",
+         "source_headline": "Record El Nino unleashes deadly South American floods ahead of holidays",
+         "check": {
+          "status": "matched",
+          "score": 0.92
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "More than 200,000 people in Paraguay are displaced or face evacuation.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "more than 200,000 people have been forced from their homes or face evacuation as of Wednesday.",
+         "source_headline": "Record El Nino unleashes deadly South American floods ahead of holidays",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "At least 25 people are estimated to have been killed.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "At least 25 people are estimated to have been killed as of Wednesday.",
+         "source_headline": "Record El Nino unleashes deadly South American floods ahead of holidays",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "chile-anglo-mine-shut",
+     "headline": "Chile shuts a major Anglo American copper mine over a toxic spill",
+     "summary": "Chile has closed a major Anglo American copper mine after spills that began on 25 November, when an electrical failure stopped refining pumps and solution overflowed. Authorities say the company did not disclose the problem for four days. Chief executive Duncan Wanblad appeared before prosecutors. The full extent of the damage is still unclear.",
+     "why_it_matters": "A shutdown at a large mine tightens copper supply, and the four-day delay in disclosure is now part of the legal case.",
+     "founder_angle": "Copper goes into motors, power electronics and cabling. If you quote fixed prices on long hardware contracts, add a commodity clause.",
+     "developing_from": "2026-12-21",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Chile shut the mine.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Chile shuts down major copper mine amid environmental contamination crisis",
+         "source_headline": "Chile shuts down major copper mine amid environmental contamination crisis",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The spills began on 25 November after an electrical failure.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The spills began on November 25 after an electrical failure shut down refining pumps, causing the solution to overflow.",
+         "source_headline": "Chile shuts down major copper mine amid environmental contamination crisis",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The company did not disclose the issue for four days, authorities say.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The company did not disclose the issue for four days, according to authorities.",
+         "source_headline": "Chile shuts down major copper mine amid environmental contamination crisis",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy & Markets",
+   "stories": [
+    {
+     "id": "us-core-pce-three-year-high",
+     "headline": "US core inflation hits a three-year high of 3.4% while third-quarter growth is confirmed at 4.3%",
+     "summary": "Annual core inflation on the Federal Reserve’s preferred measure rose to 3.4% in November, a three-year high. The Bureau of Economic Analysis confirmed that the US economy grew at an annual rate of 4.3% in the third quarter, up from 2.2% in the second. Consumer spending rose 0.4% in November. The S&P 500 still closed up 0.82%.",
+     "why_it_matters": "Strong growth with rising core inflation gives the Fed little reason to ease, which keeps global borrowing costs high.",
+     "founder_angle": "Dollar funding will stay expensive and US investors selective. If you plan a 2027 round with foreign investors, budget for a longer process.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "US GDP grew at 4.3% in the third quarter.",
+       "evidence": [
+        {
+         "url": "https://www.bea.gov/",
+         "outlet": "US Bureau of Economic Analysis",
+         "tier": 1,
+         "quote": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026",
+         "source_headline": "Bureau of Economic Analysis",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Core inflation reached 3.4%, a three-year high.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "annual core inflation accelerated to a three-year high of 3.4%",
+         "source_headline": "Daily Stock Market Live",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Consumer spending rose 0.4% in November.",
+       "evidence": [
+        {
+         "url": "https://www.bea.gov/",
+         "outlet": "US Bureau of Economic Analysis",
+         "tier": 1,
+         "quote": "personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent).",
+         "source_headline": "Bureau of Economic Analysis",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The S&P 500 closed up 0.82%.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "The S&P 500 closed up 0.82% at 7,378.44",
+         "source_headline": "Daily Stock Market Live",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.bea.gov/",
+       "outlet": "US Bureau of Economic Analysis",
+       "tier": 1
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+       "outlet": "CNBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "cnbc",
+       "us bureau of economic analysis"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "rbi-liquidity-352",
+     "headline": "Indian banks still lean on the RBI: net cash injection stood at ₹3.52 lakh crore on 22 December",
+     "summary": "RBI data published on Wednesday show net liquidity injected into the banking system at ₹3,52,410 crore as of 22 December, counting that day’s operations. Most of the support is in 14- and 28-day repos, at 6.01%. One 14-day operation of ₹1,83,708 crore falls due on 30 December and another of ₹75,004 crore on 31 December.",
+     "why_it_matters": "Large repayments fall at year-end, when cash is usually tight. How the RBI rolls them over will set short-term rates.",
+     "founder_angle": "Working-capital lines may be slower and dearer into January. Draw or renew limits early if you have a delivery milestone or payroll that depends on them.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Net liquidity injected stood at ₹3,52,409.71 crore.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/Scripts/BS_ViewMMO.aspx",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "Net liquidity injected (outstanding including today's operations)",
+         "source_headline": "Money Market Operation",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "₹1,83,708 crore of 14-day repo at 6.01% matures on 30 December.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/Scripts/BS_ViewMMO.aspx",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "Wed, 16/12/2026 14 Wed, 30/12/2026 1,83,708.00 6.01",
+         "source_headline": "Money Market Operation",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "₹75,004 crore matures on 31 December.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/Scripts/BS_ViewMMO.aspx",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "Thu, 17/12/2026 14 Thu, 31/12/2026 75,004.00 6.01",
+         "source_headline": "Money Market Operation",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.rbi.org.in/Scripts/BS_ViewMMO.aspx",
+       "outlet": "Reserve Bank of India",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "reserve bank of india"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business & Finance",
+   "stories": [
+    {
+     "id": "palo-alto-terra",
+     "headline": "Palo Alto Networks to buy Israeli security-testing startup Terra Security",
+     "summary": "Palo Alto Networks said on Wednesday it will buy Terra Security, whose tools use AI agents and people to simulate attacks on a customer’s own systems. The company did not disclose the price; TechCrunch cites Calcalist as reporting $550 million.",
+     "why_it_matters": "Large security vendors are buying AI-driven offensive testing rather than building it.",
+     "founder_angle": "Automated attack simulation now has a strategic buyer at a reported nine-figure price. Indian security startups with a similar product have a comparable to cite, with the caveat that the price is unconfirmed.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Palo Alto will buy Terra for an undisclosed sum.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum.",
+         "source_headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Calcalist reported a price of $550 million.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Tech outlet Calcalist reported that the price was $550 million.",
+         "source_headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Terra uses AI agents and humans to simulate attacks.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses.",
+         "source_headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "stories": [
+    {
+     "id": "altman-federal-agency",
+     "headline": "Sam Altman calls for a US agency that could cap how smart AI systems get",
+     "summary": "OpenAI chief executive Sam Altman proposed a new US federal agency on Wednesday to oversee the most capable AI labs. He said it should cover only systems reasonably capable of catastrophic harm, with common capability limits and safety cases needed to go beyond them. Eventually, he wrote, it would have to limit how smart AI can be relative to people. No such agency exists, and other AI leaders had not responded, TechCrunch reported.",
+     "why_it_matters": "The head of a leading lab is asking for limits that would also bind his rivals. Critics will ask who sets the threshold and who benefits from it.",
+     "founder_angle": "The proposal targets frontier labs, not application builders. If capability limits do arrive, access to top US models could tighten, so keep an open-weight option tested for critical products.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Altman is calling for a new federal agency.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms",
+         "source_headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The agency would cover only systems capable of catastrophic harm.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "“only on systems reasonably capable of causing catastrophic harm.”",
+         "source_headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "He says it will eventually need to limit how smart AI can be.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Eventually, we believe this agency will have to place limits on how smart AI can be relative to people",
+         "source_headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Technology",
+   "stories": [
+    {
+     "id": "asml-lobby-chip-bill",
+     "headline": "ASML will lobby to keep servicing its machines in China under the US chip bill",
+     "summary": "ASML plans to lobby US lawmakers over how the chip export bill is implemented, so that it can keep servicing machines already in China, a person with knowledge of the matter told CNBC. It also wants case-by-case licences rather than a blanket sales ban. The bill allows 150 days of negotiations between the US, the Netherlands and Japan over enforcement.",
+     "why_it_matters": "Service bans matter as much as sales bans, because chip tools stop performing without maintenance.",
+     "founder_angle": "Rules on servicing could reach any fab using this equipment, including suppliers to India’s plants. Chip startups should ask foundry partners how they would handle a change in tool support.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "ASML wants to protect its ability to service machines in China.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "The specific change ASML is seeking has to do with the company's ability to service its $100 million machines",
+         "source_headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It wants case-by-case licences.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "The company will also push for the ability to seek licenses on a case-by-case basis, rather than a blanket ban on sales.",
+         "source_headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The bill calls for 150 days of negotiations.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "The bill calls for 150 days of negotiations between the U.S., the Netherlands and Japan",
+         "source_headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+       "outlet": "CNBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "cnbc"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "cloudflare-ir-calls",
+     "headline": "Cloudflare says calls to its incident-response team are up 3,000% this month as attackers use AI agents",
+     "summary": "Cloudflare says calls to its cyberattack response team have risen 3,000% since 1 December as attackers use autonomous AI tools. The figure is the company’s own and it did not give the underlying numbers in the report we read. It says attackers are going first for staging, development, test and quality-assurance sites, which often have weaker controls.",
+     "why_it_matters": "The attack surface is shifting to the systems companies guard least. A vendor that sells response services has an interest in the headline number.",
+     "founder_angle": "Take stock of your staging and test environments this week, put them behind login, and remove real data. Defence customers will ask about this in vendor audits.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Calls are up 3,000% since 1 December.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools",
+         "source_headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Non-production sites are increasingly targeted.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "That means staging, development, test, and quality assurance sites are increasingly being targeted.",
+         "source_headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "tata-cyber-platform",
+     "headline": "Tata Group is building its own cyber platform for the ‘agentic AI era’, chairman tells staff",
+     "summary": "Tata Sons chairman N Chandrasekaran told employees in his New Year letter that the group is building a cyber assurance platform for the agentic AI era. He warned that a single vulnerability can have consequences far beyond the point of failure. He also said the group’s resilience will depend on its own capabilities in research, advanced communications and specialised chips.",
+     "why_it_matters": "India’s largest conglomerate is treating cyber defence and chips as in-house capabilities, after the cyberattack on its Jaguar Land Rover unit.",
+     "founder_angle": "Tata companies are both a potential customer and a potential competitor here. Pitch narrow components (detection for industrial systems, agent monitoring, secure hardware) that a group platform would rather buy than build.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Tata is building a group cyber assurance platform.",
+       "evidence": [
+        {
+         "url": "https://www.tata.com/newsroom/business/chairman-chandrasekaran-new-year-2027",
+         "outlet": "Tata Group",
+         "tier": 1,
+         "quote": "We are building a Group cyber assurance platform for the Agentic AI era.",
+         "source_headline": "Chairman N Chandrasekaran: Happy New Year 2027",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A single vulnerability can have far-reaching consequences.",
+       "evidence": [
+        {
+         "url": "https://www.tata.com/newsroom/business/chairman-chandrasekaran-new-year-2027",
+         "outlet": "Tata Group",
+         "tier": 1,
+         "quote": "a single vulnerability can have consequences far beyond the point of failure.",
+         "source_headline": "Chairman N Chandrasekaran: Happy New Year 2027",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Resilience depends on in-house research, communications and chips.",
+       "evidence": [
+        {
+         "url": "https://www.tata.com/newsroom/business/chairman-chandrasekaran-new-year-2027",
+         "outlet": "Tata Group",
+         "tier": 1,
+         "quote": "our resilience will also depend on building our own capabilities in research, advanced communications and specialised chips.",
+         "source_headline": "Chairman N Chandrasekaran: Happy New Year 2027",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.tata.com/newsroom/business/chairman-chandrasekaran-new-year-2027",
+       "outlet": "Tata Group",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "tata group"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum",
+   "stories": [
+    {
+     "id": "house-pqc-letter",
+     "headline": "US House leaders tell banks to move to post-quantum cryptography now, calling it a ‘no-fail mission’",
+     "summary": "The chairs and ranking members of the US House Financial Services and Intelligence committees wrote to financial-sector leaders on 22 December urging an immediate move to post-quantum cryptography. They cited the speed of AI progress in cybersecurity and mathematics. The letter calls the shift a “no-fail mission” for the economy and national security. It sets no deadline and is not binding.",
+     "why_it_matters": "Bipartisan pressure on banks usually flows down to their vendors, wherever they are based.",
+     "founder_angle": "Indian fintech and security vendors selling to US institutions should have a list of where they use vulnerable cryptography ready to share. Migration tooling is a nearer-term market than quantum hardware.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The lawmakers urged an immediate transition.",
+       "evidence": [
+        {
+         "url": "https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf",
+         "outlet": "US House Financial Services Committee",
+         "tier": 1,
+         "quote": "the efforts that your institutions should be undertaking to immediately transition to post-quantum cryptography.",
+         "source_headline": "Dear Financial Services Leaders",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "They called it a no-fail mission.",
+       "evidence": [
+        {
+         "url": "https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf",
+         "outlet": "US House Financial Services Committee",
+         "tier": 1,
+         "quote": "This is a no-fail mission for both our economy and national security",
+         "source_headline": "Dear Financial Services Leaders",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "They cited the pace of AI in cybersecurity and mathematics.",
+       "evidence": [
+        {
+         "url": "https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf",
+         "outlet": "US House Financial Services Committee",
+         "tier": 1,
+         "quote": "the pace of frontier Artificial Intelligence capability in the spheres of cybersecurity and mathematics has accelerated in ways that were unthinkable just last year.",
+         "source_headline": "Dear Financial Services Leaders",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The letter went to 48 trade associations.",
+       "evidence": [
+        {
+         "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+         "outlet": "CyberScoop",
+         "tier": 3,
+         "quote": "It was sent to 48 trade associations spanning banking, insurance, credit unions, payments and digital assets",
+         "source_headline": "House leaders press financial industry on quantum-era encryption",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf",
+       "outlet": "US House Financial Services Committee",
+       "tier": 1
+      },
+      {
+       "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+       "outlet": "CyberScoop",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "cyberscoop",
+       "us house financial services committee"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "waseda-100-atoms-fibre",
+     "headline": "Japanese team links more than 100 individually addressable atoms to one optical fibre",
+     "summary": "Researchers led by Takao Aoki of Waseda University and RIKEN have connected more than 100 individually addressable atoms to a single optical nanofibre 310 nanometres thick. The paper appeared in Science Advances on 16 December, and The Quantum Insider carried the university’s press release on Wednesday. The team projected 200 optical-tweezer traps along the fibre to hold caesium atoms.",
+     "why_it_matters": "Linking many controllable atoms to one light channel is a building block for connecting separate quantum computers. This is a laboratory interface, not a working network.",
+     "founder_angle": "Fibre interfaces, lasers, vacuum systems and control electronics are parts of this supply chain that Indian photonics startups could realistically enter, including through National Quantum Mission projects.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The interface links over 100 individually addressable atoms to one nanofibre.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "has developed a novel fiber-optic quantum interface linking over 100 individually addressable atoms to a single optical nanofiber.",
+         "source_headline": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The nanofibre was 310 nm thick.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "The researchers first installed an optical nanofiber that was only 310 nm thick inside an ultra-high-vacuum chamber.",
+         "source_headline": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The study appeared in Science Advances on 16 December.",
+       "evidence": [
+        {
+         "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+         "outlet": "The Quantum Insider",
+         "tier": 2,
+         "quote": "published in Volume 12, Issue 51 of Science Advances journal on December 16, 2026",
+         "source_headline": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+       "outlet": "The Quantum Insider",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the quantum insider"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Research",
+   "stories": [
+    {
+     "id": "gaia-giant-planets",
+     "headline": "Giant planets may help, not hinder, smaller neighbours, Gaia data suggest",
+     "summary": "Outer giant planets turn up more often around stars that also have small inner planets, according to a preprint using newly released data from Europe’s Gaia telescope. The team found outer giant candidates around 2.4% of stars with small planets, against 0.9% of comparison stars. The authors say this challenges models in which giants generally stop small inner planets from forming. The paper was posted earlier in December and has not necessarily been peer reviewed.",
+     "why_it_matters": "It bears on how common systems like ours are. The candidate counts are small, so the size of the effect may change.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Outer giant candidates were found around 2.4% of targets and 0.9% of controls.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.15481",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "We detected outer giant planet candidates around 2.4% of the TESS targets and 0.9% of the control stars.",
+         "source_headline": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
+         "check": {
+          "status": "weak",
+          "score": 0.4
+         }
+        },
+        {
+         "url": "https://arxiv.org/abs/2612.15481",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "The results imply an enhancement in the occurrence of outer giants around stars with small inner planets",
+         "source_headline": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The results challenge models in which giants inhibit small inner planets.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.15481",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "pose a challenge for models in which giant-planet formation generally inhibits the assembly of small inner planets.",
+         "source_headline": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2612.15481",
+       "outlet": "arXiv",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "arxiv"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics, Law & Society",
+   "stories": [
+    {
+     "id": "icc-sanctions-judgment",
+     "headline": "US judge permanently bars penalties for speech-based work with people sanctioned over the ICC",
+     "summary": "A federal judge in Manhattan entered a permanent injunction on 22 December stopping the US government from penalising speech-based services involving people sanctioned under Donald Trump’s order on the International Criminal Court. The judgment covers activities such as gathering evidence, giving legal advice, training and publishing. The sanctions themselves stay in place, as do limits on activity the First Amendment does not protect.",
+     "why_it_matters": "It separates sanctions on people from limits on speech about their work. The government can still appeal.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The services ban violates the First Amendment where it covers speech-based services.",
+       "evidence": [
+        {
+         "url": "https://dawnmena.org/wp-content/uploads/2026/12/final-judgment-DAWN-et-al.-v.-Trump-et-al.pdf",
+         "outlet": "US District Court, S.D.N.Y.",
+         "tier": 1,
+         "quote": "is facially violative of the First Amendment to the extent that the Services Prohibition covers speech-based services.",
+         "source_headline": "JUDGMENT AND PERMANENT INJUNCTION",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Sanctions already imposed are unaffected.",
+       "evidence": [
+        {
+         "url": "https://aa.com.tr/en/americas/us-judge-rules-part-of-trumps-icc-sanctions-violates-first-amendment/4169257",
+         "outlet": "Anadolu Agency",
+         "tier": 3,
+         "quote": "Sanctions already imposed are unaffected, as are bans on funds, goods and services without First Amendment protection.",
+         "source_headline": "US judge rules part of Trump's ICC sanctions violates First Amendment",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The order does not restrict the power to designate people.",
+       "evidence": [
+        {
+         "url": "https://dawnmena.org/wp-content/uploads/2026/12/final-judgment-DAWN-et-al.-v.-Trump-et-al.pdf",
+         "outlet": "US District Court, S.D.N.Y.",
+         "tier": 1,
+         "quote": "This Order does not restrict the Government’s authority to designate, or otherwise identify as blocked, persons under Section 1 of the 2025 Executive Order",
+         "source_headline": "JUDGMENT AND PERMANENT INJUNCTION",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://dawnmena.org/wp-content/uploads/2026/12/final-judgment-DAWN-et-al.-v.-Trump-et-al.pdf",
+       "outlet": "US District Court, S.D.N.Y.",
+       "tier": 1
+      },
+      {
+       "url": "https://aa.com.tr/en/americas/us-judge-rules-part-of-trumps-icc-sanctions-violates-first-amendment/4169257",
+       "outlet": "Anadolu Agency",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "anadolu agency",
+       "us district court, s.d.n.y."
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "Your Field: Deep-Tech, Defence & Startups",
+   "stories": [
+    {
+     "id": "turkey-saudi-joint-jets",
+     "headline": "Turkey and Saudi Arabia explore building fighter jets and drones together",
+     "summary": "Turkey and Saudi Arabia are exploring joint production of warplanes and other military equipment, AFP reported on Wednesday. Turkey’s defence industry agency spoke of collaboration that would strengthen both countries’ industrial and technological capabilities. The report notes that Turkey concluded a defence agreement with Pakistan and Saudi Arabia in August. No contract, aircraft numbers or timetable have been announced.",
+     "why_it_matters": "A Gulf buyer that wants local production, not just deliveries, is a partner every exporter is chasing.",
+     "founder_angle": "Saudi Arabia is asking for technology transfer and local manufacturing. Indian drone and munitions exporters should lead with a co-production offer, and note that Turkey already has a head start there.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The two countries are exploring joint production.",
+       "evidence": [
+        {
+         "url": "https://www.turkishminute.com/2026/12/23/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/",
+         "outlet": "AFP (via Turkish Minute)",
+         "tier": 2,
+         "quote": "Turkey and Saudi Arabia are exploring opportunities to jointly produce warplanes and other military equipment",
+         "source_headline": "Turkey, Saudi Arabia seek joint production of fighter jets and drones",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Turkey’s agency described collaborative areas.",
+       "evidence": [
+        {
+         "url": "https://www.turkishminute.com/2026/12/23/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/",
+         "outlet": "AFP (via Turkish Minute)",
+         "tier": 2,
+         "quote": "We are focusing on collaborative areas that will strengthen the industrial and technological capabilities",
+         "source_headline": "Turkey, Saudi Arabia seek joint production of fighter jets and drones",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Turkey signed a defence agreement with Pakistan and Saudi Arabia in August.",
+       "evidence": [
+        {
+         "url": "https://www.turkishminute.com/2026/12/23/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/",
+         "outlet": "AFP (via Turkish Minute)",
+         "tier": 2,
+         "quote": "In August, Turkey concluded a defense agreement with Pakistan and Saudi Arabia",
+         "source_headline": "Turkey, Saudi Arabia seek joint production of fighter jets and drones",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.turkishminute.com/2026/12/23/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/",
+       "outlet": "AFP (via Turkish Minute)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "afp (via turkish minute)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "pentagon-cuas-handbook",
+     "headline": "Pentagon publishes a counter-drone handbook: no single system solves the problem",
+     "summary": "The Pentagon this week published a handbook on the fundamentals of countering small drones, Defense News reports. It says no single system, technology or tactic solves the problem. Officials drew on current conflicts, including the Russia–Ukraine war, which they called a data-rich operational laboratory. The document is meant to complement existing joint doctrine.",
+     "why_it_matters": "Doctrine shapes requirements. A layered approach favours open interfaces over one-box products.",
+     "founder_angle": "Read it as an early view of what buyers will specify. Position your product as one layer (sensing, electronic warfare, interceptor or command software) with clean interfaces, rather than as a complete answer.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Pentagon published a handbook on counter-drone fundamentals this week.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "the Pentagon published a handbook on the fundamentals of counter-drone operations to give military leaders practical guidance",
+         "source_headline": "The US military just released a new counter-drone handbook. Here are the highlights.",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It says no single system solves the problem.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "there is no single system, technology, or tactic that solves the counter-UAS problem",
+         "source_headline": "The US military just released a new counter-drone handbook. Here are the highlights.",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Officials drew on the Russia–Ukraine war.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "a data-rich operational laboratory for sUAS employment and C-sUAS operations",
+         "source_headline": "The US military just released a new counter-drone handbook. Here are the highlights.",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "inc42-deeptech-revenue-2027",
+     "headline": "India’s deep-tech startups enter 2027 needing repeat orders, not more pilots, Inc42 finds",
+     "summary": "Inc42’s outlook for 2027 says the central question for Indian deep-tech is whether startups can move past prototypes and pilots to repeat domestic and government orders. It notes that the RDI fund allocated nearly ₹834 crore to spacetech startups and that IN-SPACe is deploying its ₹1,600 crore Antariksh Fund. Chip startups are moving towards tape-outs and trials, but meaningful revenue may still be years away.",
+     "why_it_matters": "Public money has arrived faster than public orders. The next test is procurement.",
+     "founder_angle": "Show investors one paying repeat customer before another demonstration. If you are in space, check eligibility for the Antariksh and RDI funds now, while allocations are being made.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The central question is moving beyond pilots to repeat orders.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The central question is whether startups can move beyond prototypes, demonstrations and pilot projects to secure repeat domestic and government orders",
+         "source_headline": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The RDI fund allocated nearly ₹834 crore to spacetech and IN-SPACe is deploying a ₹1,600 crore fund.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "IN-SPACe deploying its ₹1,600 Cr Antariksh Fund and the RDI fund allocating nearly ₹834 Cr to spacetech startups.",
+         "source_headline": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Chip startups’ meaningful revenue could be years away.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "meaningful revenue could still be several years away.",
+         "source_headline": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "japan-iwo-jima-base",
+     "headline": "Japan plans a base for fighters and MQ-9B drones on Iwo Jima",
+     "summary": "Japan is expected to build a base on Iwo Jima to house fighter jets and drones, Defense News reports, citing the Yomiuri Shimbun. The base would include hangars for MQ-9B SeaGuardian drones for long-range surveillance and ocean patrols. Japan also plans a radar network on its Ogasawara and Izu island chains.",
+     "why_it_matters": "Tokyo is extending surveillance into the Pacific to deter China, with drones doing much of the watching.",
+     "founder_angle": "India is also a buyer of the MQ-9B family. Shared platforms open a path for Indian firms in maintenance, sensors and maritime data software that works across both fleets.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Japan is expected to build a base for drones and fighters.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "Japan is expected to build a base to house unmanned aerial vehicles and fighter planes of its Air Self-Defense Force on the historic island",
+         "source_headline": "Japan to fortify Iwo Jima with new military base",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The base will have hangars for fighters and MQ-9B drones.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "The base will include hangars for fighter aircraft and MQ-9B SeaGuardian drones.",
+         "source_headline": "Japan to fortify Iwo Jima with new military base",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Japan also plans a radar network on two island chains.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "strengthen its Ogasawara and Izu island chains with a radar network",
+         "source_headline": "Japan to fortify Iwo Jima with new military base",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "army-chief-morocco",
+     "headline": "India’s Army chief is in Morocco to deepen defence ties",
+     "summary": "General Dhiraj Seth, Chief of the Army Staff, began an official visit to Morocco with a guard of honour, PTI reported on Wednesday. The Army said the talks reaffirmed a shared commitment to deeper bilateral military ties. No agreement or purchase was announced.",
+     "why_it_matters": "It is a relationship-building visit, with no agreement announced.",
+     "founder_angle": "Army-to-army visits often come before equipment demonstrations. If your product suits desert operations, ask the defence ministry’s export promotion cell about Morocco.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Army chief is on an official visit to Morocco.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/india-morocco-explore-avenues-to-enhance-military-defence-ties/3134613/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "was accorded a ceremonial guard of honour at the commencement of his official visit to Morocco.",
+         "source_headline": "India, Morocco explore avenues to enhance military, defence ties",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The engagement reaffirmed a commitment to deeper military ties.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/india-morocco-explore-avenues-to-enhance-military-defence-ties/3134613/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "The engagement reaffirmed their shared commitment to deepening bilateral military ties",
+         "source_headline": "India, Morocco explore avenues to enhance military, defence ties",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://theprint.in/india/india-morocco-explore-avenues-to-enhance-military-defence-ties/3134613/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "theprint (pti)"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "24 Dec",
+   "event": "Sagar Defence Engineering IPO closes",
+   "why": "After two days it was 0.27 times subscribed, with nothing from institutions outside the anchor book. Institutions often bid on the last day, so the final figure will show real demand for defence listings."
+  },
+  {
+   "date": "24 Dec",
+   "event": "US stock markets close early; closed 25 Dec",
+   "why": "Thin trading can exaggerate moves in oil, chips and currencies."
+  },
+  {
+   "date": "This week",
+   "event": "Final government nod for three more Scorpene submarines (about ₹33,000 crore), according to ThePrint on 21 December",
+   "why": "Approval would open a build with at least 60% Indian content, and supply work for Indian component makers. We found no confirmation yet."
+  },
+  {
+   "date": "25–27 Dec",
+   "event": "Sheikh Hasina’s stated window to return to Bangladesh",
+   "why": "Dhaka calls it a bluff. A return, or arrest, could strain India–Bangladesh ties and border trade."
+  },
+  {
+   "date": "26 Dec",
+   "event": "First Russia–Ukraine holiday truce ends",
+   "why": "Whether it held will shape the pauses planned for New Year and Orthodox Christmas."
+  },
+  {
+   "date": "27 Dec",
+   "event": "Serbian presidential election",
+   "why": "A second vote for the student movement’s new majority."
+  },
+  {
+   "date": "28 Dec",
+   "event": "Lok Sabha discussion on tribal issues",
+   "why": "Land and mining clearances may come up, which matter for critical-minerals projects."
+  },
+  {
+   "date": "30–31 Dec",
+   "event": "₹2.59 lakh crore of RBI repos mature",
+   "why": "How the RBI rolls these over will set short-term rates and the cost of working capital."
+  },
+  {
+   "date": "31 Dec",
+   "event": "iDEX Open Challenge applications close",
+   "why": "Startups and MSMEs can seek grants of up to ₹1.5 crore. Date carried from our last edition; confirm it on the official iDEX site."
+  },
+  {
+   "date": "By early Jan",
+   "event": "Trump’s decision on the chip export-control bill",
+   "why": "A signature could bring Chinese rare-earth retaliation; a veto could be overridden by Congress."
+  }
+ ],
+ "roundup": [
+  {
+   "text": "The first uncrewed Gaganyaan flight is now targeted for the first quarter of 2027 and the first crewed one for 2028, minister Jitendra Singh told the Lok Sabha.",
+   "url": "https://www.flightglobal.com/space/2026/12/india-plans-crewed-gaganyaan-mission-by-2028-minister-of-state/",
+   "outlet": "FlightGlobal"
+  },
+  {
+   "text": "Sagar Defence’s IPO was 0.27 times subscribed after two days: retail 1.01 times, institutions outside the anchor book zero.",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sagar-defence-engineering-ipo/3233/",
+   "outlet": "Chittorgarh"
+  },
+  {
+   "text": "Adani Defence has received DRDO licences to make the NASM-SR anti-ship missile, VSHORADS air-defence missile and GAURAV glide bomb, a defence site reports; we found no official release.",
+   "url": "https://idrw.org/adani-defence-drdo-technology-transfer-nasm-sr-vshorads-gaurav/",
+   "outlet": "idrw.org"
+  },
+  {
+   "text": "German drone maker Quantum Systems is valued at $11 billion after a first close on a Series D extension; it did not say how much it raised.",
+   "url": "https://www.silicon.co.uk/e-enterprise/start-up/quantum-drone-funding-632781",
+   "outlet": "Silicon UK"
+  },
+  {
+   "text": "Israel is putting about $75 million into a national quantum computing centre in Jerusalem, due for completion around the end of 2027.",
+   "url": "https://www.calcalistech.com/ctechnews/article/bjcufetwme",
+   "outlet": "Calcalist"
+  },
+  {
+   "text": "The government will send the banking reforms bill, which raises the foreign investment limit in public banks, to a standing committee.",
+   "url": "https://www.businessworld.in/article/banking-reforms-bill-heads-to-standing-committee-639627",
+   "outlet": "BW Businessworld"
+  },
+  {
+   "text": "Abu Dhabi’s IRH will invest $1.25 billion in Essar’s energy businesses and trade crude and fuel with them.",
+   "url": "https://www.businesstoday.in/latest/corporate/story/essar-group-irh-global-trading-ink-1-25-billion-energy-investment-partnership-575393-2026-12-23",
+   "outlet": "Business Today"
+  },
+  {
+   "text": "L&T will buy out its Mitsubishi partners in two power-equipment ventures for ₹661.5 crore, with completion expected by 31 March 2027.",
+   "url": "https://www.angelone.in/news/stocks/larsen-toubro-l-t-to-acquire-49-stake-in-2-mitsubishi-power-jvs-for-661-5-crore",
+   "outlet": "Angel One"
+  },
+  {
+   "text": "SpaceX plans to buy about $250 billion of Nvidia chips in 2027, the New York Times reported; neither company has announced such a deal.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacexs-reported-250-billion-nvidia-153632335.html",
+   "outlet": "Forbes (via Yahoo Finance)"
+  },
+  {
+   "text": "OpenAI faces at least $90 billion of prospective computing payments in 2027, The Information estimates.",
+   "url": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
+   "outlet": "investingLive"
+  },
+  {
+   "text": "Mathematicians say new safeguards in Anthropic’s Opus 5.6 and Sonnet 5.6 make the models useless for some research, The Verge reports.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "outlet": "The Verge"
+  },
+  {
+   "text": "Finnish F/A-18s shot down an unidentified object that had crossed the eastern border; its origin has not been confirmed.",
+   "url": "https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat/",
+   "outlet": "The Aviationist"
+  },
+  {
+   "text": "About 500 published papers contain ‘data’ matching the output of random-number generators, according to a scan by the startup Blacklight.",
+   "url": "https://blacklight.science/posts/papers-report-rng-data/",
+   "outlet": "Blacklight"
+  },
+  {
+   "text": "Tropical storm clouds are shifting from day to night, a change that adds to warming, a Nature Geoscience study finds.",
+   "url": "https://phys.org/news/2026-12-clouds-dark-day-tropical-shift.html",
+   "outlet": "Phys.org"
+  }
+ ],
+ "verification_summary": {
+  "stories": 27,
+  "VERIFIED": 9,
+  "SINGLE_SOURCE": 16,
+  "DISPUTED": 2,
+  "UNVERIFIED": 0,
+  "claims": 86,
+  "grounded": 86,
+  "evidence": 90,
+  "matched": 76,
+  "checked_at": "2026-12-24T06:28+05:30",
+  "grounding": 1.0
+ }
+}
