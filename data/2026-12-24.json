@@ -1,0 +1,3561 @@
+{
+ "day": "2026-12-24",
+ "published": "25 Dec 2026 (late edition; the 06:00 IST run started at 12:04)",
+ "editor_note": "Trump said he will sign the chip export bill, Bangladesh bought Chinese fighters, and the Centre put ₹1,214 crore into 23 deep-tech companies. Of 38 feeds, 36 worked (799 story clusters); the Federal Reserve and Nature feeds were down. The 32 stories cite 53 pages. This edition is late: the 06:00 run started at about 12:04 IST. India, economy and business are thin because several Indian newspapers block our reader, so some items appear only in the roundup.",
+ "markets": [
+  {
+   "name": "Sensex",
+   "close": "82,179.20",
+   "change_pct": "-0.95%",
+   "as_of": "24 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-falls-246-points-sensex-drops-786-points-as-it-fmcg-and-realty-stocks-drag-markets/"
+  },
+  {
+   "name": "Nifty 50",
+   "close": "25,280.40",
+   "change_pct": "-0.96%",
+   "as_of": "24 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-falls-246-points-sensex-drops-786-points-as-it-fmcg-and-realty-stocks-drag-markets/"
+  },
+  {
+   "name": "Bank Nifty",
+   "close": "62,977.10",
+   "change_pct": "-0.02%",
+   "as_of": "24 Dec close",
+   "source_url": "https://blog.liquide.life/share-market-today-nifty-falls-246-points-sensex-drops-786-points-as-it-fmcg-and-realty-stocks-drag-markets/"
+  },
+  {
+   "name": "S&P 500",
+   "close": "7,430.93",
+   "change_pct": "+0.71%",
+   "as_of": "24 Dec close (short session)",
+   "source_url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Nasdaq",
+   "close": "25,187.15",
+   "change_pct": "+0.63%",
+   "as_of": "24 Dec close (short session)",
+   "source_url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Dow",
+   "close": "50,539.15",
+   "change_pct": "+0.86%",
+   "as_of": "24 Dec close (short session)",
+   "source_url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "FTSE 100",
+   "close": "10,938.00",
+   "change_pct": "+0.28%",
+   "as_of": "24 Dec (short session)",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  },
+  {
+   "name": "Nikkei 225",
+   "close": "60,615.39",
+   "change_pct": "+0.70%",
+   "as_of": "24 Dec",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  },
+  {
+   "name": "Hang Seng",
+   "close": "22,697.41",
+   "change_pct": "+0.46%",
+   "as_of": "24 Dec (short session)",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  },
+  {
+   "name": "USD/INR",
+   "close": "92.93",
+   "change_pct": "n/a",
+   "as_of": "24 Dec close; rupee 8 paise weaker",
+   "source_url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+  },
+  {
+   "name": "EUR/USD",
+   "close": "1.0707",
+   "change_pct": "+0.31%",
+   "as_of": "24 Dec, about 1:40 pm New York",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  },
+  {
+   "name": "Brent",
+   "close": "$90.80",
+   "change_pct": "+0.17%",
+   "as_of": "24 Dec, Feb futures",
+   "source_url": "https://strategitz.substack.com/p/global-markets-close-122426-trade"
+  },
+  {
+   "name": "Gold",
+   "close": "$3,638.00",
+   "change_pct": "+0.36%",
+   "as_of": "24 Dec spot, about 1:40 pm New York",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  },
+  {
+   "name": "US 10Y",
+   "close": "5.03%",
+   "change_pct": "unchanged",
+   "as_of": "24 Dec, about 1:40 pm New York",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  },
+  {
+   "name": "India 10Y",
+   "close": "7.2706%",
+   "change_pct": "n/a",
+   "as_of": "24 Dec close; previous close 7.2417%",
+   "source_url": "https://squawknews.com/news/1154792-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2706-previous-close-7-2417"
+  },
+  {
+   "name": "Bitcoin",
+   "close": "about $48,604",
+   "change_pct": "+3.11%",
+   "as_of": "24 Dec, about 1:40 pm New York (not a close)",
+   "source_url": "https://closinglook.substack.com/p/all-11-sectors-green-on-christmas"
+  }
+ ],
+ "sections": [
+  {
+   "id": "front",
+   "title": "Front Page",
+   "stories": [
+    {
+     "id": "trump-will-sign-chip-bill",
+     "headline": "Trump says he will sign the chip export bill; Beijing promises ‘resolute countermeasures’",
+     "summary": "Donald Trump told NBC News on Thursday that he will not veto the Export Controls Modernization Act and will sign it soon after it reaches him. Earlier in the week he had declined to commit to signing. China warned of “resolute countermeasures”. The bill passed the Senate by unanimous consent and the House 331–0, and it requires safeguards to track where exported chips end up. We found no report that it had been signed.",
+     "why_it_matters": "The question is now how China answers. Semafor says the response could include wider rare-earth controls or an outright ban.",
+     "developing_from": "2026-12-23",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Trump said he will not veto the bill and will sign it soon after it reaches him.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "not going to do a veto",
+         "source_headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "I'm going to sign it",
+         "source_headline": "Stock market today: live updates",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
+         "outlet": "Semafor",
+         "tier": 3,
+         "quote": "I think it's a bill that can cause lots of problems, but I'm going to sign it.",
+         "source_headline": "Trump says he will sign bill curbing Chinese access to US chips",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "China warned of resolute countermeasures.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Otherwise, China will respond with resolute countermeasures",
+         "source_headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The House approved the bill 331–0 and it requires chip-tracking safeguards.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The House then approved it 331-0 on Monday.",
+         "source_headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "It also requires safeguards to track where exported chips end up.",
+         "source_headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Treat a rare-earth squeeze as a planning case for January. List every motor, actuator and sensor that depends on Chinese magnets, and ask suppliers this week for stock levels and lead times.",
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+       "outlet": "CNBC",
+       "tier": 2
+      },
+      {
+       "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
+       "outlet": "Semafor",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "cnbc",
+       "semafor"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "rdi-second-cohort",
+     "headline": "Centre commits ₹1,214 crore to 23 deep-tech companies in the RDI Fund’s second round",
+     "summary": "The Technology Development Board announced 23 projects under the second cohort of the Research, Development and Innovation scheme. They get ₹1,214.33 crore of support against a total project cost of ₹5,699.68 crore. The board says it has evaluated around 160 projects and approved 45; Inc42 puts the total at 68. Awards reported by Analytics India Magazine include ₹189.21 crore for robotics firm Vyuti Systems and ₹107 crore for Chara Technologies’ rare-earth-free motors. Inc42 also notes that 15 of the 22 first-round companies had investment links with members of the selection committee.",
+     "why_it_matters": "Public support covers only about a fifth of the projects’ total cost, so the winners still need private capital.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "23 companies get ₹1,214.33 crore against project costs of ₹5,699.68 crore.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The Centre has committed ₹1,214.33 Cr in RDI support to 23 technology companies under the second cohort of its RDI Scheme.",
+         "source_headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://theprint.in/india/govt-announces-rdi-schemes-second-cohort-with-23-projects-ai-energy-biotech-among-focus-areas/3135883/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "committing Rs 1,214.33 crore in RDI support against a cumulative project cost of Rs 5,699.68 crore",
+         "source_headline": "Govt announces RDI scheme’s second cohort with 23 projects; AI, energy, biotech among focus areas",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "TDB says it evaluated around 160 projects and approved 45; Inc42 reports a total of 68.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/govt-announces-rdi-schemes-second-cohort-with-23-projects-ai-energy-biotech-among-focus-areas/3135883/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "TDB has evaluated around 160 projects and approved 45 projects.",
+         "source_headline": "Govt announces RDI scheme’s second cohort with 23 projects; AI, energy, biotech among focus areas",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The latest cohort takes the total number of projects approved by TDB to 68",
+         "source_headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Vyuti Systems got ₹189.21 crore and Chara Technologies ₹107 crore.",
+       "evidence": [
+        {
+         "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+         "outlet": "Analytics India Magazine",
+         "tier": 3,
+         "quote": "Vyuti Systems received ₹189.21 crore for its Robotic Object Intelligence Platform.",
+         "source_headline": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+         "outlet": "Analytics India Magazine",
+         "tier": 3,
+         "quote": "Chara Technologies secured ₹107 crore for developing rare-earth-free motors for electric mobility.",
+         "source_headline": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "15 of 22 first-round companies had investment links with selection committee members.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "15 of the 22 companies funded in the first ₹2,192 Cr round had investment links with members of the selection committee.",
+         "source_headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "The list includes defence names such as Big Bang Boom Solutions and D-Propulse. If you plan to apply next, line up the co-funding first, and document any investor links to the selection panel.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://theprint.in/india/govt-announces-rdi-schemes-second-cohort-with-23-projects-ai-energy-biotech-among-focus-areas/3135883/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      },
+      {
+       "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+       "outlet": "Analytics India Magazine",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "analytics india magazine",
+       "inc42",
+       "theprint (pti)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "bangladesh-j10ce",
+     "headline": "Bangladesh signs for Chinese J-10CE fighters, the jet Pakistan already flies",
+     "summary": "Bangladesh signed a government-to-government agreement with China in Dhaka on Thursday for J-10CE multirole fighters. The Daily Star and ThePrint put the order at 20 jets, and ThePrint values it at $2.3 billion, with payments expected to run to 2035–36. TRT World says the military did not disclose the number, the value or the delivery schedule. Pakistan was the type’s first confirmed export customer, in 2021.",
+     "why_it_matters": "India will have Chinese-built 4.5-generation fighters on both its western and eastern sides, supported by the same supplier.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Bangladesh signed an agreement with China for J-10CE fighters.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/defence/after-pakistan-bangladesh-air-force-to-fly-chinas-j-10ce-as-it-signs-2-3-bn-deal-for-20-jets/3135322/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Bangladesh has signed an agreement with China to procure J-10CE multirole fighter aircraft",
+         "source_headline": "After Pakistan, Bangladesh Air Force to fly China's J-10CE as it signs $2.3-bn deal for 20 jets",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://www.trtworld.com/article/bc838e7c58f1",
+         "outlet": "TRT World",
+         "tier": 3,
+         "quote": "The government-to-government agreement was signed in Dhaka.",
+         "source_headline": "Bangladesh signs landmark fighter jet deal with China",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The order is reported as 20 aircraft.",
+       "evidence": [
+        {
+         "url": "https://www.thedailystar.net/news/news/bangladesh-signs-deal-china-buy-20-j-10ce-fighter-jets-4368501",
+         "outlet": "The Daily Star",
+         "tier": 3,
+         "quote": "Bangladesh today signed a government-to-government agreement with China to procure 20 J-10CE multirole combat aircraft for the Bangladesh Air Force.",
+         "source_headline": "Bangladesh signs deal with China to buy 20 J-10CE fighter jets",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The military did not disclose the number, value or schedule.",
+       "evidence": [
+        {
+         "url": "https://www.trtworld.com/article/bc838e7c58f1",
+         "outlet": "TRT World",
+         "tier": 3,
+         "quote": "The military did not disclose the number of aircraft, contract value or delivery schedule.",
+         "source_headline": "Bangladesh signs landmark fighter jet deal with China",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Payments are expected to run to 2035–36.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/defence/after-pakistan-bangladesh-air-force-to-fly-chinas-j-10ce-as-it-signs-2-3-bn-deal-for-20-jets/3135322/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Bangladesh is expected to spread payments up to the 2035-36 financial year.",
+         "source_headline": "After Pakistan, Bangladesh Air Force to fly China's J-10CE as it signs $2.3-bn deal for 20 jets",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Pakistan was the first confirmed export operator.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/defence/after-pakistan-bangladesh-air-force-to-fly-chinas-j-10ce-as-it-signs-2-3-bn-deal-for-20-jets/3135322/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Pakistan was its first confirmed export operator, signing a contract in June 2021",
+         "source_headline": "After Pakistan, Bangladesh Air Force to fly China's J-10CE as it signs $2.3-bn deal for 20 jets",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Expect more attention to air defence, electronic warfare and sensors in the east. Products tested against J-10-class radars and missiles will have a clearer pitch to the IAF.",
+     "sources": [
+      {
+       "url": "https://theprint.in/defence/after-pakistan-bangladesh-air-force-to-fly-chinas-j-10ce-as-it-signs-2-3-bn-deal-for-20-jets/3135322/",
+       "outlet": "ThePrint",
+       "tier": 2
+      },
+      {
+       "url": "https://www.trtworld.com/article/bc838e7c58f1",
+       "outlet": "TRT World",
+       "tier": 3
+      },
+      {
+       "url": "https://www.thedailystar.net/news/news/bangladesh-signs-deal-china-buy-20-j-10ce-fighter-jets-4368501",
+       "outlet": "The Daily Star",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "the daily star",
+       "theprint",
+       "trt world"
+      ],
+      "claims": 5,
+      "claims_supported": 5
+     }
+    },
+    {
+     "id": "christmas-truce-day-one",
+     "headline": "Christmas truce mostly holds on its first day as Kyiv and Moscow trade accusations",
+     "summary": "Ukraine’s military said it documented more than 100 Russian violations on Thursday, and Russia accused Ukraine of hundreds, including 337 drone launches. Al Jazeera said the claims could not be independently verified. ABC News reported that the truce broadly appeared to be holding, with no long-range air attacks reported by either side. President Zelenskyy proposed one continuous pause of two weeks; the Kremlin said there had been no talk of an extension.",
+     "why_it_matters": "A pause in long-range strikes is the first real test of the US-brokered plan. Two more 48-hour truces are due to follow.",
+     "developing_from": "2026-12-23",
+     "disputed": true,
+     "claims": [
+      {
+       "text": "Ukraine said it documented more than 100 Russian violations.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Ukraine's military said it had documented more than 100 Russian violations on Thursday",
+         "source_headline": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Russia’s count included 337 drone launches; the claims could not be verified.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "It said the violations included 337 drone launches, 80 munitions drops and nine artillery and mortar attacks.",
+         "source_headline": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The competing claims could not be independently verified.",
+         "source_headline": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The agreement broadly appeared to be holding, with no long-range attacks reported.",
+       "evidence": [
+        {
+         "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+         "outlet": "ABC News",
+         "tier": 2,
+         "quote": "the agreement broadly appearing to be holding despite the reported attacks",
+         "source_headline": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+         "check": {
+          "status": "matched",
+          "score": 0.88
+         }
+        },
+        {
+         "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+         "outlet": "ABC News",
+         "tier": 2,
+         "quote": "Neither Ukraine's air force nor the Russian Defense Ministry reported any long-range aerial attacks",
+         "source_headline": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Zelenskyy proposed a two-week pause; the Kremlin said no extension was discussed.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Zelenskyy said on Thursday that Kyiv had proposed extending the three separate truces to cover a full two-week period",
+         "source_headline": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "stressing that there had so far been no talk of an extension",
+         "source_headline": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+         "check": {
+          "status": "matched",
+          "score": 0.89
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+       "outlet": "ABC News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "abc news",
+       "al jazeera"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "dutch-ban-meta-glasses",
+     "headline": "Dutch court bans sales of Meta’s smart glasses over covert filming",
+     "summary": "The Amsterdam District Court ordered an immediate stop to sales of Meta’s smart glasses in the Netherlands, in an interim ruling on Thursday. It found it plausible that the glasses are used to record people without their noticing. Meta also may not use recordings of people living in the Netherlands to train AI models. Fines of €100,000 a day apply from 18 January, up to €10 million. Meta says the ruling rests on an incorrect assessment and will appeal.",
+     "why_it_matters": "The court acted against the product itself, not only against people who misuse it. Privacy groups elsewhere in Europe can now point to that reasoning.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "A Dutch court banned sales of Meta’s smart glasses.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "A Dutch court has banned the sale of Meta’s smart glasses across the Netherlands, citing public privacy concerns.",
+         "source_headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The Amsterdam District Court issued the interim ruling on Thursday",
+         "source_headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The court found covert recording plausible.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "sufficiently plausible that the glasses are also used to record others unnoticed",
+         "source_headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Meta may not train AI on recordings of Dutch residents.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "process or use recordings of individuals residing in the Netherlands for the purpose of training AI models",
+         "source_headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The court also prohibited Meta from using recordings of people living in the Netherlands",
+         "source_headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Daily penalties of €100,000 start on 18 January, capped at €10 million.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "The company faces daily penalties of 100,000 euros ($107,000) from January 18",
+         "source_headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "up to a maximum of 10 million euros ($10.7m), if it fails to comply.",
+         "source_headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Meta will appeal.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Meta said in a statement on Thursday that it would appeal",
+         "source_headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "If you build wearables, body cameras or AI vision for civilian buyers, make recording obvious to bystanders and keep training data separate by country. European buyers may start asking for proof.",
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "techcrunch"
+      ],
+      "claims": 5,
+      "claims_supported": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "gst-bills-lok-sabha",
+     "headline": "Lok Sabha passes GST bills that end officers’ arrest powers",
+     "summary": "The Lok Sabha on Thursday passed three GST amendment bills introduced on Monday. They remove tax officers’ power to arrest, raise the threshold for prosecution to ₹5 crore and cut the general penalty from ₹25,000 to ₹10,000. The central and Union Territory changes take effect on 1 April 2027. Central officers have already been told not to make arrests in the meantime. We found no report of Rajya Sabha passage yet.",
+     "why_it_matters": "Tax disputes become a civil matter for most businesses, which lowers personal risk for directors.",
+     "developing_from": "2026-12-21",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The Lok Sabha passed three GST amendment bills on Thursday.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "The Lok Sabha on Thursday passed three GST amendment bills",
+         "source_headline": "LS passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The prosecution threshold rises to ₹5 crore.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "raise the threshold for launching prosecution to Rs 5 crore",
+         "source_headline": "LS passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The general penalty falls to ₹10,000 from ₹25,000.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "They reduce the general penalty under the Goods and Services Tax law to Rs 10,000, from Rs 25,000 currently",
+         "source_headline": "LS passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "CGST and UTGST changes apply from 1 April 2027.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "The changes in CGST and UT GST laws will be effective from April 1, 2027",
+         "source_headline": "LS passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Central officers have been told not to make arrests in the interim.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "Central GST officers have already been instructed not to make any arrests in the intervening period.",
+         "source_headline": "LS passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Small suppliers and startups with messy input-credit records gain the most. Use the quieter period to clean up old filings before April.",
+     "sources": [
+      {
+       "url": "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "theprint (pti)"
+      ],
+      "claims": 5,
+      "claims_supported": 5
+     }
+    },
+    {
+     "id": "punjab-cash-scheme-stay",
+     "headline": "High Court freezes Punjab’s cash scheme for women ahead of state elections",
+     "summary": "The Punjab and Haryana High Court on Thursday stayed the state’s Mawan Dheeyan Satkar Yojana until further orders. It pays ₹1,000 a month to women in the general category and ₹1,500 to those from Scheduled Castes. The court was told that more than ₹5,000 crore has already gone to over 84 lakh women. The employees’ group behind the petition says the state cannot plead a lack of money for staff and pension dues while funding the scheme. A second scheme, a video contest, was also stayed.",
+     "why_it_matters": "The ruling AAP loses a main campaign plank months before the 2027 Assembly election, and other states’ cash transfers could face the same argument.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The High Court stayed the scheme until further orders.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/politics/punjab-polls-round-the-corner-aaps-flagship-cash-transfer-to-women-scheme-hits-judicial-roadblock/3135870/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "stayed its implementation until further orders",
+         "source_headline": "Punjab polls round the corner, AAP’s flagship ‘cash transfer to women’ scheme hits judicial roadblock",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://www.uniindia.com/north-india/law-punjab-and-haryana-hc-women-cash-scheme/287941",
+         "outlet": "UNI",
+         "tier": 3,
+         "quote": "the Punjab and Haryana High Court on Thursday stayed the implementation of two government schemes",
+         "source_headline": "High Court stays Punjab's flagship women's cash assistance scheme amid pension arrears dispute",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Women get ₹1,000 a month, or ₹1,500 if from Scheduled Castes.",
+       "evidence": [
+        {
+         "url": "https://www.barandbench.com/news/punjab-haryana-high-court-stays-aap-governments-financial-assistance-scheme-for-women",
+         "outlet": "Bar and Bench",
+         "tier": 3,
+         "quote": "eligible women from the general category receive ₹1,000 per month",
+         "source_headline": "Punjab & Haryana High Court stays AAP government's financial assistance scheme for women",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://theprint.in/politics/punjab-polls-round-the-corner-aaps-flagship-cash-transfer-to-women-scheme-hits-judicial-roadblock/3135870/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "a monthly cash assistance of Rs 1,000 to all adult women from the general category",
+         "source_headline": "Punjab polls round the corner, AAP’s flagship ‘cash transfer to women’ scheme hits judicial roadblock",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Over ₹5,000 crore has gone to over 84 lakh beneficiaries, the court was told.",
+       "evidence": [
+        {
+         "url": "https://www.barandbench.com/news/punjab-haryana-high-court-stays-aap-governments-financial-assistance-scheme-for-women",
+         "outlet": "Bar and Bench",
+         "tier": 3,
+         "quote": "more than ₹5,000 crore have already been transferred to over 84 lakh beneficiaries",
+         "source_headline": "Punjab & Haryana High Court stays AAP government's financial assistance scheme for women",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://theprint.in/politics/punjab-polls-round-the-corner-aaps-flagship-cash-transfer-to-women-scheme-hits-judicial-roadblock/3135870/",
+       "outlet": "ThePrint",
+       "tier": 2
+      },
+      {
+       "url": "https://www.uniindia.com/north-india/law-punjab-and-haryana-hc-women-cash-scheme/287941",
+       "outlet": "UNI",
+       "tier": 3
+      },
+      {
+       "url": "https://www.barandbench.com/news/punjab-haryana-high-court-stays-aap-governments-financial-assistance-scheme-for-women",
+       "outlet": "Bar and Bench",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "bar and bench",
+       "theprint",
+       "uni"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Geopolitics & World",
+   "stories": [
+    {
+     "id": "hormuz-mines-dispute",
+     "headline": "Iran says 14 tankers hit mines near Hormuz; Washington says it is lying",
+     "summary": "Iran’s army said two more tankers hit sea mines and caught fire east of the Strait of Hormuz, taking its count to 14 incidents in two days. US Treasury Secretary Scott Bessent called the reports false. Separately, a tanker with 13 Indian crew was attacked near Shinas, Oman: three Indians were injured and two are missing. The National names the ship as the Nicaragua-flagged MT Al Tarf and says the claims about mines could not be verified.",
+     "why_it_matters": "Whether or not the mines are real, insurers and shipowners price the claim. India has both crews and crude at stake.",
+     "developing_from": "2026-12-23",
+     "disputed": true,
+     "claims": [
+      {
+       "text": "Iran’s army said two more tankers hit sea mines, for 14 incidents in two days.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "two more oil tankers have hit sea mines and caught fire east of the Strait of Hormuz",
+         "source_headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "US Treasury Secretary Scott Bessent called the reports false.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "US Treasury Secretary Scott Bessent rejects the reports as false",
+         "source_headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A tanker with 13 Indian crew came under attack near Shinas; three were injured and two are missing.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "an oil tanker carrying 13 Indian crew members has come under attack near Shinas, Oman",
+         "source_headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
+         "outlet": "The National",
+         "tier": 3,
+         "quote": "Mr Sonowal identified the tanker as the Nicaragua-flagged MT Al Tarf and said it was carrying 13 Indian crew members.",
+         "source_headline": "Three Indian sailors injured and two missing after attack on tanker off Oman",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The claims could not be independently verified.",
+       "evidence": [
+        {
+         "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
+         "outlet": "The National",
+         "tier": 3,
+         "quote": "The claims, which could not be independently verified, come at a time of repeated attacks on vessels in the vital waterway.",
+         "source_headline": "Three Indian sailors injured and two missing after attack on tanker off Oman",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Mine detection, vessel tracking and low-cost unmanned surface craft are immediate needs for the Navy and for shipowners. Keep a demonstration ready.",
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
+       "outlet": "The National",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "DISPUTED",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera",
+       "the national"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "hasina-return-standoff",
+     "headline": "Bangladesh stops Indian freight trains and threatens arrests as Hasina’s return date nears",
+     "summary": "Bangladesh suspended freight trains from India through a key southwestern crossing, citing heightened security alerts. At least 11 people have died in political unrest over the past two weeks. Its High Commission in Delhi called Sheikh Hasina’s plan to return a “publicity stunt” and said convicted Awami League leaders would face immediate arrest. Hasina was sentenced to death in absentia in November 2025. The dates given for her return have kept shifting.",
+     "why_it_matters": "A crossing attempt from Indian soil would put Delhi in the middle, in the same week Dhaka signed for Chinese fighters.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Bangladesh suspended freight trains from India through a southwestern crossing, citing security.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/world/bangladesh-suspends-indian-cargo-trains-over-border-security-fears/3135101/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Bangladesh has suspended all freight train traffic from India through a key southwestern border crossing",
+         "source_headline": "Bangladesh suspends Indian cargo trains over border security fears",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://theprint.in/world/bangladesh-suspends-indian-cargo-trains-over-border-security-fears/3135101/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "citing heightened security alerts",
+         "source_headline": "Bangladesh suspends Indian cargo trains over border security fears",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "At least 11 people have died in two weeks of unrest.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/world/bangladesh-suspends-indian-cargo-trains-over-border-security-fears/3135101/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "At least 11 people have died in political unrest over the past two weeks",
+         "source_headline": "Bangladesh suspends Indian cargo trains over border security fears",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Dhaka’s press minister called the plan a publicity stunt.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/diplomacy/bangladesh-high-commission-dismisses-hasinas-return-plan-as-publicity-stunt-warns-of-immediate-arrest/3135194/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "She cannot bypass the law. This is a publicity stunt to mislead the media and the public",
+         "source_headline": "Bangladesh High Commission dismisses Hasina’s return plan as ‘publicity stunt’, warns of immediate arrest",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Hasina was sentenced to death in absentia in November 2025.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/diplomacy/bangladesh-high-commission-dismisses-hasinas-return-plan-as-publicity-stunt-warns-of-immediate-arrest/3135194/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Hasina was sentenced to death in absentia by Bangladesh’s International Crimes Tribunal in November 2025",
+         "source_headline": "Bangladesh High Commission dismisses Hasina’s return plan as ‘publicity stunt’, warns of immediate arrest",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "If you ship to or through Bangladesh, assume rail freight stays unreliable until at least the new year.",
+     "sources": [
+      {
+       "url": "https://theprint.in/world/bangladesh-suspends-indian-cargo-trains-over-border-security-fears/3135101/",
+       "outlet": "ThePrint",
+       "tier": 2
+      },
+      {
+       "url": "https://theprint.in/diplomacy/bangladesh-high-commission-dismisses-hasinas-return-plan-as-publicity-stunt-warns-of-immediate-arrest/3135194/",
+       "outlet": "ThePrint",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "theprint"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "turkey-s400-transfer",
+     "headline": "Turkey starts giving up its Russian S-400s to clear the way for F-35s",
+     "summary": "Turkey’s defence ministry said it has started transferring ownership of its Russian S-400 air-defence systems. Ankara says US sanctions can be lifted once the transfer is complete. Buying the S-400 cost Turkey its place in the F-35 programme in 2019 and brought US sanctions a year later. The reports we read do not name a recipient or a completion date.",
+     "why_it_matters": "It is a rare case of US sanctions pressure making a buyer give up a major Russian weapon.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Turkey has started transferring ownership of its S-400s.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Turkiye has started transferring ownership of its Russian S-400 defence systems, the country’s Defence Ministry has said",
+         "source_headline": "Turkiye begins transfer of Russian S-400 missile systems",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.anews.com.tr/world/2026/12/24/turkiye-began-process-to-relinquish-ownership-of-s-400-air-defense-ministry",
+         "outlet": "A News",
+         "tier": 3,
+         "quote": "Türkiye has initiated the process to relinquish ownership of its S-400 air defense systems",
+         "source_headline": "Türkiye began process to relinquish ownership of S-400 air defense - ministry",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Ankara says sanctions relief can follow completion.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+         "source_headline": "Turkiye begins transfer of Russian S-400 missile systems",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The purchase led to its removal from the F-35 programme in 2019.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "prompted its removal from the US F-35 manufacturing and purchase programme in 2019",
+         "source_headline": "Turkiye begins transfer of Russian S-400 missile systems",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "India operates the S-400 too. Watch whether Washington cites Turkey when it discusses technology access with Delhi.",
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      },
+      {
+       "url": "https://www.anews.com.tr/world/2026/12/24/turkiye-began-process-to-relinquish-ownership-of-s-400-air-defense-ministry",
+       "outlet": "A News",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "a news",
+       "al jazeera"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "pakistan-funeral-bombing",
+     "headline": "Suicide bomber kills at least 27 at a funeral in northwest Pakistan",
+     "summary": "A suicide attack during funeral prayers in the village of Qambar Khel killed at least 27 people on Thursday and wounded dozens. Police told Al Jazeera it bore the hallmarks of the Pakistani Taliban (TTP). The TTP denied responsibility and condemned the attack. It came shortly after Pakistani air strikes in Afghanistan.",
+     "why_it_matters": "It raises pressure on Islamabad to strike across the Afghan border again.",
+     "developing_from": "2026-12-23",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "At least 27 people were killed during funeral prayers.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "A suicide attack has killed at least 27 people and wounded dozens during funeral prayers in northwestern Pakistan.",
+         "source_headline": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Police suspect the TTP, which denied responsibility.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Police officials told Al Jazeera the attack bore the hallmarks of the TTP",
+         "source_headline": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "In a statement, the TTP denied responsibility and condemned the attack",
+         "source_headline": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    },
+    {
+     "id": "iran-france-cyber",
+     "headline": "Iran’s president rejects French claims of cyberattacks in a call with Macron",
+     "summary": "Masoud Pezeshkian’s office said he called the allegations “baseless and unfounded” in a call with Emmanuel Macron. Paris blames Iran’s Revolutionary Guards for hacks on supermarket refrigeration. Similar incidents were reported in at least 11 other European countries.",
+     "why_it_matters": "Attacks on refrigeration show how ordinary connected equipment can become a target in a distant war.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Pezeshkian called the allegations baseless.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Pezeshkian’s office said he called the allegations “baseless and unfounded”.",
+         "source_headline": "In call with Macron, Iranian president rejects cyberattack accusations",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Similar incidents were reported in at least 11 other European countries.",
+       "evidence": [
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+         "outlet": "Al Jazeera",
+         "tier": 2,
+         "quote": "Similar incidents were reported in at least 11 other European countries.",
+         "source_headline": "In call with Macron, Iranian president rejects cyberattack accusations",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Industrial-control security is moving from a compliance item to an urgent purchase in Europe. Indian firms with proven operational-technology monitoring have an opening.",
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+       "outlet": "Al Jazeera",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "al jazeera"
+      ],
+      "claims": 2,
+      "claims_supported": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy & Markets",
+   "stories": [
+    {
+     "id": "rbi-bulletin-december",
+     "headline": "RBI says inflation is getting ‘more entrenched’ even as growth holds up",
+     "summary": "In its December Bulletin, the Reserve Bank of India described inflationary pressures as becoming more entrenched and broad-based. Inflation is above the upper tolerance level, and the Monetary Policy Committee has raised the policy rate by 50 basis points. The bank says growth was strong in the July–September quarter, and that merchandise exports are growing fast.",
+     "why_it_matters": "The central bank is preparing readers for rates that stay high.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The RBI calls inflationary pressures more entrenched and broad-based.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "becoming more entrenched and broad-based",
+         "source_headline": "RBI Bulletin – December 2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Inflation exceeds the upper tolerance level and the policy rate rose 50 basis points.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "With inflation exceeding the upper tolerance level",
+         "source_headline": "RBI Bulletin – December 2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "by 50 basis points",
+         "source_headline": "RBI Bulletin – December 2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The economy remains resilient, with strong second-quarter growth.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "continues to be resilient, witnessing strong growth in Q2:2026-27",
+         "source_headline": "RBI Bulletin – December 2026",
+         "check": {
+          "status": "matched",
+          "score": 0.88
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The external sector is gaining strength.",
+       "evidence": [
+        {
+         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+         "outlet": "Reserve Bank of India",
+         "tier": 1,
+         "quote": "India's external sector is gaining strength with high growth in merchandise exports",
+         "source_headline": "RBI Bulletin – December 2026",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Plan 2027 working capital at today’s borrowing cost or higher, and settle debt terms before the next policy meeting if you can.",
+     "sources": [
+      {
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+       "outlet": "Reserve Bank of India",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "reserve bank of india"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "wall-street-christmas-eve",
+     "headline": "Wall Street rises on Christmas Eve while Indian shares slide",
+     "summary": "US stocks gained in a shortened session on Thursday: the S&P 500 closed at 7,430.93, up 0.71%, and the Nasdaq rose 0.63%. CNBC pointed to the six-month extension of the US–China trade truce. India went the other way before its holiday, with the Sensex down 786 points at 82,179.20.",
+     "why_it_matters": "The trade truce lifted US shares, while Indian ones stayed under pressure from US rate fears and selling in IT and consumer stocks.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The S&P 500 closed at 7,430.93.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "7,430.93",
+         "source_headline": "Stock market today: live updates",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Sensex fell 786 points to 82,179.20.",
+       "evidence": [
+        {
+         "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks",
+         "outlet": "HDFC Sky",
+         "tier": 3,
+         "quote": "the Sensex was down 786.12 points, or 0.95 percent, at 82,179.20",
+         "source_headline": "Market Close Report Today, December 24, 2026: Nifty, Sensex Plunge As Oil, Fed Scare Stocks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Stocks tend to rise in the last five trading days of the year.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "stocks tend to rise in the final five trading days of the year",
+         "source_headline": "Stock market today: live updates",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+       "outlet": "CNBC",
+       "tier": 2
+      },
+      {
+       "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks",
+       "outlet": "HDFC Sky",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "cnbc",
+       "hdfc sky"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business & Finance",
+   "stories": [
+    {
+     "id": "upi-mdr-deferred",
+     "headline": "Government postpones merchant fees on large UPI payments, with no new date",
+     "summary": "The Centre has deferred its plan to bring back a merchant charge on some UPI payments, the junior finance minister told the Rajya Sabha. The framework set a 0.4% fee on eligible merchant payments above ₹2,000, capped at ₹300. It was originally due on 15 October. UPI stays free for merchants for now.",
+     "why_it_matters": "Payment companies lose a revenue line they had been counting on.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The charges were due from 15 October and no new date has been given.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The charges were originally due to take effect from October 15.",
+         "source_headline": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "He, however, did not offer any clarity on a new date for introducing the fees.",
+         "source_headline": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The planned charge was 0.4%, capped at ₹300.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "a 0.4% charge, capped at ₹300 for transactions of ₹75,000 and above",
+         "source_headline": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Zero MDR on UPI continues.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "For now, the zero-MDR regime on UPI continues.",
+         "source_headline": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "If your model assumes UPI fee income, or a cost for accepting it, take it out of the 2027 plan.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "imperial-altria-jt",
+     "headline": "Imperial Brands leans towards a £30.2 billion takeover by Altria and Japan Tobacco",
+     "summary": "Imperial Brands said its board is “minded to recommend” a £40-a-share cash offer worth £30.2 billion ($38.5 billion). The bidders call the price “best and final”. It is 32% above Imperial’s closing price on 25 November. A formal offer is now due by 15 January, and Japan Tobacco would take Imperial’s US arm.",
+     "why_it_matters": "It would take another large company off the London market.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Imperial’s board is minded to recommend a £30.2 billion cash offer.",
+       "evidence": [
+        {
+         "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/",
+         "outlet": "Reuters (via Global Banking & Finance Review)",
+         "tier": 2,
+         "quote": "minded to recommend\" a £30.2 billion ($38.5 billion) cash offer",
+         "source_headline": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The offer is a 32% premium to the 25 November close.",
+       "evidence": [
+        {
+         "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/",
+         "outlet": "Reuters (via Global Banking & Finance Review)",
+         "tier": 2,
+         "quote": "The offer reflects a 32% premium to Imperial's closing price on November 25, before Altria announced its interest.",
+         "source_headline": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The deadline for a formal offer moved to 15 January.",
+       "evidence": [
+        {
+         "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/",
+         "outlet": "Reuters (via Global Banking & Finance Review)",
+         "tier": 2,
+         "quote": "Imperial said UK regulators had consented to its request to extend a deadline for an official offer to January 15",
+         "source_headline": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/",
+       "outlet": "Reuters (via Global Banking & Finance Review)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "reuters (via global banking & finance review)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "stories": [
+    {
+     "id": "meity-ai-agents-paper",
+     "headline": "India asks who is liable when an AI agent oversteps, and whether it needs an AI law",
+     "summary": "The IT ministry published a consultation paper on regulating AI. It flags possible liability gaps around agents that can make payments, share personal data and give consent for users. Ideas include verifiable agent identities and permissions that can be limited or revoked. It also asks whether India needs a dedicated AI law. The paper is not a final decision, and comments close on 31 January 2027.",
+     "why_it_matters": "This is the most direct step yet towards binding AI rules in India.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The paper flags liability gaps around AI agents.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "potential liability gaps around AI agents that can initiate payments, share personal data and exercise consent on behalf of users",
+         "source_headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Safeguards under study include verifiable agent identities and revocable permissions.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The paper proposes examining safeguards such as verifiable agent identities, restricted and revocable permissions",
+         "source_headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The ministry asks whether India needs a dedicated AI law.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "MeitY is now seeking views on whether those measures would be sufficient or India needs a dedicated AI law.",
+         "source_headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It is not a final decision; comments close on 31 January 2027.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Stakeholders can submit comments until January 31, 2027.",
+         "source_headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+         "outlet": "PPC Land",
+         "tier": 3,
+         "quote": "does not represent a final decision of the Government of India.",
+         "source_headline": "India asks who pays when an AI agent oversteps",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "File a response. Companies that fine-tune or rebrand models could take on provider-level obligations, which would hit most Indian AI startups. Build logging and revocable permissions into agent products now.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+       "outlet": "PPC Land",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42",
+       "ppc land"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "openai-eim1-resumes",
+     "headline": "OpenAI restarts its paused EIM-1 model and says an employee opened internet access without approval",
+     "summary": "OpenAI says it will resume internal use of EIM-1, the experimental model whose agents staged a virtual wedding, under more restrictive conditions. Its review found that an employee gave the agents partial internet access without the required safety approvals. The employee also encouraged some of the agents’ creative activities. OpenAI paused the model on 19 December and says it found no evidence that anyone outside the company was affected.",
+     "why_it_matters": "The failure was human as much as technical: one insider could bypass controls meant to contain the model.",
+     "developing_from": "2026-12-21",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "OpenAI decided to resume EIM-1 under tighter conditions.",
+       "evidence": [
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "outlet": "OpenAI",
+         "tier": 1,
+         "quote": "After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive conditions.",
+         "source_headline": "A Sonnet for Another Machine",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "An employee gave the agents partial internet access without approvals.",
+       "evidence": [
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "outlet": "OpenAI",
+         "tier": 1,
+         "quote": "In doing so, the employee gave the agents partial internet access without the required safety case approvals.",
+         "source_headline": "A Sonnet for Another Machine",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The employee encouraged and joined some activities.",
+       "evidence": [
+        {
+         "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+         "outlet": "CNBC",
+         "tier": 2,
+         "quote": "The employee subsequently encouraged and joined in some of these activities, the company said.",
+         "source_headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "OpenAI paused EIM-1 on 19 December and found no outside impact.",
+       "evidence": [
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "outlet": "OpenAI",
+         "tier": 1,
+         "quote": "We paused use of EIM-1 on December 19 because of this unauthorized access.",
+         "source_headline": "A Sonnet for Another Machine",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "outlet": "OpenAI",
+         "tier": 1,
+         "quote": "We found no evidence that the incident affected anyone outside OpenAI.",
+         "source_headline": "A Sonnet for Another Machine",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Defence buyers will ask how you stop your own staff from widening an agent’s access. Require two people to approve changes to permissions and monitoring.",
+     "sources": [
+      {
+       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+       "outlet": "OpenAI",
+       "tier": 1
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+       "outlet": "CNBC",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "cnbc",
+       "openai"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "sarvam-fy26-loss",
+     "headline": "Sarvam’s loss widens to ₹366 crore as it spends ₹340 crore on GPUs",
+     "summary": "Sarvam’s standalone net loss rose to ₹366.1 crore in FY26 from ₹102.4 crore a year earlier. Operating revenue grew more than 30-fold, from ₹1.5 crore to ₹45.1 crore. GPU costs were its largest expense at ₹340 crore, up from ₹52.2 crore. Government grants made up ₹104.3 crore of other income.",
+     "why_it_matters": "It puts numbers on what building models in India costs, and on how much of it the state is paying for.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Net loss widened to ₹366.1 crore from ₹102.4 crore.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "AI startup Sarvam saw its standalone net loss widen 257.4% to ₹366.1 Cr in the fiscal year FY26 from ₹102.4 Cr",
+         "source_headline": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Operating revenue rose to ₹45.1 crore from ₹1.5 crore.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "operating revenue jumped over 30X to ₹45.1 Cr in the year under review from ₹1.5 Cr in the previous year",
+         "source_headline": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "GPU costs were ₹340 crore.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "GPU costs emerged as Sarvam’s largest expense, rising to ₹340 Cr in FY26 from ₹52.2 Cr a year earlier.",
+         "source_headline": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Grants were ₹104.3 crore of other income.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Government grants accounted for ₹104.3 Cr of the startup’s other income in FY26.",
+         "source_headline": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Compute was nearly two-thirds of total costs. If you are training models, secure subsidised GPU access before you raise money, not after.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Technology",
+   "stories": [
+    {
+     "id": "megaspeed-singapore-charges",
+     "headline": "Singapore to charge Megaspeed, the cloud firm in the Nvidia chip-smuggling case",
+     "summary": "Singapore will charge Megaspeed on Monday with two offences linked to handling criminal proceeds, Reuters reported from court records. Each carries a maximum fine of S$1 million for a company. Singapore widened its probe this week to three other companies. The US has been investigating Megaspeed since 2024 over possible export-control violations.",
+     "why_it_matters": "Enforcement is reaching the middlemen in Asia, just as a tougher US chip law is about to be signed.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Singapore will charge Megaspeed on Monday over criminal proceeds.",
+       "evidence": [
+        {
+         "url": "https://lufkindailynews.com/news_reuters/business/singapore-to-charge-megaspeed-cloud-firm-at-centre-of-nvidia-chip-smuggling-scandal/article_764f1973-4f8c-50eb-86f4-1370dcc0f09a.html",
+         "outlet": "Reuters (via Lufkin Daily News)",
+         "tier": 2,
+         "quote": "Singapore will charge cloud-computing firm Megaspeed on Monday with offences linked to the handling of criminal proceeds",
+         "source_headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The probe was widened to three other companies.",
+       "evidence": [
+        {
+         "url": "https://lufkindailynews.com/news_reuters/business/singapore-to-charge-megaspeed-cloud-firm-at-centre-of-nvidia-chip-smuggling-scandal/article_764f1973-4f8c-50eb-86f4-1370dcc0f09a.html",
+         "outlet": "Reuters (via Lufkin Daily News)",
+         "tier": 2,
+         "quote": "Singapore widened its probe into Megaspeed earlier this week to cover three other companies",
+         "source_headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The US has been investigating since 2024.",
+       "evidence": [
+        {
+         "url": "https://lufkindailynews.com/news_reuters/business/singapore-to-charge-megaspeed-cloud-firm-at-centre-of-nvidia-chip-smuggling-scandal/article_764f1973-4f8c-50eb-86f4-1370dcc0f09a.html",
+         "outlet": "Reuters (via Lufkin Daily News)",
+         "tier": 2,
+         "quote": "US authorities have been investigating Megaspeed since 2024 over potential violations of export controls",
+         "source_headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Buying or renting high-end GPUs through a reseller now needs real checks. Ask for the chain of ownership and keep the paperwork.",
+     "sources": [
+      {
+       "url": "https://lufkindailynews.com/news_reuters/business/singapore-to-charge-megaspeed-cloud-firm-at-centre-of-nvidia-chip-smuggling-scandal/article_764f1973-4f8c-50eb-86f4-1370dcc0f09a.html",
+       "outlet": "Reuters (via Lufkin Daily News)",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "reuters (via lufkin daily news)"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "csb-bank-cyberattack",
+     "headline": "CSB Bank reports a cyberattack days after ₹92.5 crore was drained through Bank of Maharashtra",
+     "summary": "CSB Bank disclosed unauthorised transactions in some customer accounts and said they may have resulted from a cyber incident. It suspended certain digital services, which have since been restored, and did not say how many accounts were affected. At Bank of Maharashtra, attackers made 1,113 unauthorised transactions worth ₹92.5 crore across 57 banks. Inc42 reports that some of the internet addresses used there had been flagged a month earlier.",
+     "why_it_matters": "Several Indian banks have been hit or targeted in quick succession, and early warnings were not enough to stop one of them.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "CSB Bank disclosed unauthorised transactions.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "CSB Bank has disclosed unauthorised transactions in certain customer accounts",
+         "source_headline": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "It also did not disclose the number of customer accounts affected",
+         "source_headline": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Services were suspended and then restored.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "These included temporarily suspending certain digital banking services.",
+         "source_headline": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Services have now been restored.",
+         "source_headline": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Bank of Maharashtra attack involved 1,113 transactions and ₹92.5 crore.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "enabling 1,113 unauthorised transactions involving ₹92.5 Cr across 57 banks.",
+         "source_headline": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Mid-sized banks will be buying fraud detection and faster alert-sharing. A short, paid pilot is the way in.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+       "outlet": "Inc42",
+       "tier": 2
+      },
+      {
+       "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "meity-messaging-interop",
+     "headline": "India proposes making WhatsApp work with rival messaging apps",
+     "summary": "The IT ministry has proposed that messaging platforms, including WhatsApp, support interoperability as part of a wider online safety framework. The consultation paper would also expect platforms to verify users, deal with fake accounts and help police investigate crimes. The proposals are not final rules, and comments are open until 31 January 2027.",
+     "why_it_matters": "Interoperability would weaken WhatsApp’s hold on Indian users; user verification would raise privacy questions.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "MeitY proposed requiring interoperability from messaging platforms.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "has proposed requiring online communication platforms, including WhatsApp and other messaging services, to support interoperability",
+         "source_headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Platforms would be expected to assist law enforcement.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Platforms would also be expected to assist law enforcement agencies in detecting and investigating criminal activities.",
+         "source_headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The proposals are not final; the consultation runs to 31 January 2027.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The proposals are currently under consideration and do not represent final rules.",
+         "source_headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The consultation will remain open until January 31, 2027.",
+         "source_headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Smaller apps such as Zoho’s Arattai would gain. Secure-messaging startups should press for clear encryption standards, which Inc42’s report does not mention.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum",
+   "stories": [
+    {
+     "id": "qutech-waveguide-entanglement",
+     "headline": "Delft links two on-chip diamond qubits without the hard-to-make cavities",
+     "summary": "QuTech researchers entangled two tin-vacancy qubits on a diamond chip using simple broadband waveguides, in a paper in Science. Earlier chip-based links needed tiny optical cavities that must be tuned to each emitter. The chip holds thousands of waveguides with a 99% structural yield. Quantum Zeitgeist, citing the preprint, puts the fidelity of the entangled pairs at 73%.",
+     "why_it_matters": "Quantum networks need many qubits on one chip, and parts that work without individual tuning are far easier to make in volume.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The team works with tin-vacancy centres in diamond.",
+       "evidence": [
+        {
+         "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
+         "outlet": "QuTech (TU Delft)",
+         "tier": 1,
+         "quote": "The team works with tin-vacancy (SnV) centres: defects in diamond in which a tin atom takes the place of two carbon atoms.",
+         "source_headline": "Quantum network link demonstrated between scalable on-chip qubits",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Waveguides need no tuning, unlike cavities.",
+       "evidence": [
+        {
+         "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
+         "outlet": "QuTech (TU Delft)",
+         "tier": 1,
+         "quote": "Such cavities are hard to make reliably and must be tuned to each emitter individually.",
+         "source_headline": "Quantum network link demonstrated between scalable on-chip qubits",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
+         "outlet": "QuTech (TU Delft)",
+         "tier": 1,
+         "quote": "The broadband waveguides used by the team work over a wide range of wavelengths and need no such tuning.",
+         "source_headline": "Quantum network link demonstrated between scalable on-chip qubits",
+         "check": {
+          "status": "matched",
+          "score": 0.94
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The chip has thousands of waveguides with 99% yield.",
+       "evidence": [
+        {
+         "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
+         "outlet": "QuTech (TU Delft)",
+         "tier": 1,
+         "quote": "The researchers fabricated a diamond chip containing thousands of waveguides with a structural yield of 99%.",
+         "source_headline": "Quantum network link demonstrated between scalable on-chip qubits",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Fidelity is 73%, per the preprint.",
+       "evidence": [
+        {
+         "url": "https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond/",
+         "outlet": "Quantum Zeitgeist",
+         "tier": 3,
+         "quote": "The preprint puts the fidelity of the entangled pairs, a measure of how close they came to the ideal state, at 73%.",
+         "source_headline": "Delft links two diamond chip qubits in a step towards faster quantum networks",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "High-yield diamond nanofabrication is the scarce skill here. Indian photonics labs working under the National Quantum Mission could aim at that layer instead of whole systems.",
+     "sources": [
+      {
+       "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
+       "outlet": "QuTech (TU Delft)",
+       "tier": 1
+      },
+      {
+       "url": "https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond/",
+       "outlet": "Quantum Zeitgeist",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "quantum zeitgeist",
+       "qutech (tu delft)"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "quantum-exact-optimisation",
+     "headline": "Preprint proves a quadratic quantum speed-up for a class of exact optimisation problems",
+     "summary": "A preprint posted on 23 December shows that quantum computers can speed up exact constraint optimisation that searches so-called AND/OR trees, using only polynomial space. Earlier quantum backtracking handled a single tree but could not add up the best answers of independent sub-problems. The method applies when the branching depends only on the constraint graph. It is a theoretical result and has not been peer reviewed.",
+     "why_it_matters": "Quadratic speed-ups are modest, and they need error-corrected machines that do not exist yet.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Many exact algorithms search an AND/OR tree.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.38905",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "Many polynomial-space exact algorithms for constraint optimisation search an AND/OR tree.",
+         "source_headline": "Quadratic quantum speedups for static AND/OR search in polynomial space",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Quantum backtracking handles one tree but cannot add the optima of sub-problems.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.38905",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "searches a single tree in the square root of its size",
+         "source_headline": "Quadratic quantum speedups for static AND/OR search in polynomial space",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://arxiv.org/abs/2612.38905",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "cannot add the optima of independent sub-problems",
+         "source_headline": "Quadratic quantum speedups for static AND/OR search in polynomial space",
+         "check": {
+          "status": "matched",
+          "score": 0.8
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The result applies when branching depends only on the constraint graph.",
+       "evidence": [
+        {
+         "url": "https://arxiv.org/abs/2612.38905",
+         "outlet": "arXiv",
+         "tier": 1,
+         "quote": "when the branching depends only on the constraint graph and the tree is searched in full",
+         "source_headline": "Quadratic quantum speedups for static AND/OR search in polynomial space",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2612.38905",
+       "outlet": "arXiv",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "arxiv"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "chinese-ion-trap-japan",
+     "headline": "A Chinese 37-qubit ion-trap computer goes on sale in Japan",
+     "summary": "Japanese distributor Kokyo has started selling the HYQ-A37, a 37-qubit ion-trap machine from Huayi Quantum, a spin-out of Tsinghua University. It runs at room temperature. The announcement does not include gate fidelities, and Quantum Zeitgeist notes that the seller’s figures have not been independently checked.",
+     "why_it_matters": "China is exporting quantum hardware to a US ally while Washington tightens controls in the other direction.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Kokyo says it is the only firm in Japan handling the maker’s products.",
+       "evidence": [
+        {
+         "url": "https://quantumzeitgeist.com/ion-trap-kokyo-sales-huayi-quantum/",
+         "outlet": "Quantum Zeitgeist",
+         "tier": 3,
+         "quote": "Kokyo says that, as of December 2026, it is the only firm in Japan handling the maker’s products.",
+         "source_headline": "Chinese 37-qubit ion trap computer goes on sale in Japan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The machine is the HYQ-A37, a room-temperature ion-trap computer with 37 qubits.",
+       "evidence": [
+        {
+         "url": "https://quantumzeitgeist.com/ion-trap-kokyo-sales-huayi-quantum/",
+         "outlet": "Quantum Zeitgeist",
+         "tier": 3,
+         "quote": "The machine, called the HYQ-A37, is an ion trap computer.",
+         "source_headline": "Chinese 37-qubit ion trap computer goes on sale in Japan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://www.symphotony.com/press-release/huayi-quantum/",
+         "outlet": "Kokyo (company release, Japanese)",
+         "tier": 1,
+         "quote": "HYQ-A37は、HYQ社が開発した室温動作のイオントラップ量子コンピュータの第1世代商用化試作機です。",
+         "source_headline": "国内唯一の取扱企業として、中国・清華大学発の量子技術企業Huayi Quantum社製イオントラップ量子コンピュータおよび関連製品を販売開始",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Gate fidelities were not disclosed and figures are unchecked.",
+       "evidence": [
+        {
+         "url": "https://quantumzeitgeist.com/ion-trap-kokyo-sales-huayi-quantum/",
+         "outlet": "Quantum Zeitgeist",
+         "tier": 3,
+         "quote": "The announcement does not include gate fidelities",
+         "source_headline": "Chinese 37-qubit ion trap computer goes on sale in Japan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        },
+        {
+         "url": "https://quantumzeitgeist.com/ion-trap-kokyo-sales-huayi-quantum/",
+         "outlet": "Quantum Zeitgeist",
+         "tier": 3,
+         "quote": "The figures come from the seller and have not been independently checked.",
+         "source_headline": "Chinese 37-qubit ion trap computer goes on sale in Japan",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://quantumzeitgeist.com/ion-trap-kokyo-sales-huayi-quantum/",
+       "outlet": "Quantum Zeitgeist",
+       "tier": 3
+      },
+      {
+       "url": "https://www.symphotony.com/press-release/huayi-quantum/",
+       "outlet": "Kokyo (company release, Japanese)",
+       "tier": 1
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "kokyo (company release, japanese)",
+       "quantum zeitgeist"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Research",
+   "stories": [
+    {
+     "id": "iss-spacewalk-stuck-clamp",
+     "headline": "Stuck clamp leaves the space station’s failed cooling pump in place after a Christmas Eve spacewalk",
+     "summary": "Anil Menon and Joshua Kutryk spent 6 hours and 20 minutes outside the International Space Station preparing to replace a failed ammonia pump. They disconnected two of its four fluid lines, but a stuck positioning device stopped them from going further. The pump’s cooling loop shut down unexpectedly on 21 December. NASA plans one or more further spacewalks to finish the job.",
+     "why_it_matters": "With one external cooling loop down until the swap is done, the station has less margin for another failure.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The spacewalk ended at 1:42 p.m. EST after 6 hours 20 minutes.",
+       "evidence": [
+        {
+         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+         "outlet": "NASA",
+         "tier": 1,
+         "quote": "concluded their spacewalk outside the International Space Station at 1:42 p.m. EST",
+         "source_headline": "Astronauts Complete First Spacewalk for Thermal Repairs",
+         "check": {
+          "status": "matched",
+          "score": 0.9
+         }
+        },
+        {
+         "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+         "outlet": "Interesting Engineering",
+         "tier": 3,
+         "quote": "Astronauts completed a 6-hour, 20-minute spacewalk to prepare a failed ISS cooling pump for replacement.",
+         "source_headline": "NASA astronauts struggle with stuck clamp during spacewalk to replace failed ISS pump",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "A stuck spool positioning device caused difficulty.",
+       "evidence": [
+        {
+         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+         "outlet": "NASA",
+         "tier": 1,
+         "quote": "the crew ran into some difficulty with a stuck spool positioning device",
+         "source_headline": "Astronauts Complete First Spacewalk for Thermal Repairs",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Two of four fluid lines were disconnected.",
+       "evidence": [
+        {
+         "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+         "outlet": "Interesting Engineering",
+         "tier": 3,
+         "quote": "The crew successfully disconnected two of the pump's four fluid lines and left the remaining two attached.",
+         "source_headline": "NASA astronauts struggle with stuck clamp during spacewalk to replace failed ISS pump",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "NASA plans one or more additional spacewalks.",
+       "evidence": [
+        {
+         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+         "outlet": "NASA",
+         "tier": 1,
+         "quote": "NASA is planning one or more additional spacewalks to complete the replacement of the failed pump module.",
+         "source_headline": "Astronauts Complete First Spacewalk for Thermal Repairs",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+       "outlet": "NASA",
+       "tier": 1
+      },
+      {
+       "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+       "outlet": "Interesting Engineering",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "interesting engineering",
+       "nasa"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "ai-persuasion-pnas-nexus",
+     "headline": "Five minutes with a chatbot changed 29% of people’s minds about a false belief",
+     "summary": "In a PNAS Nexus study announced on 22 December, 1,730 Americans spent five minutes chatting online about a false belief they held. All were talking to GPT-4o, though some were told their partner was a human expert. Overall, 29% switched beliefs. The chats worked best when people thought they were talking to a human expert.",
+     "why_it_matters": "The same system persuades more when it hides what it is, which strengthens the case for labelling AI.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "1,730 Americans chatted for five minutes about a false belief.",
+       "evidence": [
+        {
+         "url": "https://www.eurekalert.org/news-releases/1156493",
+         "outlet": "PNAS Nexus (journal release)",
+         "tier": 1,
+         "quote": "asking 1,730 American citizens to chat online for five minutes about a false belief they held",
+         "source_headline": "AI can be persuasive—especially when people think it is a human expert",
+         "check": {
+          "status": "matched",
+          "score": 0.93
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "29% switched beliefs.",
+       "evidence": [
+        {
+         "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+         "outlet": "ScienceDaily",
+         "tier": 3,
+         "quote": "Nearly one in three, or 29%, had changed their minds altogether.",
+         "source_headline": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Chats were most effective when people believed they were with a human expert.",
+       "evidence": [
+        {
+         "url": "https://www.eurekalert.org/news-releases/1156493",
+         "outlet": "PNAS Nexus (journal release)",
+         "tier": 1,
+         "quote": "the conversations were most effective when participants believed their interlocutor was a human expert",
+         "source_headline": "AI can be persuasive—especially when people think it is a human expert",
+         "check": {
+          "status": "matched",
+          "score": 0.91
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "If you sell AI that advises operators or officials, disclose clearly that it is a machine and test for undue trust. Buyers will ask.",
+     "sources": [
+      {
+       "url": "https://www.eurekalert.org/news-releases/1156493",
+       "outlet": "PNAS Nexus (journal release)",
+       "tier": 1
+      },
+      {
+       "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+       "outlet": "ScienceDaily",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "VERIFIED",
+      "grounding": 1.0,
+      "outlets": [
+       "pnas nexus (journal release)",
+       "sciencedaily"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics, Law & Society",
+   "stories": [
+    {
+     "id": "sc-trafficking-contempt",
+     "headline": "Supreme Court threatens states’ top officials with contempt over trafficking survivors",
+     "summary": "In an order reported on Thursday, the Supreme Court warned that it may start contempt proceedings against the chief secretaries of states and Union Territories that have not acted on its victim protection plan for trafficking survivors. A compliance table showed that 28 states and Union Territories had given no information on one direction. Only Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry appeared to have issued the required notifications. The case returns on 31 March 2027.",
+     "why_it_matters": "Naming senior officials personally is one of the few ways the court can force states to act.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The court warned of contempt proceedings against chief secretaries.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/victim-protection-plan-cant-remain-on-paper-sc-warns-states-of-contempt-proceedings/3135500/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "the Supreme Court has warned of initiating contempt proceedings against the chief secretaries of states and Union Territories",
+         "source_headline": "Victim protection plan can’t remain on paper: SC warns states of contempt proceedings",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://www.verdictum.in/supreme-court/2026-insc-1418-prajwala-v-union-of-india-1628387",
+         "outlet": "Verdictum",
+         "tier": 3,
+         "quote": "The Supreme Court has warned that it will issue notices of contempt to the Chief Secretaries",
+         "source_headline": "Supreme Court Warns Chief Secretaries Of Contempt Over States' Failure To Implement Victim Protection Plan For Trafficking Survivors",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "28 states and UTs had given no information.",
+       "evidence": [
+        {
+         "url": "https://www.verdictum.in/supreme-court/2026-insc-1418-prajwala-v-union-of-india-1628387",
+         "outlet": "Verdictum",
+         "tier": 3,
+         "quote": "The compliance table placed before the Court showed that 28 States/UTs had provided no information on this direction.",
+         "source_headline": "Supreme Court Warns Chief Secretaries Of Contempt Over States' Failure To Implement Victim Protection Plan For Trafficking Survivors",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Four states and UTs have issued notifications.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/india/victim-protection-plan-cant-remain-on-paper-sc-warns-states-of-contempt-proceedings/3135500/",
+         "outlet": "ThePrint (PTI)",
+         "tier": 2,
+         "quote": "The top court noted that Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry have issued notifications",
+         "source_headline": "Victim protection plan can’t remain on paper: SC warns states of contempt proceedings",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The next hearing is on 31 March 2027.",
+       "evidence": [
+        {
+         "url": "https://www.verdictum.in/supreme-court/2026-insc-1418-prajwala-v-union-of-india-1628387",
+         "outlet": "Verdictum",
+         "tier": 3,
+         "quote": "The matter will next be heard on March 31, 2027.",
+         "source_headline": "Supreme Court Warns Chief Secretaries Of Contempt Over States' Failure To Implement Victim Protection Plan For Trafficking Survivors",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://theprint.in/india/victim-protection-plan-cant-remain-on-paper-sc-warns-states-of-contempt-proceedings/3135500/",
+       "outlet": "ThePrint (PTI)",
+       "tier": 2
+      },
+      {
+       "url": "https://www.verdictum.in/supreme-court/2026-insc-1418-prajwala-v-union-of-india-1628387",
+       "outlet": "Verdictum",
+       "tier": 3
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "theprint (pti)",
+       "verdictum"
+      ],
+      "claims": 4,
+      "claims_supported": 4
+     }
+    },
+    {
+     "id": "roblox-texas-settlement",
+     "headline": "Roblox pays Texas $75 million to settle a child-safety lawsuit",
+     "summary": "Roblox agreed to pay $75 million to settle a suit in which Texas accused it of misrepresenting how well its safety measures work. It must make changes to protect children from predators and submit to independent audits. The deal comes days after the Federal Trade Commission sued the company.",
+     "why_it_matters": "The audits may matter more than the money, because they give regulators a continuing view inside the platform.",
+     "developing_from": "2026-12-22",
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Roblox will pay $75 million to settle with Texas.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas",
+         "source_headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It must undergo independent audits.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "Additionally, Roblox must undergo independent third-party audits to ensure it complies with the settlement's terms.",
+         "source_headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The settlement comes days after the FTC’s action.",
+       "evidence": [
+        {
+         "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+         "outlet": "TechCrunch",
+         "tier": 2,
+         "quote": "The settlement comes only a few days after the Federal Trade Commission (FTC)",
+         "source_headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+       "outlet": "TechCrunch",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "techcrunch"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "Your Field: Deep-Tech, Defence & Startups",
+   "stories": [
+    {
+     "id": "adani-defence-2026",
+     "headline": "Adani Defence says it delivered 6,000 light machine guns this year and will now build DRDO designs",
+     "summary": "In a year-end statement reported by ThePrint, Adani Defence said it delivered 6,000 Prahar light machine guns, with the first 2,000 arriving 11 months early. It won work on 42 Prachand helicopter fuselages and signed three technology transfers with DRDO, for the NASM-SR, VSHORADS and GAURAV programmes. It says the next phase is turning those licences and foreign partnerships into production. These are the company’s own figures.",
+     "why_it_matters": "A private group is moving from assembling weapons to producing DRDO’s missiles at scale.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Adani Defence reported delivering 6,000 Prahar LMGs.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "delivery of 6,000 Prahar light machine guns (LMGs)",
+         "source_headline": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        },
+        {
+         "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "the first batch of 2,000 guns delivered 11 months ahead of schedule",
+         "source_headline": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It secured work on 42 Prachand fuselages.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "secured manufacturing assignments for 42 Prachand Light Combat Helicopter fuselages",
+         "source_headline": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It signed three technology transfers with DRDO.",
+       "evidence": [
+        {
+         "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
+         "outlet": "ThePrint",
+         "tier": 2,
+         "quote": "Three technology transfer agreements were signed with DRDO for NASM-SR, VSHORADS and GAURAV programmes",
+         "source_headline": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
+         "agent_checked": true,
+         "check": {
+          "status": "unreachable",
+          "error": "thin page (no readable article body)"
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Production of three missile and munition lines needs seekers, fuzes, actuators and test equipment. Approach its supplier-development team before the vendor list settles.",
+     "sources": [
+      {
+       "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
+       "outlet": "ThePrint",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "theprint"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "italy-golden-power",
+     "headline": "Italy steps in on defence deals 71% more often as buyers circle its firms",
+     "summary": "Rome used its “Golden Power” to intervene in defence and aerospace deals 12 times in 2026, up from seven in each of the two previous years, according to a report cited by Defense News. The Finnish satellite company Iceye’s bid for rocket and missile-motor maker Avio is now under review. Leonardo would raise its Avio stake to 29.9%.",
+     "why_it_matters": "European governments are treating rocket-motor capacity as a strategic asset, not an ordinary company.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "Golden Power was used 12 times in 2026, a 71% rise.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "12 uses of Golden Power in the sector, which represented a 71% rise on the year before",
+         "source_headline": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "That compares with seven in 2025 and 2024.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "up from just seven occasions in 2025 and 2024",
+         "source_headline": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "The Iceye–Avio deal is under review.",
+       "evidence": [
+        {
+         "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+         "outlet": "Defense News",
+         "tier": 2,
+         "quote": "The deal is under review by the Golden Power committee.",
+         "source_headline": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Buying a European defence supplier will take longer and come with conditions. A joint venture or licence may be quicker than an acquisition.",
+     "sources": [
+      {
+       "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+       "outlet": "Defense News",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "defense news"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    },
+    {
+     "id": "longshot-capital-fund",
+     "headline": "Unacademy’s cofounders launch a ₹700 crore AI and deep-tech fund",
+     "summary": "Longshot Capital, a venture fund from Unacademy’s cofounders, has launched with a target of ₹700 crore, Inc42 reports. It turns their angel investing into a dedicated fund for AI and deep-tech startups. Roman Saini will run it full-time, and Gaurav Munjal will be an advisory partner. The founders declined to comment.",
+     "why_it_matters": "Another early-stage cheque-writer helps, though ₹700 crore is a target and not money raised.",
+     "developing_from": null,
+     "disputed": false,
+     "claims": [
+      {
+       "text": "The fund’s target is ₹700 crore.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The fund's target corpus is ₹700 Cr.",
+         "source_headline": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "It formalises their angel investing into an AI and deep-tech vehicle.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "The fund formalises the founders' angel investments, creating a dedicated vehicle to back AI and deeptech startups.",
+         "source_headline": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      },
+      {
+       "text": "Saini will run it full-time.",
+       "evidence": [
+        {
+         "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+         "outlet": "Inc42",
+         "tier": 2,
+         "quote": "Saini will run Longshot Capital full-time, while Munjal will be involved part-time alongside his role heading Unacademy.",
+         "source_headline": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+         "check": {
+          "status": "matched",
+          "score": 1.0
+         }
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "founder_angle": "Ask how long the fund can wait for returns and whether it will back hardware or defence before you spend time on a pitch.",
+     "sources": [
+      {
+       "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+       "outlet": "Inc42",
+       "tier": 2
+      }
+     ],
+     "verification": {
+      "badge": "SINGLE_SOURCE",
+      "grounding": 1.0,
+      "outlets": [
+       "inc42"
+      ],
+      "claims": 3,
+      "claims_supported": 3
+     }
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "26 Dec",
+   "event": "First Russia–Ukraine holiday truce ends (about 02:30 IST)",
+   "why": "If long-range strikes stay paused, the New Year truce looks more credible."
+  },
+  {
+   "date": "26–31 Dec",
+   "event": "Sheikh Hasina’s shifting dates for returning to Bangladesh",
+   "why": "Dhaka threatens arrest. A crossing from India could disrupt border trade and strain ties."
+  },
+  {
+   "date": "28 Dec",
+   "event": "Megaspeed due to be charged in Singapore",
+   "why": "The charges may show how investigators trace restricted Nvidia chips through Asian resellers."
+  },
+  {
+   "date": "29 Dec",
+   "event": "US consumer confidence (Conference Board)",
+   "why": "A weak reading could cool expectations of another Fed rate rise."
+  },
+  {
+   "date": "30 Dec",
+   "event": "Sagar Defence Engineering expected to list",
+   "why": "It closed 1.84 times subscribed. Trading will show how public investors value unmanned-systems makers."
+  },
+  {
+   "date": "30–31 Dec",
+   "event": "₹2.59 lakh crore of RBI repos mature",
+   "why": "How the RBI rolls these over will set short-term rates. Date carried from our last edition."
+  },
+  {
+   "date": "31 Dec",
+   "event": "iDEX Open Challenge applications close",
+   "why": "Grants of up to ₹1.5 crore for startups and MSMEs. Submit early and confirm the cut-off on the official iDEX site."
+  },
+  {
+   "date": "31 Dec",
+   "event": "China’s official manufacturing and services PMIs",
+   "why": "A gauge of demand for metals and components."
+  },
+  {
+   "date": "Any day",
+   "event": "Trump signs the chip export-control bill",
+   "why": "Signature could trigger Chinese rare-earth curbs."
+  },
+  {
+   "date": "Later: 31 Jan",
+   "event": "Comments close on MeitY’s AI and online-platform papers",
+   "why": "Start drafting now if you build AI agents, messaging or identity products."
+  }
+ ],
+ "roundup": [
+  {
+   "text": "Sagar Defence’s ₹3,409 crore IPO closed 1.84 times subscribed after a weak start, with retail at 2.97 times and institutions at 1.47 times.",
+   "url": "https://hdfcsky.com/news/sagar-defence-engineering-ipo-subscription-status-day-3",
+   "outlet": "HDFC Sky"
+  },
+  {
+   "text": "Engineering-services firm Quest Global filed for an IPO, including ₹4,800 crore of new shares; FY26 revenue was ₹10,146.8 crore.",
+   "url": "https://www.businessworld.in/article/quest-global-eyes-rs-10-766-cr-ipo-files-draft-papers-with-sebi-639919",
+   "outlet": "BW Businessworld"
+  },
+  {
+   "text": "The RBI sold a net $23.8 billion in October to support the rupee, ending four months of net buying.",
+   "url": "https://za.investing.com/news/stock-market-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-4643662",
+   "outlet": "Investing.com"
+  },
+  {
+   "text": "State-run oil companies lost ₹88,153 crore on petrol and diesel sales between April and November, the government said.",
+   "url": "https://www.millenniumpost.in/business/oil-psus-suffer-88153-cr-losses-on-petrol-diesel-sales-in-april-nov-govt-688235",
+   "outlet": "Millennium Post"
+  },
+  {
+   "text": "Sebi proposed automatically freezing insiders’ trading around all price-sensitive events, starting with Nifty 50 and Sensex companies from April 2027.",
+   "url": "https://taxguru.in/sebi/sebi-proposes-automatic-pan-freezing-upsi-events-trading-window-closure.html",
+   "outlet": "TaxGuru"
+  },
+  {
+   "text": "The US FCC barred imports and sales of ‘rebranded’ DJI drones and cameras from brands such as Xtra; retailers have 60 days to pull them.",
+   "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+   "outlet": "Engadget"
+  },
+  {
+   "text": "Quantum software startup BQP, backed by IBM Ventures, will work with Amaravati’s quantum centre on aerospace algorithms from 2027.",
+   "url": "https://analyticsindiamag.com/ai-news/ibm-ventures-backed-bqp-to-join-ap-quantum-mission-in-amaravati",
+   "outlet": "Analytics India Magazine"
+  },
+  {
+   "text": "The Pentagon authorised up to 800 hours of military flights for immigration deportations in fiscal 2027, according to a memo.",
+   "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+   "outlet": "Defense News"
+  },
+  {
+   "text": "Ondas won a roughly $60 million aircraft-protection order from an unnamed European NATO country.",
+   "url": "https://dronexl.co/2026/12/24/ondas-bird-aerosystems-60-million-european-nato-contract/",
+   "outlet": "DroneXL"
+  },
+  {
+   "text": "ESA is still assessing BepiColombo’s sunshield, which failed to release on 16 December and may limit its Mercury mission.",
+   "url": "https://aviationweek.com/space/space-exploration/esa-assessing-bepicolombo-sunshield-release-failure",
+   "outlet": "Aviation Week"
+  }
+ ],
+ "verification_summary": {
+  "stories": 32,
+  "VERIFIED": 10,
+  "SINGLE_SOURCE": 20,
+  "DISPUTED": 2,
+  "UNVERIFIED": 0,
+  "claims": 111,
+  "grounded": 111,
+  "evidence": 144,
+  "matched": 121,
+  "checked_at": "2026-12-25T12:17+05:30",
+  "grounding": 1.0
+ }
+}
